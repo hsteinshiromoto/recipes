@@ -6,6 +6,12 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-10-18: Fix git push blocked by a 205 MB video
+- GitHub rejected the push because `_attachments_/Air Fryer Gochujang Chicken.mp4` (205.15 MB) exceeded the 100 MB limit. The blob was in unpushed history only.
+- Purged the blob without Git LFS. `git filter-repo` over-rewrote the history because of 85 stale `refs/replace/*` entries, so the rewrite was redone with `git filter-branch` scoped to `origin/main..main` to keep a fast-forward push.
+- Removed the dangling `![[Air Fryer Gochujang Chicken.mp4]]` embed from `Air Fryer Gochujang Chicken.md`
+- Pushed `52b1076..6c9a340`. `.git` shrank from 469 MB to 272 MB after gc.
+
 ### 2026-10-18: Cosori Rice Cooker manual notes
 - Recovered text from the image-only `tmp/C1YckWhckOL.pdf` (Cosori 5.0-Litre rice cooker manual) using pymupdf + tesseract OCR
 - Created `Equipments/Cosori/` with 14 notes: 1 index, 2 reference tables, 11 cooking-function sections from the "Cooking with your rice cooker" chapter

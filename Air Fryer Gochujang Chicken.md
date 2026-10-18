@@ -13,8 +13,6 @@ status::
 
 Boneless chicken thighs soak in a sweet and spicy gochujang marinade, then cook in the air fryer until crisp. Brown sugar is the key ingredient. Marinate for at least one hour, because the flavor deepens with time.
 
-![[Air Fryer Gochujang Chicken.mp4]]
-
 ## Ingredients
 - [ ] 1 kg boneless, skinless [[Chicken Thighs|chicken thighs]]
 - [ ] 1.5 tbsp [[Brown Sugar|brown sugar]]
