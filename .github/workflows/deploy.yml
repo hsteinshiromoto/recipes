@@ -35,8 +35,28 @@ jobs:
         run: |
           cd quartz-build
           cp quartz.config.default.yaml quartz.config.yaml
-          sed -i 's|title: "Quartz 5"|title: "Recipes"|' quartz.config.yaml
-          sed -i 's|baseUrl: "quartz.jzhao.xyz"|baseUrl: "humberto.stein-shiromoto.net/recipes"|' quartz.config.yaml
+          node - <<'NODE'
+          const fs = require("fs")
+          const file = "quartz.config.yaml"
+          let text = fs.readFileSync(file, "utf8")
+
+          const setValue = (key, value) => {
+            const re = new RegExp("^(\\s*" + key + ":).*$", "m")
+            if (!re.test(text)) throw new Error("Missing config key: " + key)
+            text = text.replace(re, "$1 " + value)
+          }
+
+          setValue("pageTitle", "Recipes")
+          setValue("baseUrl", "humberto.stein-shiromoto.net/recipes")
+
+          const cname = /(  - source: "@quartz-community\/cname"\n)(    enabled: true)/
+          if (!cname.test(text)) throw new Error("Missing cname plugin entry")
+          text = text.replace(cname, "$1    enabled: false")
+
+          fs.writeFileSync(file, text)
+          console.log("Quartz config written")
+          NODE
+          grep -E "pageTitle:|baseUrl:" quartz.config.yaml
 
       - name: Copy vault content into Quartz
         run: |

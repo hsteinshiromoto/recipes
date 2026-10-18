@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-10-18: Fix Quartz config override (wrong canonical domain)
+- The deploy workflow's `sed` edits never matched Quartz v5's config (`pageTitle:` not `title:`, and unquoted values), so every deployed page advertised `quartz.jzhao.xyz` in `og:url`, `og:image`, `sitemap.xml`, and `CNAME`
+- Replaced the `sed` calls with a guarded Node edit that sets `pageTitle`/`baseUrl` and disables the `cname` plugin
+- Diagnosed the reported 404 separately: the vault is served under `/recipes/`, so root-level URLs hit the user site and 404
+
 ### 2026-10-18: Fix git push blocked by a 205 MB video
 - GitHub rejected the push because `_attachments_/Air Fryer Gochujang Chicken.mp4` (205.15 MB) exceeded the 100 MB limit. The blob was in unpushed history only.
 - Purged the blob without Git LFS. `git filter-repo` over-rewrote the history because of 85 stale `refs/replace/*` entries, so the rewrite was redone with `git filter-branch` scoped to `origin/main..main` to keep a fast-forward push.
