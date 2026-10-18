@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-10-18: Cosori Rice Cooker manual notes
+- Recovered text from the image-only `tmp/C1YckWhckOL.pdf` (Cosori 5.0-Litre rice cooker manual) using pymupdf + tesseract OCR
+- Created `Equipments/Cosori/` with 14 notes: 1 index, 2 reference tables, 11 cooking-function sections from the "Cooking with your rice cooker" chapter
+- Linked the new index from `Equipments/Rice Cooker.md`
+
 ### 2026-10-18: Transformed tmp/ media into vault notes
 - Extracted content from 5 MP4 videos (whisper-cli transcription + tesseract OCR of frames) and 2 JPGs (tesseract OCR)
 - Created 6 notes: 5 recipes (Fuet Tartare, Air Fryer Gochujang Chicken, Vietnamese Grilled Chicken Rice Bowl, Hash Brown Chicken Cutlets, Salmon Dashi Rice) and 1 guide (Pasta and Noodle Shapes)
