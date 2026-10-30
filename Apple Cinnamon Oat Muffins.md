@@ -1,0 +1,40 @@
+---
+tags: baking, muffins, apple, high protein, no flour
+alias: [Apple Cinnamon Oat Muffins, Apple Pie Oat Muffins]
+---
+
+author:: unknown
+cooking_time:: 30 mins.
+preparation_time:: 10 mins.
+serves:: not stated
+source:: Short video from a viral recipe review series, creator not recorded
+status::
+# Apple Cinnamon Oat Muffins
+
+Flourless muffins that taste like apple pie. The honey is the only sweetener. The reviewer says each muffin has 90 calories and rates them 9.275 out of 10.
+
+![[Apple Cinnamon Oat Muffins.MP4]]
+
+## Ingredients
+- [ ] 2 [[Apple|apples]], grated
+- [ ] 2 cups old fashioned rolled [[Oats|oats]]
+- [ ] 2 fresh [[Egg|eggs]]
+- [ ] 1/4 cup raw [[Honey|honey]]
+- [ ] 1 tsp [[Cinnamon|cinnamon]], or more
+
+## Equipment
+- [[Bowl]]
+- Muffin tin with liners
+- Oven
+
+## Instructions
+1. Preheat the oven to 175°C (350°F).
+2. Grate the apples into a bowl.
+3. Mix in the oats.
+4. Crack in the eggs.
+5. Add the honey and the cinnamon. Mix well.
+6. Spoon the batter into a lined muffin tin.
+7. Bake at 175°C (350°F) for 30 minutes.
+
+## References
+- Short video from a viral recipe review series, creator not recorded.
