@@ -6,6 +6,12 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-11-18: Six notes from the media-ingest transcript backlog
+- Triaged 81 machine transcripts held in `~/Projects/media-ingest`. Six were cooking content this vault lacks and became notes; six turned out to be recipes already here and were discarded; the rest went to the zettelkasten.
+- New: `Picking Fresh Vegetables`, `Waterless Chicken Udon Soup`, `Chicken Bacon Ranch Protein Scoop`, `Cleaning Polymerised Residue From Sheet Pans`, `Chinese Umami Boosters`, and a `Vietnamese Noodle Soups Beyond Pho` stub.
+- Two corrections written into the notes: the **capsicum lobe-count rule is a myth**, and the sheet-pan washing-soda paste **must not touch aluminium** — the clip carried no safety notes.
+- **No note has a video embed.** The source clips were deleted rather than copied, by the user's choice. No clip gave quantities, so all six are `draft` or `stub`.
+
 ### 2026-10-18: Fix Quartz config override (wrong canonical domain)
 - The deploy workflow's `sed` edits never matched Quartz v5's config (`pageTitle:` not `title:`, and unquoted values), so every deployed page advertised `quartz.jzhao.xyz` in `og:url`, `og:image`, `sitemap.xml`, and `CNAME`
 - Replaced the `sed` calls with a guarded Node edit that sets `pageTitle`/`baseUrl` and disables the `cname` plugin
