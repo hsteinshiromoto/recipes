@@ -22,10 +22,10 @@ Total time: 45 minutes plus overnight soaking.
 - [ ] 1 [[Garlic|garlic]] clove, crushed
 - [ ] 3/4 cup chopped fresh [[Cilantro|cilantro]] leaves with tender stems
 - [ ] 1/2 cup chopped fresh [[Parsley|parsley]] leaves with tender stems
-- [ ] 3 tbsp chickpea flour
+- [ ] 3 tbsp [[Chickpea Flour|chickpea flour]]
 - [ ] 2 1/2 tsp. Diamond Crystal or 1 1/4 tsp. Morton kosher [[Salt|salt]]
 - [ ] 1 tsp [[baking powder]]
-- [ ] 1 tsp ground cardamom
+- [ ] 1 tsp ground [[Cardamom|cardamom]]
 - [ ] 1/2 tsp ground [[Cumin|cumin]]
 - [ ] [[Vegetable Oil|Vegetable oil]] for frying (about 2 litres)
 
