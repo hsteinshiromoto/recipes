@@ -16,7 +16,7 @@ Crispy falafel made with dried (not canned) chickpeas and plenty of fresh cilant
 Total time: 45 minutes plus overnight soaking.
 
 ## Ingredients
-- [ ] 8 oz. dried [[Chickpeas|chickpeas]], soaked overnight, drained
+- [ ] 225 g dried [[Chickpeas|chickpeas]], soaked overnight, drained
 - [ ] 1/2 [[Onion|onion]], coarsely chopped
 - [ ] 1 [[Jalapeno|jalapeño]], coarsely chopped
 - [ ] 1 [[Garlic|garlic]] clove, crushed
@@ -27,7 +27,7 @@ Total time: 45 minutes plus overnight soaking.
 - [ ] 1 tsp [[baking powder]]
 - [ ] 1 tsp ground cardamom
 - [ ] 1/2 tsp ground [[Cumin|cumin]]
-- [ ] [[Vegetable Oil|Vegetable oil]] for frying (about 8 cups)
+- [ ] [[Vegetable Oil|Vegetable oil]] for frying (about 2 litres)
 
 ### For serving (optional)
 - Shredded cabbage salad with pomegranate and tomatoes
@@ -43,14 +43,14 @@ Total time: 45 minutes plus overnight soaking.
 ## Instructions
 1. Pulse the soaked, drained chickpeas in a food processor, scraping down the sides as needed, until they resemble finely chopped nuts (uneven texture, with some slightly larger pieces visible), about 1 minute. Transfer to a large bowl.
 2. Pulse the onion, jalapeño, garlic, cilantro and parsley in the same food processor (no need to clean it), scraping down the sides as needed, until coarsely chopped, about 1 minute. Mix into the chickpeas, then mix in the chickpea flour, salt, baking powder, cardamom and cumin. Form the mixture into ping-pong-size balls.
-3. Pour vegetable oil into a large heavy pot to a depth of 3". Fit the pot with a thermometer and heat over medium-high until it registers 330°F (about 165°C).
+3. Pour vegetable oil into a large heavy pot to a depth of 7.5 cm. Fit the pot with a thermometer and heat over medium-high until it registers 165°C.
 4. Working in batches, lower the falafel balls into the hot oil with a slotted spoon or spider and cook, turning occasionally, until deep brown and crispy, about 5 minutes.
 5. Transfer to paper towels and let sit 5 minutes. Serve with the cabbage salad, tahini sauce and warm pita, if using.
 
 ## Notes
 - **Make ahead:** the falafel mixture keeps 2 days in an airtight container in the fridge.
 - **Freezing uncooked:** freeze formed balls in a single layer on a parchment-lined baking sheet for up to 3 months, then transfer to a freezer bag. Do not thaw before frying; add 1-2 minutes to the cooking time.
-- **Leftovers:** cooked falafel keeps 3 days in the fridge or 6 months in the freezer. If frozen, thaw in the fridge at least 6 hours, then reheat in a 350°F (about 175°C) oven for about 10 minutes.
+- **Leftovers:** cooked falafel keeps 3 days in the fridge or 6 months in the freezer. If frozen, thaw in the fridge at least 6 hours, then reheat in a 175°C oven for about 10 minutes.
 - **Nutrition per serving:** 190 kcal, 10 g fat (1 g saturated), 20 g carbs, 6 g fibre, 4 g sugar, 6 g protein, 660 mg sodium.
 
 ## References
