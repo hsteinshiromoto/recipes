@@ -818,3 +818,13 @@ $RECYCLE.BIN/
 
 ### Inventory vault mount (symlink, never commit: cards hold purchase data and this repo is published)
 Inventory
+
+### Source video (never commit: the notes carry the method, the file is 1.8 GB of bulk)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mkv
+*.webm
+*.m4v
+*.avi

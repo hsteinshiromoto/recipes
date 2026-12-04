@@ -1,7 +1,5 @@
-# media-ingest: LFS only for new video/audio, so existing JPGs/PDFs and any
+# media-ingest: LFS only for new audio, so existing JPGs/PDFs and any
 # sidecar .srt stay plain text.
-_attachments_/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
-_attachments_/**/*.mov filter=lfs diff=lfs merge=lfs -text
 _attachments_/**/*.m4a filter=lfs diff=lfs merge=lfs -text
 _attachments_/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
 _attachments_/**/*.wav filter=lfs diff=lfs merge=lfs -text
