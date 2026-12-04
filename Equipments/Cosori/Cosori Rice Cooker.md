@@ -28,3 +28,5 @@ status:
 - [[Function Time Ranges and Defaults]]
 
 See also: [[Rice Cooker]]
+
+The inventory card for this cooker is [[CRC-R501|Cosori 5.0-Litre Rice Cooker CRC-R501-KUK]].

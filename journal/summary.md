@@ -6,6 +6,13 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-04: The kitchen inventory appears in this vault
+- `~/Projects/inventory` is mounted as `Inventory`, a symlink to its repository root. One copy of each card, nothing moved or copied. The root is mounted because a card links `../MOC%20-%20Kitchen.md` and `../_attachments_/manuals/...`.
+- Two guards keep the cards off the public site: `Inventory` in `.gitignore`, so CI never checks it out, and `--exclude='Inventory'` in the deploy workflow's rsync. A local Quartz build follows symlinks, so leave the dead `make public` target alone.
+- `Inventory` added to the Linter's `foldersToIgnore`. With `lintOnFileChange` on, `file-name-heading` and `insert-yaml-attributes` would have rewritten each card's schema.
+- 9 `Equipments/` notes gained a `## Models` link, `oven.md` was written from empty, and 4 new notes cover the grinder, carbonator, microwave and meat injector. Links target card aliases, because the file names carry a nanoid.
+- Ownership facts stay in the inventory repository, cooking use stays here, and links go one way only.
+
 ### 2026-11-18: Six notes from the media-ingest transcript backlog
 - Triaged 81 machine transcripts held in `~/Projects/media-ingest`. Six were cooking content this vault lacks and became notes; six turned out to be recipes already here and were discarded; the rest went to the zettelkasten.
 - New: `Picking Fresh Vegetables`, `Waterless Chicken Udon Soup`, `Chicken Bacon Ranch Protein Scoop`, `Cleaning Polymerised Residue From Sheet Pans`, `Chinese Umami Boosters`, and a `Vietnamese Noodle Soups Beyond Pho` stub.

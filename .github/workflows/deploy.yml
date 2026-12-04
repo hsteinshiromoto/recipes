@@ -63,6 +63,7 @@ jobs:
           rsync -av --exclude='.git' \
                     --exclude='.obsidian' \
                     --exclude='.claude' \
+                    --exclude='Inventory' \
                     --exclude='quartz-build' \
                     --exclude='journal' \
                     --exclude='plans' \

@@ -9,3 +9,4 @@ status:
 ## Models
 
 - [[Cosori Rice Cooker]] — 5.0-Litre (C1YckWhckOL)
+- [[CRC-R501|Cosori 5.0-Litre Rice Cooker CRC-R501-KUK]] — the inventory card for this cooker

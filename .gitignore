@@ -815,3 +815,6 @@ $RECYCLE.BIN/
 
 .obsidian/plugins/recent-files-obsidian/*
 
+
+### Inventory vault mount (symlink, never commit: cards hold purchase data and this repo is published)
+Inventory

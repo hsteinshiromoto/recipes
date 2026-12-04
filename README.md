@@ -2,13 +2,34 @@
 
 This repository is a receipe book developed in [Obsidian](https://www.obsidian.md).
 
+# The kitchen inventory mount
+
+`Inventory` is a symlink to `~/Projects/inventory`, the vault that holds the ownership card of each item in this house. It makes the 13 cards in `Inventory/kitchen/` readable from this vault, so an equipment note can link the exact appliance in this kitchen. Recreate it with:
+
+```bash
+ln -s /Users/hsteinshiromoto/Projects/inventory Inventory
+```
+
+Rules for the mount:
+
+- Ownership facts stay in the inventory repository. Cooking use, functions and settings stay here.
+- Links go one way, from a note here to a card. Never add a link from a card back to a recipe: a card must use a relative Markdown link, and the target is outside its repository.
+- Link a card by an alias, for example `[[HBA574EB3A]]`. A card file name carries a nanoid, so its title does not resolve.
+- The whole repository root is mounted, not `kitchen/` alone, because a card links its map of content and its manuals through `../`.
+
+**This repository is published to `humberto.stein-shiromoto.net/recipes` on every push to `main`, and the cards hold purchase and warranty data.** Two guards keep the cards out of the build: `Inventory` is in `.gitignore`, so the CI checkout never contains it, and the rsync step of `.github/workflows/deploy.yml` excludes it as well. Keep both. A local Quartz build does follow symlinks, so do not run `make public`, whose `QUARTZ_PATH` no longer exists anyway.
+
+Only a brand and a model may be written into a note here. Never a price, a serial number, a part number, a warranty date or a supplier.
+
+The Obsidian Linter in this vault runs on save and on file change, and its rules rewrite frontmatter and headings. `Inventory` is listed in its `foldersToIgnore` so that it cannot rewrite a card. Keep it there.
+
 # Installing Quartz
 
 ## Generating Static Site with Quartz
 
 To see a full explanation on how to setup Quartz use [1](https://notes.nicolevanderhoeven.com/How+to+publish+Obsidian+notes+with+Quartz+on+GitHub+Pages) or [2](https://quartz.jzhao.xyz/).
 
-### 1. Clone quartz into the `/home` folder: 
+### 1. Clone quartz into the `/home` folder:
 ```bash
 git clone https://github.com/jackyzha0/quartz.git
 ```
@@ -16,15 +37,15 @@ git clone https://github.com/jackyzha0/quartz.git
 ### 2. CD into `/home/quartz` and run
 ```bash
 npm i
-``` 
+```
 to install node dependencies.
 
-### 3. Initialize quartz with 
+### 3. Initialize quartz with
 ```bash
 npx quartz create
 ```
 
-#### 3.1. You are then asked to choose between three different methods of initializing the content in your directory: 
+#### 3.1. You are then asked to choose between three different methods of initializing the content in your directory:
 ```
 - Empty Quartz
 - Copy an existing folder
@@ -48,15 +69,15 @@ What you select here is dependent on how you prefer to handle links in Obsidian.
 git remote rm origin
 ```
 
-#### 4.2. Add the link to this repository with 
+#### 4.2. Add the link to this repository with
 ```bash
 git remote add origin git@github.com:hsteinshiromoto/recipes.git
 ```
-#### 4.3. Sync the changes with 
+#### 4.3. Sync the changes with
 ```bash
 npx quartz sync --no-pull
 ```
-### 5. After all the changes have been done, sync them with 
+### 5. After all the changes have been done, sync them with
 ```bash
 npx quartz sync
 ```

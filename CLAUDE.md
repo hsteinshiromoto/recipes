@@ -1,0 +1,46 @@
+# CLAUDE.md
+
+Instructions for Claude when it works in this repository. Read `README.md` for the vault structure and the Quartz setup.
+
+## This vault is published
+
+Every push to `main` builds this repository with Quartz and deploys it to `humberto.stein-shiromoto.net/recipes`. Treat each note as a public web page.
+
+Never write any of these into a note here:
+
+- A price, a purchase date or a supplier.
+- A serial number, a part number or a warranty date.
+- A licence key, an account number or a home address.
+- The name of a person who is not a cited author or creator.
+
+A brand and a model are allowed, because a recipe needs to say which tool it was cooked with.
+
+## The Inventory mount
+
+`Inventory` is a symlink to `~/Projects/inventory`, the vault of ownership cards. It is not part of this repository.
+
+- Never commit anything under `Inventory`, and never remove its entry from `.gitignore` or the `--exclude='Inventory'` line in `.github/workflows/deploy.yml`. Both keep the cards out of the public build.
+- Never copy a fact from a card into a note here, except the brand and the model.
+- Ownership facts stay in the inventory repository. Cooking use, functions and settings stay here.
+- Links go one way: a note here may link a card. Never add a link from a card to a recipe, because a card must use a relative Markdown link and the target is outside its repository.
+- Link a card by an alias, for example `[[HBA574EB3A]]` or `[[Duo Crisp]]`. A card file name carries a nanoid, so the card title does not resolve.
+- `Inventory` is in the Obsidian Linter's `foldersToIgnore`. Keep it there: the Linter runs on file change and its rules rewrite frontmatter and headings, which breaks the card schema.
+- Do not run `make public`. A local Quartz build follows symlinks and would publish the cards.
+
+## Notes
+
+- A new note gets the frontmatter of `_meta_/_templates_/Recipe.md`, or `Ingredient.md` under `Ingredients/`. Templater applies these on file creation.
+- Use wikilinks, which is the convention of this vault.
+- Write a fact only when a source gives it. Say so when a source gives no quantity, no method or no safety limit, and set `status:: stub` or `status:: draft`.
+- Keep every safety limit and warning that a source gives, and add the one it omits when it matters.
+
+## Writing style
+
+- Use ASD-STE100 Simplified Technical English. Use active voice and short sentences. Use one instruction for each sentence.
+- Use Australian English, metric units and AUD.
+- Do not restrict the line length.
+
+## Commits
+
+- Use a conventional commit message with a scope, for example `feat(recipes): add two Sichuan braises` or `docs(journal): record the inventory mount`.
+- Update `journal/summary.md` and write a dated entry in `journal/` in the same change set.

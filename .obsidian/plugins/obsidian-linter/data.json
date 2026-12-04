@@ -258,7 +258,8 @@
   "settingsConvertedToConfigKeyValues": true,
   "foldersToIgnore": [
     "_meta_",
-    "_attachments_"
+    "_attachments_",
+    "Inventory"
   ],
   "linterLocale": "system-default",
   "logLevel": "ERROR",
