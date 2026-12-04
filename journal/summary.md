@@ -11,7 +11,8 @@ An Obsidian-based recipe collection with various international cuisines includin
 - `git pull --rebase` stopped on the first replayed commit and left a detached `HEAD`, then `git rebase --abort` failed on eleven untracked files from `825395a`. Each was byte-identical to its blob, so moving them aside cleared the abort. **Likely cause: the LFS smudge filter with `filter.lfs.required=true`**, which stops a checkout part way. Signing was ruled out.
 - A **merge replaced the rebase** because the two sides share no file path. One checkout instead of four, and no conflict.
 - `git filter-repo` removed every `.mp4`, `.mov`, `.mkv`, `.webm`, `.m4v` and `.avi` file from all 282 commits. **Seven of them were plain git blobs, not LFS pointers**, holding 252 MB inside the history. `.git` fell from 2.0 GB to 23 MB. The 29 image attachments stay, and all 524 surviving files are byte-identical.
-- **A force push is still needed**, and `origin/dev` still carries the old history. The remote LFS store keeps about 1.8 GB until GitHub Support purges it.
+- **19 recipe notes embedded the videos by bare name**, as `![[Name.MP4]]`. A first search for `_attachments_` missed that form, because an Obsidian wikilink uses the shortest path. The embeds were deleted and each note keeps its `## References` credit.
+- **A force push is still needed**, and `origin/dev` and `origin/v4` still carry the old history. While they exist GitHub keeps every video blob reachable, so the storage never drops and a later merge from them puts the blobs back. The remote LFS store keeps about 1.8 GB until GitHub Support purges it.
 
 ### 2026-12-04: The kitchen inventory appears in this vault
 - `~/Projects/inventory` is mounted as `Inventory`, a symlink to its repository root. One copy of each card, nothing moved or copied. The root is mounted because a card links `../MOC%20-%20Kitchen.md` and `../_attachments_/manuals/...`.
