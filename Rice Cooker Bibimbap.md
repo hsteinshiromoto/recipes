@@ -53,5 +53,3 @@ The video gives no quantities. These are reasonable amounts for 2 serves; adjust
 ## References
 
 - Instagram reel by dietitianrose
-
-![[Rice Cooker Bibimbap.mov]]

@@ -13,8 +13,6 @@ status:: draft
 
 A no-cook starter from a viral hack. Blend [[Fuet|fuet]] with shallot, gherkins, capers, mustard, honey, egg yolk, and Worcestershire sauce. The mix tastes like a classic tartare, but it needs no raw beef.
 
-![[Fuet Tartare.mp4]]
-
 The video gives no quantities. These are reasonable amounts for 2 serves. Adjust to taste.
 
 ## Ingredients

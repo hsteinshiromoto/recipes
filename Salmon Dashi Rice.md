@@ -13,8 +13,6 @@ status:: draft
 
 A quick rice dish for when you have salmon and no plan. Cook rice with dashi powder and soy sauce, then add the salmon. The video has no narration. The amounts below come from the on-screen text.
 
-![[Salmon Dashi Rice.mp4]]
-
 ## Ingredients
 - [ ] 1.5 cups [[Rice|rice]], rinsed
 - [ ] 1.75 cups water

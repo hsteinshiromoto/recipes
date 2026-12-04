@@ -41,5 +41,3 @@ A Cantonese take on bolognese: ground beef is browned hard, a finely diced "Hong
 
 ## References
 - Instagram reel by [@thosewasiantwins](https://www.instagram.com/thosewasiantwins/)
-
-![[Chinese Bolognese.mp4]]

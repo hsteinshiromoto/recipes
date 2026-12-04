@@ -13,8 +13,6 @@ status::
 
 Flourless muffins that taste like apple pie. The honey is the only sweetener. The reviewer says each muffin has 90 calories and rates them 9.275 out of 10.
 
-![[Apple Cinnamon Oat Muffins.MP4]]
-
 ## Ingredients
 - [ ] 2 [[Apple|apples]], grated
 - [ ] 2 cups old fashioned rolled [[Oats|oats]]

@@ -13,8 +13,6 @@ status::
 
 A cutlet coating of grated potato and parmesan replaces breadcrumbs. The crust fries crisp and gold. Slice the chicken breast through the middle first, so each cutlet cooks evenly.
 
-![[Hash Brown Chicken Cutlets.mp4]]
-
 ## Ingredients
 - [ ] 2 [[chicken breast|chicken breasts]], halved horizontally into cutlets
 - [ ] 1 large [[potato]], grated

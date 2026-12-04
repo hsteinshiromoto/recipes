@@ -13,8 +13,6 @@ status::
 
 Blanching the duck, chilling it in an ice bath, and drying it uncovered in the fridge for three days gives a very crisp skin. The air fryer renders the fat first, then a honey glaze finishes the skin.
 
-![[Air Fryer Crispy Peking Duck.MP4]]
-
 ## Ingredients
 - [ ] 1 whole duck
 - [ ] Seasoning for the skin and meat, not named in the video

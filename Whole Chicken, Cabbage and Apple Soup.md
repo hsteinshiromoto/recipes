@@ -33,5 +33,3 @@ A deliberately simple soup: a whole chicken is pressure-cooked low and slow on a
 
 ## References
 - Instagram reel by [@eatwithcarmen_](https://www.instagram.com/eatwithcarmen_/)
-
-![[Whole Chicken, Cabbage and Apple Soup.mp4]]

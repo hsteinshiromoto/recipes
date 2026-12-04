@@ -13,8 +13,6 @@ status::
 
 Chickpea canning water whips into thick white peaks like egg whites, so the mousse needs no eggs and no cream. The reviewer says each serving has 15 calories and rates it 9.35 out of 10.
 
-![[Aquafaba Chocolate Mousse.MP4]]
-
 ## Ingredients
 - [ ] Liquid from 1 can of [[Chickpeas|chickpeas]] (aquafaba)
 - [ ] [[Cocoa Powder|cocoa powder]]

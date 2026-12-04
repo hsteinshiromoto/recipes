@@ -15,8 +15,6 @@ A rice bowl with Vietnamese flavors: grilled chicken, fresh herbs, a sweet fish 
 
 The video is a short teaser and gives no quantities. The amounts below are a starting point. Adjust to taste.
 
-![[Vietnamese Grilled Chicken Rice Bowl.mp4]]
-
 ## Ingredients
 - [ ] 500 g [[Chicken Thighs|chicken thighs]] (or [[chicken breast]])
 - [ ] 2 tbsp [[Fish Sauce|fish sauce]]

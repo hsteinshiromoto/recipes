@@ -13,8 +13,6 @@ status::
 
 Cold brew steeped with real orange pieces, poured over ice and topped with vanilla cream, orange zest and nutmeg.
 
-![[Orange Cold Brew Mont Blanc.MOV]]
-
 ## Ingredients
 - [ ] 100 g [[Coffee|coffee]], ground coarse
 - [ ] 2 [[Orange|oranges]], each cut into eighths

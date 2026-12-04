@@ -43,5 +43,3 @@ Xinjiang-style wok-seared [[Lamb Leg Steaks|lamb]], cubed small and marinated in
 
 ## References
 - Instagram reel by [@victor.wokmanyama](https://www.instagram.com/victor.wokmanyama/)
-
-![[Cumin Lamb.mp4]]

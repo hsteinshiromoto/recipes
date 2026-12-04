@@ -13,8 +13,6 @@ status::
 
 Skin-on thighs start in a cold stainless steel pan, so the fat renders slowly and the skin turns crisp. The key ingredient is patience: the chicken sticks at first and releases by itself.
 
-![[Cold Pan Seared Chicken Thighs.MP4]]
-
 ## Ingredients
 - [ ] Skin-on [[Chicken Thighs|chicken thighs]]
 - [ ] Salt and [[Black Pepper|black pepper]]

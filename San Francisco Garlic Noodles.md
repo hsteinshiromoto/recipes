@@ -13,8 +13,6 @@ status::
 
 A fast pantry dish from 1970 that mixes Asian sauces with Parmesan. The original uses 12 cloves of garlic. The cook in the video used fewer. See also [[Chilli Garlic Noodles]].
 
-![[San Francisco Garlic Noodles.MP4]]
-
 ## Ingredients
 - [ ] [[Butter]]
 - [ ] [[Garlic]], up to 12 cloves in the original recipe

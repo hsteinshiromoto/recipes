@@ -40,5 +40,3 @@ The shape also dictates technique. The open V60 demands precise pouring to manua
 ## References
 
 - Instagram reel by [@coffeeology_id](https://www.instagram.com/coffeeology_id/)
-
-![[Hario V60 vs Kalita Wave.mov]]

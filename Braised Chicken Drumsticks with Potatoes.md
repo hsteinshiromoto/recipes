@@ -13,8 +13,6 @@ status::
 
 A one-pot meal for a family on a budget. The drumsticks brown first, then braise in stock with a [[Mirepoix]] and potatoes. The dish improves if it rests for 15 to 20 minutes before serving.
 
-![[Braised Chicken Drumsticks with Potatoes.MP4]]
-
 ## Ingredients
 - [ ] Chicken drumsticks, seasoned with salt and pepper beforehand
 - [ ] [[Olive Oil|olive oil]]

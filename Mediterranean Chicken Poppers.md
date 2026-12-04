@@ -13,8 +13,6 @@ status::
 
 A hot protein snack ready in 20 minutes. Ground chicken and spices are wrapped in rice paper and air fried. The reviewer says each serving has about 200 calories and 24 to 25 g of protein.
 
-![[Mediterranean Chicken Poppers.MP4]]
-
 ## Ingredients
 - [ ] Ground [[Chicken|chicken]]
 - [ ] Spices, not named in the video

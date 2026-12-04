@@ -13,8 +13,6 @@ status::
 
 Two ingredients do the work. Kiwi in the marinade tenderises the meat, and its acidity keeps the chicken juicy. Baking soda in the potato water breaks down the pectin on the outside, so the potatoes get a craggly, crisp surface.
 
-![[Kiwi Marinated Roast Chicken with Crispy Potatoes.MP4]]
-
 ## Ingredients
 - [ ] 1 whole [[Chicken|chicken]]
 - [ ] 1 whole [[Kiwi]] per chicken

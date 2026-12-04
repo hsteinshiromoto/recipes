@@ -37,5 +37,3 @@ The video gives no quantities; allow 2–3 dates per person.
 ## References
 
 - Instagram reel by [@guinda.guindilla](https://www.instagram.com/guinda.guindilla/)
-
-![[Dates with Gorgonzola and Anchovies.mov]]
