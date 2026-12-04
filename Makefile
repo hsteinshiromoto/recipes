@@ -23,9 +23,31 @@ DOCKER_PARENT_IMAGE=ubuntu:24.04
 
 BUILD_DATE=$(shell date +%Y%m%d-%H:%M:%S)
 
+MEDIA_INGEST ?= $(HOME)/Projects/media-ingest
+
 # ---
 # Commands
 # ---
+
+## Ingest a media file into this vault: make media-ingest FILE=_attachments_/x.mp4 TITLE="…"
+media-ingest:
+	nix run $(MEDIA_INGEST) -- ingest "$(FILE)" --title "$(TITLE)"
+
+## Print the discovered media.toml and every resolved path
+media-config:
+	@echo "vault: $$(git rev-parse --show-toplevel)"; cat media.toml
+
+## Scan tmp/ citations (dry-run)
+media-migrate:
+	nix run $(MEDIA_INGEST) -- migrate --dry-run
+
+## Re-hash ingested media and report drift
+media-verify:
+	nix run $(MEDIA_INGEST) -- verify
+
+## Set up Git LFS patterns for archived media
+lfs-setup:
+	git lfs install --local
 
 ## Create index file
 index:
