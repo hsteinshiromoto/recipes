@@ -6,7 +6,7 @@ status:
 
 # Grains
 
-How to cook grains — quinoa, porridge, or mixed grains — in the [[Cosori Rice Cooker]].
+How to cook grains — quinoa, porridge, or mixed grains — in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Use the measuring cup to measure uncooked grains, such as quinoa. Overfill the cup, then level it off to get an accurate measurement.
 2. Place the grains in the inner pot and add the appropriate amount of water. You can reference the water level markings printed on the inside of the inner pot.
@@ -18,4 +18,4 @@ How to cook grains — quinoa, porridge, or mixed grains — in the [[Cosori Ric
 7. The rice cooker will beep several times when finished and automatically switch to the Keep Warm function. The display will show how much time has passed since cooking finished. Tap CANCEL twice to stop the Keep Warm function.
    - a. Keep Warm can last up to 24 hours, but avoid leaving cooked grain in the rice cooker for more than 3 hours.
 
-See also: [[Cooking Functions Quick Reference Charts]]
+See also: [Cooking Functions Quick Reference Charts](Cooking%20Functions%20Quick%20Reference%20Charts.md)

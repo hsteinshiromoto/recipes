@@ -15,27 +15,27 @@ date modified: Wednesday, 28th December 2022, 23:44:15
 
 ## Ingredients
 
-* [[Bacon]] thinly sliced, about 0.5 package, as needed
-* 2.5g Yellow [[mustard]] seed
-* 2.5g [[Coriander Seed]]
+* [Bacon](Ingredients/bacon.md) thinly sliced, about 0.5 package, as needed
+* 2.5g Yellow [mustard](Ingredients/mustard.md) seed
+* 2.5g [Coriander Seed](Ingredients/Coriander%20Seed.md)
 * 1.5g Black pepper
-* 1.3g [[Allspice]]
-* 0.75g [[Clove]]
+* 1.3g [Allspice](Ingredients/allspice.md)
+* 0.75g [Clove](Ingredients/clove.md)
 * 15g Salt
-* 1.5g [[Prague Powder]] No. 1
-* 550g [[Pork shoulder]]
-* 200g [[Pork liver]]
-* 150g Slab [[bacon]] for the filling
+* 1.5g [Prague Powder](Ingredients/prague%20powder.md) No. 1
+* 550g [Pork shoulder](Ingredients/pork%20shoulder.md)
+* 200g [Pork liver](Ingredients/pork%20liver.md)
+* 150g Slab [bacon](Ingredients/bacon.md) for the filling
 * 37.5g Bread such as sourdough, crust removed
-* 50g [[Egg]] about 1 whole
+* 50g [Egg](Ingredients/Egg.md) about 1 whole
 * 37.5g Milk whole
 * Cold water, as needed
 * Ice, as needed
-* 25g Dried [[cramberries]]
-* 50g [[Pistachios]]
-* 40g [[Sauternes]] (or other dessert wine) / [[Gewurztraminer]]
-* 1.5g [[Thyme]], fresh, chopped
-* 2 Sheets of [[Shortcrust Pastry]]
+* 25g Dried [cramberries](Ingredients/cramberries.md)
+* 50g [Pistachios](Ingredients/pistachios.md)
+* 40g [Sauternes](Ingredients/sauternes.md) (or other dessert wine) / [Gewurztraminer](Ingredients/gewurztraminer.md)
+* 1.5g [Thyme](Ingredients/thyme.md), fresh, chopped
+* 2 Sheets of [Shortcrust Pastry](Ingredients/shortcrust%20pastry.md)
 
 ## Equipment
 
@@ -47,46 +47,46 @@ Making pâté at home isn’t difficult, but it is a project. Cooking it the tra
 
 ### 1. Make the Filling
 
-1.a. Before you start cooking, place thinly sliced [[bacon]] (for the lining) and grinder parts in the freezer. We aren’t freezing them through here, just getting them real chill so they are easy to work with.
+1.a. Before you start cooking, place thinly sliced [bacon](Ingredients/bacon.md) (for the lining) and grinder parts in the freezer. We aren’t freezing them through here, just getting them real chill so they are easy to work with.
 
-  * [[Bacon]], thinly sliced, about 0.5 package, as needed
+  * [Bacon](Ingredients/bacon.md), thinly sliced, about 0.5 package, as needed
 
 1.b. Grind those spices in your spice grinder.
 
-   * 2.5g Yellow [[mustard]] seed
-   * 2.5g [[Coriander Seed]]
+   * 2.5g Yellow [mustard](Ingredients/mustard.md) seed
+   * 2.5g [Coriander Seed](Ingredients/Coriander%20Seed.md)
    * 1.5g Black pepper
-   * 1.3g [[Allspice]]
-   * 0.75g [[Clove]]
+   * 1.3g [Allspice](Ingredients/allspice.md)
+   * 0.75g [Clove](Ingredients/clove.md)
 
-1.c. Combine Salts by adding salts to a small [[bowl]] on your digital scale and stir to combine. Set aside.
+1.c. Combine Salts by adding salts to a small [bowl](Equipments/Bowl.md) on your digital scale and stir to combine. Set aside.
 
   * 15g Salt
-  * 1.5g [[Prague Powder]] No. 1
+  * 1.5g [Prague Powder](Ingredients/prague%20powder.md) No. 1
 
-1.d. Chop the meat, season, and get it in the freezer. Cut the shoulder, [[bacon]], and liver into small chunks that will fit into your meat grinder Combine the meats on a tray, and sprinkle generously with your spice mix. Now transfer those meats to the freezer so they can
+1.d. Chop the meat, season, and get it in the freezer. Cut the shoulder, [bacon](Ingredients/bacon.md), and liver into small chunks that will fit into your meat grinder Combine the meats on a tray, and sprinkle generously with your spice mix. Now transfer those meats to the freezer so they can
 
-hang with their buddies, grinder and [[bacon]].
+hang with their buddies, grinder and [bacon](Ingredients/bacon.md).
 
-  * 550g [[Pork shoulder]]
-  * 200g [[Pork liver]]
-  * 150g Slab [[bacon]] for the filling
+  * 550g [Pork shoulder](Ingredients/pork%20shoulder.md)
+  * 200g [Pork liver](Ingredients/pork%20liver.md)
+  * 150g Slab [bacon](Ingredients/bacon.md) for the filling
 
 ### 2. Make the Binder (Panade)
 
 * 37.5g Bread such as sourdough, crust removed
-* 50g [[Egg]] about 1 whole
+* 50g [Egg](Ingredients/Egg.md) about 1 whole
 * 37.5g Milk whole
 
 2.a. Remove the crust from your bread, and discard. (We discard the crust into our mouths as a snack, but you do you.) Chop bread into cubes; you’ll need to end up with about 37.5g.
 
-2.b. Add bread, [[Egg|egg]], and milk to a [[bowl]], and blend with an immersion blender until you get a smooth, pastelike texture.
+2.b. Add bread, [egg](Ingredients/Egg.md), and milk to a [bowl](Equipments/Bowl.md), and blend with an immersion blender until you get a smooth, pastelike texture.
 
 Store in the fridge.
 
-### 3. Line Terrine Molds with [[bacon]]
+### 3. Line Terrine Molds with [bacon](Ingredients/bacon.md)
 
-3.a. Lining your molds with [[bacon]] (or other sources of fat, like pork caul or poultry skin) is always optional, but it will make your pâté look and taste great. If you aren’t lining your loaves, we still suggest following the steps for wrapping them in plastic so that they will slide right out of the molds after you cook them.
+3.a. Lining your molds with [bacon](Ingredients/bacon.md) (or other sources of fat, like pork caul or poultry skin) is always optional, but it will make your pâté look and taste great. If you aren’t lining your loaves, we still suggest following the steps for wrapping them in plastic so that they will slide right out of the molds after you cook them.
 
 3.b. Wrap mold with plastic. Dip a clean kitchen towel in ice water, and dab the insides of your terrine molds all over. This will help prevent the plastic wrap from sticking. You can use cooking spray instead if you want.
 
@@ -95,11 +95,11 @@ Line the molds with plastic wrap, and use the damp towel to press the plastic to
 * Cold water, as needed
 * Ice, as needed
 
-3.c. Add [[bacon]]:
+3.c. Add [bacon](Ingredients/bacon.md):
 
-* [[Bacon]], thinly sliced, about 1 package, as needed
+* [Bacon](Ingredients/bacon.md), thinly sliced, about 1 package, as needed
 
-Working from one end of a terrine mold to the other, line with [[bacon]] strips. Push the strips gently into the corners, and let them overlap so that they cover all surfaces. The strips should hang over the sides of the terrines—we’ll be covering the pâté with those in a minute.
+Working from one end of a terrine mold to the other, line with [bacon](Ingredients/bacon.md) strips. Push the strips gently into the corners, and let them overlap so that they cover all surfaces. The strips should hang over the sides of the terrines—we’ll be covering the pâté with those in a minute.
 
 ### 4. Fill Paté
 
@@ -108,16 +108,16 @@ Working from one end of a terrine mold to the other, line with [[bacon]] strips.
 * Cold water, as needed
 * Ice, as needed
 
-Set up an ice bath. Remove the grinder parts from the freezer, and reassemble them. Grab the meat chunks, and grind them coarsely, working as quickly as possible. Store ground meat in a [[bowl]] over your ice bath.
+Set up an ice bath. Remove the grinder parts from the freezer, and reassemble them. Grab the meat chunks, and grind them coarsely, working as quickly as possible. Store ground meat in a [bowl](Equipments/Bowl.md) over your ice bath.
 
 4.b. Add the binder (panade) and garnishes
 
-* 25g [[Cramberries]]
-* 50g [[Pistachios]]
-* 40g [[Sauternes]] (or other dessert wine) / [[Gewurztraminer]]
-* 1.5g [[Thyme]], fresh, chopped
+* 25g [Cramberries](Ingredients/cramberries.md)
+* 50g [Pistachios](Ingredients/pistachios.md)
+* 40g [Sauternes](Ingredients/sauternes.md) (or other dessert wine) / [Gewurztraminer](Ingredients/gewurztraminer.md)
+* 1.5g [Thyme](Ingredients/thyme.md), fresh, chopped
 
-Add the panade to the ground meat and stir just until combined. Stir in [[cramberries]], [[pistachios]], wine, and [[thyme]].
+Add the panade to the ground meat and stir just until combined. Stir in [cramberries](Ingredients/cramberries.md), [pistachios](Ingredients/pistachios.md), wine, and [thyme](Ingredients/thyme.md).
 
 4.c. Pack terrine molds
 
@@ -129,7 +129,7 @@ NOTE: You can fill the terrine molds all the way to the top if you want. Just ke
 
 * Cook 2 hours at 167 °F / 75 °C
 
-Grab a large roasting pan or some other [[oven]]-safe vessel that your terrine molds will fit into easily. Place two chopsticks on the bottom of the pan.
+Grab a large roasting pan or some other [oven](Equipments/oven.md)-safe vessel that your terrine molds will fit into easily. Place two chopsticks on the bottom of the pan.
 
 Add the terrine molds so that they sit atop the chopsticks. This trick will allow water to get underneath and help your pâté cook evenly.
 
@@ -153,14 +153,14 @@ Remove the plastic, wipe away any excess fat and gelatin that have accumulated, 
 
 To store, keep the pâté wrapped in the plastic. It will last for about a month or so in the fridge.
 
-### 7. Wrap the [[shortcrust pastry]]
+### 7. Wrap the [shortcrust pastry](Ingredients/shortcrust%20pastry.md)
 
-* 2 Sheets of [[Shortcrust Pastry]]
-* Yolks for [[Egg|egg]] wash
+* 2 Sheets of [Shortcrust Pastry](Ingredients/shortcrust%20pastry.md)
+* Yolks for [egg](Ingredients/Egg.md) wash
 
-Open the sheets and wash them with [[Egg|egg]] yolks.
+Open the sheets and wash them with [egg](Ingredients/Egg.md) yolks.
 
-Wrap the pastry around the pâté, and place it in the [[oven]] at 220 °C for 20 minutes.
+Wrap the pastry around the pâté, and place it in the [oven](Equipments/oven.md) at 220 °C for 20 minutes.
 
 ## Reference
 

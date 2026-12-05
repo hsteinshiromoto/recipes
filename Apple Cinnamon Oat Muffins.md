@@ -14,14 +14,14 @@ status::
 Flourless muffins that taste like apple pie. The honey is the only sweetener. The reviewer says each muffin has 90 calories and rates them 9.275 out of 10.
 
 ## Ingredients
-- [ ] 2 [[Apple|apples]], grated
-- [ ] 2 cups old fashioned rolled [[Oats|oats]]
-- [ ] 2 fresh [[Egg|eggs]]
-- [ ] 1/4 cup raw [[Honey|honey]]
-- [ ] 1 tsp [[Cinnamon|cinnamon]], or more
+- [ ] 2 [apples](Ingredients/Apple.md), grated
+- [ ] 2 cups old fashioned rolled [oats](Ingredients/Rolled%20Oats.md)
+- [ ] 2 fresh [eggs](Ingredients/Egg.md)
+- [ ] 1/4 cup raw [honey](Ingredients/Honey.md)
+- [ ] 1 tsp [cinnamon](Ingredients/Cinnamon.md), or more
 
 ## Equipment
-- [[Bowl]]
+- [Bowl](Equipments/Bowl.md)
 - Muffin tin with liners
 - Oven
 

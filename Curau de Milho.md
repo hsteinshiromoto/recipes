@@ -15,7 +15,7 @@ date modified: Tuesday, 4th July 2023, 21:26:22
 
 ## Ingredients
 
-- 4 [[corn]] in the cob
+- 4 [corn](Ingredients/Corn.md) in the cob
 - 3/4 of tablespoon of sugar
 - 2 cups of milk
 

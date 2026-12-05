@@ -6,7 +6,7 @@ status:
 
 # Jam / Sauce
 
-How to make jams and sauces in the [[Cosori Rice Cooker]].
+How to make jams and sauces in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Place the inner pot in the rice cooker. You can cook with the lid open or closed.
    - a. Keep the lid open if you are making jams or fruit compotes.

@@ -82,11 +82,11 @@ status:: draft
 # Recipe Name
 
 ## Ingredients
-- [ ] [[ingredient 1]] - quantity
-- [ ] [[ingredient 2]] - quantity
+- [ ] [ingredient 1](Ingredients/Ingredient%201.md) - quantity
+- [ ] [ingredient 2](Ingredients/Ingredient%202.md) - quantity
 
 ## Equipment
-- [[equipment name]]
+- [equipment name](Equipments/Equipment%20Name.md)
 
 ## Instructions
 1. Step one.
@@ -96,8 +96,9 @@ status:: draft
 ```
 
 **Rules for new recipes:**
-- Use `[[wiki-links]]` for ALL ingredients, linking to files in `Ingredients/`
-- Use `[[wiki-links]]` for ALL equipment, linking to files in `Equipments/`
+- Use a Markdown link with a path relative to the note for ALL ingredients, linking to files in `Ingredients/`, for example `[butter](Ingredients/Butter.md)` from the vault root or `[butter](../../Ingredients/Butter.md)` from `plans/YYYY-WNN/`
+- Use a Markdown link with a relative path for ALL equipment, linking to files in `Equipments/`
+- Link to the file, not to an alias: open the file to get its exact name, and write each space as `%20`. Never write a `[[wiki-link]]` in the note body
 - Set `status:: draft` for all new recipes
 - Set `author:: Chef Agent`
 - Save new recipe files to the vault root directory using the `Write` tool
@@ -136,21 +137,21 @@ max_cook_time: "[N] min"
 ## Monday YYYY-MM-DD
 
 ### Breakfast
-- [[Recipe Name]] (serves X, cook: Y min)
+- [Recipe Name](../../Recipe%20Name.md) (serves X, cook: Y min)
   - Scaling: adjust to Z servings
 
 ### Morning Snack
 - Description (e.g., "Greek yogurt with berries and nuts")
 
 ### Lunch
-- [[Recipe Name]] (serves X, cook: Y min)
+- [Recipe Name](../../Recipe%20Name.md) (serves X, cook: Y min)
   - Notes: uses leftover chicken from Sunday dinner
 
 ### Afternoon Snack
 - Description (e.g., "Apple slices with peanut butter")
 
 ### Dinner
-- [[Recipe Name]] (serves X, cook: Y min)
+- [Recipe Name](../../Recipe%20Name.md) (serves X, cook: Y min)
 
 ## Tuesday YYYY-MM-DD
 ...
@@ -161,25 +162,25 @@ max_cook_time: "[N] min"
 ## Ingredient Summary
 
 ### Produce
-- [ ] [[ingredient]] - total quantity needed across all meals
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed across all meals
 
 ### Protein
-- [ ] [[ingredient]] - total quantity needed
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed
 
 ### Dairy
-- [ ] [[ingredient]] - total quantity needed
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed
 
 ### Grains & Bread
-- [ ] [[ingredient]] - total quantity needed
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed
 
 ### Pantry
-- [ ] [[ingredient]] - total quantity needed
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed
 
 ### Frozen
-- [ ] [[ingredient]] - total quantity needed
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed
 
 ### Other
-- [ ] [[ingredient]] - total quantity needed
+- [ ] [ingredient](../../Ingredients/Ingredient.md) - total quantity needed
 
 ## Prep Strategy
 - **Sunday prep**: List batch cooking tasks (e.g., "marinate chicken, cook rice, wash and chop vegetables")

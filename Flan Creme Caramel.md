@@ -21,7 +21,7 @@ status:: todo
 
 # Flan Crème Caramel
 
-Scaled for the [[Nordic Ware Formed Tube Cake Pan 12 Cup]]. Original ChefSteps recipe uses sous vide jars; adapted here for oven bain-marie. Scale factor: **1.4×** the original base recipe.
+Scaled for the [Nordic Ware Formed Tube Cake Pan 12 Cup](Equipments/Nordic%20Ware%20Formed%20Tube%20Cake%20Pan%2012%20Cup.md). Original ChefSteps recipe uses sous vide jars; adapted here for oven bain-marie. Scale factor: **1.4×** the original base recipe.
 
 ## Ingredients
 
@@ -29,27 +29,27 @@ Scaled for the [[Nordic Ware Formed Tube Cake Pan 12 Cup]]. Original ChefSteps r
 
 | Ingredient | Original (9 serves) | Scaled 1.4× (12-cup pan) |
 |---|---|---|
-| [[Caster sugar]] | 350 g | 500 g |
+| [Caster sugar](Ingredients/Caster%20Sugar.md) | 350 g | 500 g |
 | Water | 50 g | 70 g |
 
 ### Custard
 
 | Ingredient | Original (9 serves) | Scaled 1.4× (12-cup pan) |
 |---|---|---|
-| [[Egg\|Whole eggs]] | 250 g (~5 large eggs) | 350 g (~7 large eggs) |
-| [[Caster sugar]] | 250 g | 350 g |
-| [[Salt]] | 4 g | 6 g |
-| [[Egg\|Egg yolks]] | 125 g (~7 yolks) | 175 g (~10 yolks) |
-| [[Milk\|Whole milk]] | 750 g | 1,050 g |
-| [[Heavy Cream]] | 500 g | 700 g |
+| [Whole eggs](Ingredients/Egg.md) | 250 g (~5 large eggs) | 350 g (~7 large eggs) |
+| [Caster sugar](Ingredients/Caster%20Sugar.md) | 250 g | 350 g |
+| [Salt](Ingredients/Salt.md) | 4 g | 6 g |
+| [Egg yolks](Ingredients/Egg.md) | 125 g (~7 yolks) | 175 g (~10 yolks) |
+| [Whole milk](Ingredients/Milk.md) | 750 g | 1,050 g |
+| [Heavy Cream](Ingredients/Heavy%20Cream.md) | 500 g | 700 g |
 
 ## Equipment
 
-- [[Nordic Ware Formed Tube Cake Pan 12 Cup]]
+- [Nordic Ware Formed Tube Cake Pan 12 Cup](Equipments/Nordic%20Ware%20Formed%20Tube%20Cake%20Pan%2012%20Cup.md)
 - Large roasting pan (for bain-marie)
 - Candy thermometer (optional)
-- [[Strainer|Fine-mesh strainer]]
-- [[Bowl]]
+- [Fine-mesh strainer](Equipments/strainer.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

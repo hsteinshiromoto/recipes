@@ -14,29 +14,29 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Sweet Potato]] - 3 medium (approx 200g each), scrubbed (autumn seasonal)
-- [ ] [[Chickpeas]] - 1 x 400g can, drained and rinsed
-- [ ] [[Tomato]] - 1 x 400g can diced tomatoes
-- [ ] [[Onion]] - 1 small, finely diced
-- [ ] [[Garlic]] - 2 cloves, minced
-- [ ] [[Ginger]] - 1cm knob, grated
-- [ ] [[Cumin]] - 1 tsp ground
-- [ ] [[Coriander Seed]] - 1/2 tsp ground
-- [ ] [[Turmeric]] - 1/4 tsp
-- [ ] [[Garam Masala]] - 1/2 tsp
-- [ ] [[Smoked Paprika]] - 1/2 tsp
-- [ ] [[Chilli Flakes]] - pinch
-- [ ] [[Greek Yoghurt]] - 3 tbsp fat-free
-- [ ] [[Cilantro]] - handful, chopped
-- [ ] [[Lemon]] - 1/2, juiced
+- [ ] [Sweet Potato](Ingredients/Sweet%20Potato.md) - 3 medium (approx 200g each), scrubbed (autumn seasonal)
+- [ ] [Chickpeas](Ingredients/Chickpeas.md) - 1 x 400g can, drained and rinsed
+- [ ] [Tomato](Ingredients/Tomato.md) - 1 x 400g can diced tomatoes
+- [ ] [Onion](Ingredients/Onion.md) - 1 small, finely diced
+- [ ] [Garlic](Ingredients/Garlic.md) - 2 cloves, minced
+- [ ] [Ginger](Ingredients/ginger.md) - 1cm knob, grated
+- [ ] [Cumin](Ingredients/Cumin.md) - 1 tsp ground
+- [ ] [Coriander Seed](Ingredients/Coriander%20Seed.md) - 1/2 tsp ground
+- [ ] [Turmeric](Ingredients/Turmeric.md) - 1/4 tsp
+- [ ] [Garam Masala](Ingredients/Garam%20Masala.md) - 1/2 tsp
+- [ ] [Smoked Paprika](Ingredients/Smoked%20Paprika.md) - 1/2 tsp
+- [ ] [Chilli Flakes](Ingredients/Chilli%20Flakes.md) - pinch
+- [ ] [Greek Yoghurt](Ingredients/Greek%20Yoghurt.md) - 3 tbsp fat-free
+- [ ] [Cilantro](Ingredients/Cilantro.md) - handful, chopped
+- [ ] [Lemon](Ingredients/Lemon.md) - 1/2, juiced
 - [ ] Olive oil - 1 tsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Oven]]
-- [[Baking tray]]
-- [[Wok]]
+- [Oven](Equipments/oven.md)
+- [Baking tray](Equipments/Baking%20tray.md)
+- [Wok](Equipments/wok.md)
 
 ## Instructions
 

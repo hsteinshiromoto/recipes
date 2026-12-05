@@ -5,7 +5,7 @@ alias:
 date created: Monday, 19th August 2024, 21:53:32
 ---
 
-author:: [[Middle Eats]]
+author:: [Middle Eats](Middle%20Eats.md)
 cooking_time:: [mins]
 preparation_time:: [mins]
 serves:: [int]
@@ -18,34 +18,34 @@ status::
 
 ### Chicken Marinate
 
-- 1kg (2lbs) Boneless skinless [[Chicken Thighs|chicken thighs]]
+- 1kg (2lbs) Boneless skinless [chicken thighs](Ingredients/Chicken%20Thighs.md)
 - 4-6 Garlic cloves
-- 4 [[Bay Leaves]]
-- 1 Cup of [[Yoghurt]]
-- 4 Tbsp [[tomato paste]]
-- 3 Tbsp [[Lemon|lemon juice]]
+- 4 [Bay Leaves](Ingredients/Bay%20Leaves.md)
+- 1 Cup of [Yoghurt](Ingredients/Yoghurt.md)
+- 4 Tbsp [tomato paste](Ingredients/Tomato%20Paste.md)
+- 3 Tbsp [lemon juice](Ingredients/Lemon.md)
 - 1 Tbsp Olive Oil
 - 1 Tbsp White Vinegar
 - 2 Tsp Salt
-- 1 Tsp Ground [[Cumin]]
-- 1 Tsp [[Garlic Power|garlic powder]]
-- 1 Tsp Boharat or [[Pimento|pimento]]
-- 1 Tsp [[Onion Powder]]
-- 1/2 Tsp [[Chilli Flakes|chilli flakes]]
-- 1/2 Tsp Ground [[Coriander Seed|Coriander seeds]]
-- 1/2 Tsp [[Cinnamon]]
-- 1/2 Tsp [[Smoked Paprika]]
-- 1/2 Tsp [[Turmeric]]
+- 1 Tsp Ground [Cumin](Ingredients/Cumin.md)
+- 1 Tsp [garlic powder](Ingredients/Garlic%20Power.md)
+- 1 Tsp Boharat or [pimento](Ingredients/Pimento.md)
+- 1 Tsp [Onion Powder](Ingredients/Onion%20Powder.md)
+- 1/2 Tsp [chilli flakes](Ingredients/Chilli%20Flakes.md)
+- 1/2 Tsp Ground [Coriander seeds](Ingredients/Coriander%20Seed.md)
+- 1/2 Tsp [Cinnamon](Ingredients/Cinnamon.md)
+- 1/2 Tsp [Smoked Paprika](Ingredients/Smoked%20Paprika.md)
+- 1/2 Tsp [Turmeric](Ingredients/Turmeric.md)
 - 1/2 Tsp Black Pepper
-- 1/2 Tsp Ground [[Ginger]]
-- 1/2 Tsp [[Cloves]]
-- 1/4 Tsp [[Nutmeg]]
-- 1/4 Tsp [[Cardamon Powder|cardamon powder]]
+- 1/2 Tsp Ground [Ginger](Ingredients/ginger.md)
+- 1/2 Tsp [Cloves](Ingredients/Cloves.md)
+- 1/4 Tsp [Nutmeg](Ingredients/Nutmeg.md)
+- 1/4 Tsp [cardamon powder](Ingredients/Cardamon%20Powder.md)
 
 ### Sandwich Ingredients
 
 - Lavash or Lebanese bread
-- Salty Lebanese pickled cucumbers or [[Pickles|cornichons]]
+- Salty Lebanese pickled cucumbers or [cornichons](Ingredients/Pickles.md)
 - Toum sauce
 - Chilli sauce
 

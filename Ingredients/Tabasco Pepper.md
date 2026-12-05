@@ -3,7 +3,7 @@ alias: [tabasco, tabasco chilli]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]]
+related_ingredients:: [Chilli](Chilli.md)
 origin:: Louisiana, USA
 heat_level:: 30,000–50,000 SHU (Hot)
 tasteatlas_rating:: N/A
@@ -15,6 +15,6 @@ Best known for its use in Louisiana's Tabasco sauce, this small chilli ripens fr
 - **Culinary use:** Hot sauces
 - **Ripening:** Yellow → Orange → Red
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Tabasco Pepper.jpg]]
+![](../_attachments_/Tabasco%20Pepper.jpg)

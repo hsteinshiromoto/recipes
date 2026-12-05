@@ -6,7 +6,7 @@ status:
 
 # Slow Cook
 
-How to slow cook in the [[Cosori Rice Cooker]].
+How to slow cook in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Place food in the inner pot.
    - a. Do not fill past the 10-cup long grain white rice water level marking.

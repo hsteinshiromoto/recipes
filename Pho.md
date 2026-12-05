@@ -14,55 +14,55 @@ date modified: Thursday, 19th January 2023, 22:03:43
 
 ### Broth
 
-- 2.2-2.7 kg [[beef bone]] (knuckle and marrow)
-- 450g [[chuck roast]]
+- 2.2-2.7 kg [beef bone](Ingredients/Beef%20Bone.md) (knuckle and marrow)
+- 450g [chuck roast](Ingredients/Chuck%20Roast.md)
 - 5.25l water
-- 2 large yellow [[Onion|onions]]
-- 1 large whole piece of [[ginger]]
-- 5 [[clove|cloves]], toasted
-- 5-6 [[star anise]], toasted
-- 3 [[black cardamom]] pods (optional)
-- 35g (1/3 cup) [[Coriander Seed|coriander seeds]], toasted
-- 1 [[cinnamon]] stick, toasted
-- 60ml (1/4 cup) [[Fish Sauce]]
+- 2 large yellow [onions](Ingredients/Onion.md)
+- 1 large whole piece of [ginger](Ingredients/ginger.md)
+- 5 [cloves](Ingredients/clove.md), toasted
+- 5-6 [star anise](Ingredients/Star%20Anise.md), toasted
+- 3 [black cardamom](Ingredients/Black%20Cardamom.md) pods (optional)
+- 35g (1/3 cup) [coriander seeds](Ingredients/Coriander%20Seed.md), toasted
+- 1 [cinnamon](Ingredients/Cinnamon.md) stick, toasted
+- 60ml (1/4 cup) [Fish Sauce](Ingredients/Fish%20Sauce.md)
 - 22g (1.5 tablespoons) brown sugar
-- Stems from 1 bunch of [[cilantro]]
-- More [[Fish Sauce]] and brown sugar (to taste)
+- Stems from 1 bunch of [cilantro](Ingredients/Cilantro.md)
+- More [Fish Sauce](Ingredients/Fish%20Sauce.md) and brown sugar (to taste)
 
-### For The [[Bowl|Bowls]]
+### For The [Bowls](Equipments/Bowl.md)
 
-- Cooked [[Rice Noodles]]
-- Thinly sliced [[flank steak]]
-- Cooked [[chuck roast]] from broth
+- Cooked [Rice Noodles](Ingredients/rice%20noodles.md)
+- Thinly sliced [flank steak](Ingredients/Flank%20Steak.md)
+- Cooked [chuck roast](Ingredients/Chuck%20Roast.md) from broth
 - Thinly sliced Thai chillies
-- Thinly sliced sweet white [[Onion]]
-- [[Thai basil]]
-- [[Cilantro]]
-- [[Mint]]
+- Thinly sliced sweet white [Onion](Ingredients/Onion.md)
+- [Thai basil](Ingredients/Thai%20basil.md)
+- [Cilantro](Ingredients/Cilantro.md)
+- [Mint](Ingredients/mint.md)
 
 ## Instructions
 
 ### Broth Method
 
-1. Start by placing the meat and bones on a foil lined baking sheet and spray with cooking oil. Roast in a 475F [[oven]] for 30-45 minutes.
-2. Set the aromatics like [[ginger]] and [[Onion|onions]] onto a foil lined baking sheet, coat in oil, and put under the broiler for 10-12 minutes.
-3. Sear the [[chuck roast]] on all sides on a ripping hot oiled medium skillet. 2-3 minutes per side. Place to the side.
+1. Start by placing the meat and bones on a foil lined baking sheet and spray with cooking oil. Roast in a 475F [oven](Equipments/oven.md) for 30-45 minutes.
+2. Set the aromatics like [ginger](Ingredients/ginger.md) and [onions](Ingredients/Onion.md) onto a foil lined baking sheet, coat in oil, and put under the broiler for 10-12 minutes.
+3. Sear the [chuck roast](Ingredients/Chuck%20Roast.md) on all sides on a ripping hot oiled medium skillet. 2-3 minutes per side. Place to the side.
 4. Add all the bones to a large stock pot covered with cold water. Let sit for 5 minutes.
 5. Place on the stove and slowly bring to a simmer. Skim off any scum and foam.
-6. Once simmering, add in the [[Onion|onions]], [[ginger]], seared [[chuck roast]] with [[clove|cloves]], [[star anise]], cardamom pods, [[Coriander Seed|coriander seeds]], [[cinnamon]] stick, [[Fish Sauce]], and brown sugar. Mix to combine then let simmer uncovered for 2 hours.
-7. After 2 hours, remove the [[chuck roast]] and simmer for another 2 hours.
-8. Remove all the bones and drain into a large pot through a mesh [[strainer]].
-9. Season with a few splashes of [[Fish Sauce]] and pinches of brown sugar.
-10. While still hot add in the stems of a bunch of [[cilantro]] leaves wrapped in tied cheesecloth to steep in the broth for 15 minutes before removing.
+6. Once simmering, add in the [onions](Ingredients/Onion.md), [ginger](Ingredients/ginger.md), seared [chuck roast](Ingredients/Chuck%20Roast.md) with [cloves](Ingredients/clove.md), [star anise](Ingredients/Star%20Anise.md), cardamom pods, [coriander seeds](Ingredients/Coriander%20Seed.md), [cinnamon](Ingredients/Cinnamon.md) stick, [Fish Sauce](Ingredients/Fish%20Sauce.md), and brown sugar. Mix to combine then let simmer uncovered for 2 hours.
+7. After 2 hours, remove the [chuck roast](Ingredients/Chuck%20Roast.md) and simmer for another 2 hours.
+8. Remove all the bones and drain into a large pot through a mesh [strainer](Equipments/strainer.md).
+9. Season with a few splashes of [Fish Sauce](Ingredients/Fish%20Sauce.md) and pinches of brown sugar.
+10. While still hot add in the stems of a bunch of [cilantro](Ingredients/Cilantro.md) leaves wrapped in tied cheesecloth to steep in the broth for 15 minutes before removing.
 
 ### Assembly Method
 
-1. Start by cooking [[rice noodles]] to package instructions.
-2. Toss together all the desired herb ingredients in a small [[bowl]].
-3. Thinly slice thai chillies and [[flank steak]] (across the grain), as well as the [[chuck roast]].
-4. Cut the limes into wedges or cheeks and slice the white [[Onion|onions]].
-5. Place cooked noodles at the bottom of the [[bowl]] top with [[flank steak]] and [[chuck roast]] then cover with boiling hot broth.
-6. Top with sliced white [[Onion|onions]], sliced chiles, herbs salad, and [[lime]] wedges in.
+1. Start by cooking [rice noodles](Ingredients/rice%20noodles.md) to package instructions.
+2. Toss together all the desired herb ingredients in a small [bowl](Equipments/Bowl.md).
+3. Thinly slice thai chillies and [flank steak](Ingredients/Flank%20Steak.md) (across the grain), as well as the [chuck roast](Ingredients/Chuck%20Roast.md).
+4. Cut the limes into wedges or cheeks and slice the white [onions](Ingredients/Onion.md).
+5. Place cooked noodles at the bottom of the [bowl](Equipments/Bowl.md) top with [flank steak](Ingredients/Flank%20Steak.md) and [chuck roast](Ingredients/Chuck%20Roast.md) then cover with boiling hot broth.
+6. Top with sliced white [onions](Ingredients/Onion.md), sliced chiles, herbs salad, and [lime](Ingredients/Lime.md) wedges in.
 
 ## References
 

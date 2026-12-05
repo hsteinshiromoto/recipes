@@ -16,17 +16,17 @@ A cold, high-protein spread that lives in a tub in the fridge. Everything goes i
 The video claims 34 g of protein per serve but gives no serve size and no quantities, so the number cannot be checked.
 
 ## Ingredients
-- [ ] Hard-boiled [[Egg|eggs]]
-- [ ] Cooked [[Chicken Breast|chicken breast]]
-- [ ] [[Greek Yoghurt|Greek yoghurt]]
-- [ ] Light [[Mayonnaise|mayonnaise]]
-- [ ] Cooked [[bacon|bacon]]
-- [ ] [[Parmesan|parmesan]]
-- [ ] [[Dijon Mustard|Dijon mustard]]
+- [ ] Hard-boiled [eggs](Ingredients/Egg.md)
+- [ ] Cooked [chicken breast](Ingredients/chicken%20breast.md)
+- [ ] [Greek yoghurt](Ingredients/Greek%20Yoghurt.md)
+- [ ] Light [mayonnaise](Ingredients/Mayonnaise.md)
+- [ ] Cooked [bacon](Ingredients/bacon.md)
+- [ ] [parmesan](Ingredients/Parmiggiano.md)
+- [ ] [Dijon mustard](Ingredients/Dijon%20mustard.md)
 - [ ] Dried herbs
 
 ## Equipment
-- [[Bowl|bowl]]
+- [bowl](Equipments/Bowl.md)
 - Pizza cutter, or a fork
 
 ## Instructions

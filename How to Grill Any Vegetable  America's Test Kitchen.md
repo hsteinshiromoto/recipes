@@ -5,11 +5,11 @@ tags: []
 date created: Saturday, 6th July 2024, 12:39:13
 ---
 
-author:: [[Liz BOMZE]]
+author:: [Liz BOMZE](Liz%20BOMZE.md)
 cooking_time::
 preparation_time::
 serves::
-source:: [[America's Test Kitchen]]
+source:: [America's Test Kitchen](America's%20Test%20Kitchen.md)
 status::
 
 # How to Grill Any Vegetable | America's Test Kitchen
@@ -66,7 +66,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Asparagus on the grill being turned with tongs,](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledCaesarAsparagus_Charred-17_xpsib5)
 
-### [[Asparagus]]
+### [Asparagus](Ingredients/Asparagus.md)
 
 - Prep: Trim bottom inch of spears; [peel lower third](https://www.americastestkitchen.com/cooksillustrated/how_tos/9894-dont-snap-asparagus-peel-it) down to white flesh 
 - Cook Time: 4 to 10 minutes, turning once
@@ -74,7 +74,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled baby bok choy on a plate. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_TeriyakiChickenSkewersGrilledBokChoy-41_x4noka)
 
-### [[Bok Choy|Baby Bok Choy]]
+### [Baby Bok Choy](Ingredients/Bok%20Choy.md)
 
 - Prep: Halve heads lengthwise through stem; rinse but don’t dry
 - Cook Time: 6 to 7 minutes, turning once
@@ -82,7 +82,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled corn with the charred husk being removed with tongs. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledCornOnTheCob_StripHusk_04_nadrug)
 
-### [[Corn]]
+### [Corn](Ingredients/Corn.md)
 
 - Prep: Remove all but innermost layer of husk; snip off silk 
 - Cook Time: 8 to 10 minutes, turning every 1½ to 2 minutes 
@@ -90,7 +90,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Eggplant coins being flipped on a grill with tongs. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledEggplant_3744_vmhp9v)
 
-### [[Eggplant]]
+### [Eggplant](Ingredients/Eggplant.md)
 
 - Prep: Slice crosswise into ¾-inch-thick rounds
 - Cook Time: 8 to 10 minutes, turning once
@@ -98,7 +98,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled fennel on a plate of scallops.](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_Grilled_Sea_Scallops_and_Fennel_with_Grapefruit_Salsa_20_m4kijz)
 
-### [[Fennel]]
+### [Fennel](Ingredients/Fennel.md)
 
 - Prep: Trim fronds and cut thin slice from base. Slice bulb vertically through base ¼ inch thick, leaving core intact.
 - Cook Time: 7 to 9 minutes, turning once
@@ -106,7 +106,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled cabbage wedges on a grate. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledCabbage_BrowningSides_4577_q8d9u2)
 
-### [[Cabbage|Green Cabbage]]
+### [Green Cabbage](Ingredients/Cabbage.md)
 
 - Prep: Halve and cut into 8 wedges through core
 - Cook Time: 14 to 20 minutes, turning once
@@ -114,7 +114,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled onion coins on skewers. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_Grilled_Onions_027_uzjcav)
 
-### [[Onion|Onions]]
+### [Onions](Ingredients/Onion.md)
 
 - Prep: Cut into ½-inch-thick slices parallel to equator; skewer parallel to work surface
 - Cook Time: 10 to 12 minutes, turning once
@@ -122,7 +122,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled red peppers being flipped with tongs.](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledChickenBreastsRedPepper-AlmondSauce_CookPeppers_0506_pan3b7)
 
-### [[Capsicum|Capsicums]]
+### [Capsicums](Ingredients/Capsicum.md)
 
 - Prep: Halve lengthwise; remove core, seeds, and ribs. Cut each half in thirds lengthwise.
 - Cook Time: 7 to 9 minutes, turning once
@@ -130,7 +130,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled radicchio wedges on a grill. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_radicchio_alla_griglia-46_v6tjdg)
 
-### [[Radicchio]]
+### [Radicchio](Ingredients/Radicchio.md)
 
 - Prep: Quarter heads lengthwise
 - Cook Time: 5 minutes, turning every 1½ minutes until edges are browned and wilted but centers are still slightly firm
@@ -138,7 +138,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled scallions being placed on parchment paper. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledScallions_Transfer-13_othehz)
 
-### [[scallion|Scallions]]
+### [Scallions](Ingredients/scallion.md)
 
 - Prep: Trim root end; discard any loose or wilted outer layers
 - Cook Time: 4 to 5 minutes, turning once
@@ -146,7 +146,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![A grilled tomato half being held by tongs.](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledBreadGrilledTomatoTopping_GrillTomatoes-11_pbqjhk)
 
-### [[Tomato|Tomatoes]]
+### [Tomatoes](Ingredients/Tomato.md)
 
 - Prep: Core and halve along equator
 - Cook Time: 8 to 12 minutes, turning once
@@ -154,7 +154,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ![Grilled zucchini being dressed on a platter. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_Grilled_Zucchini_with_Lemon-Basil_Vinaigrette_405_gpprfp)
 
-### [[Zucchini]]/[[Squash|Summer Squash]]
+### [Zucchini](Ingredients/Zucchini.md)/[Summer Squash](Ingredients/Squash.md)
 
 - Prep: Slice lengthwise into ½‑inch‑thick planks 
 - Cook Time: 8 to 10 minutes, turning once 
@@ -162,7 +162,7 @@ Whether you’re new to grilling or consider yourself a genuine pit master, _Mas
 
 ## Parcook These Vegetables First
 
-Dense or spongy items such as [[cauliflower]], [[Mushroom|mushrooms]], and [[potato|potatoes]] benefit from a stint in the microwave before hitting the grill. Parcooking with a little water not only softens them and helps them shed excess moisture but also collapses air pockets between the cell walls so that the vegetables cook up with tender, resilient bite.  
+Dense or spongy items such as [cauliflower](Ingredients/Cauliflower.md), [mushrooms](Ingredients/Mushroom.md), and [potatoes](Ingredients/potato.md) benefit from a stint in the microwave before hitting the grill. Parcooking with a little water not only softens them and helps them shed excess moisture but also collapses air pockets between the cell walls so that the vegetables cook up with tender, resilient bite.  
 
 **Steam Then Sear:**
 
@@ -178,7 +178,7 @@ Dense or spongy items such as [[cauliflower]], [[Mushroom|mushrooms]], and [[pot
 
 ![Cauliflower wedges being grilled. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_grilled_cauliflower-50_awdo8v)
 
-### [[Cauliflower]]
+### [Cauliflower](Ingredients/Cauliflower.md)
 
 - Prep: Trim outer leaves and cut stem flush with bottom. Cut head through core into 6 equal wedges so that core and florets remain intact.
 - Microwave Time: 14 to 16 minutes
@@ -187,7 +187,7 @@ Dense or spongy items such as [[cauliflower]], [[Mushroom|mushrooms]], and [[pot
 
 ![Mushrooms on the grill. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_Grilled_Mushrooms_021_st926w)
 
-### [[Mushroom|Mushrooms]]
+### [Mushrooms](Ingredients/Mushroom.md)
 
 - Prep: **White/Cremini:** Trim tough ends; halve. **King Oyster:** Trim stems; slice crosswise ¾ inch thick. **Oyster/Maitake:** Trim; tear into 2- to 2½-inch pieces. **Portobello:** Stem; halve caps smaller than 4 inches, quarter if larger
 - Microwave Time: 3 minutes
@@ -196,7 +196,7 @@ Dense or spongy items such as [[cauliflower]], [[Mushroom|mushrooms]], and [[pot
 
 ![Red potatoes halved and grilled. ](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/STP_GrilledPotatoSalad_8367_ogeugz)
 
-### [[potato|Potatoes]]
+### [Potatoes](Ingredients/potato.md)
 
 - Prep: Scrub and cut in half
 - Microwave Time: 8 minutes 
@@ -213,7 +213,7 @@ The grill’s charr-y, smoky savor is seasoning enough, but these accompaniments
 
 Yield: About ¼ cup 
 
-Whisk 2 tablespoons extra-virgin olive oil, 2 teaspoons [[Lemon|lemon]] juice, 1 teaspoon [[Dijon mustard]], 1 teaspoon finely chopped fresh [[rosemary]], 1 small clove minced [[Garlic|garlic]] (about ½ teaspoon), and ½ teaspoon kosher salt in small bowl.
+Whisk 2 tablespoons extra-virgin olive oil, 2 teaspoons [lemon](Ingredients/Lemon.md) juice, 1 teaspoon [Dijon mustard](Ingredients/Dijon%20mustard.md), 1 teaspoon finely chopped fresh [rosemary](Ingredients/rosemary.md), 1 small clove minced [garlic](Ingredients/Garlic.md) (about ½ teaspoon), and ½ teaspoon kosher salt in small bowl.
 
 ![Sriracha-Lime Yogurt Sauce in a cup with a spoon.](https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low,w_416/SFS_Sriracha_lime_yogurt_sauce-12_dmnc5c)
 
@@ -221,7 +221,7 @@ Whisk 2 tablespoons extra-virgin olive oil, 2 teaspoons [[Lemon|lemon]] juice, 1
 
 Yield: About ⅔ cup
 
-Combine ½ cup plain Greek [[Yoghurt|yoghurt]], 1 tablespoon minced fresh [[Cilantro|cilantro]], ½ teaspoon grated [[Lime|lime zest]] plus 1 teaspoon juice, and ½ teaspoon sriracha in small bowl. Season with salt to taste.
+Combine ½ cup plain Greek [yoghurt](Ingredients/Yoghurt.md), 1 tablespoon minced fresh [cilantro](Ingredients/Cilantro.md), ½ teaspoon grated [lime zest](Ingredients/Lime.md) plus 1 teaspoon juice, and ½ teaspoon sriracha in small bowl. Season with salt to taste.
 
 ## References
 

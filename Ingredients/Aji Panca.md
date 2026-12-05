@@ -3,7 +3,7 @@ alias: [ají panca, aji panca]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Aji Amarillo]], [[Rocoto]]
+related_ingredients:: [Chilli](Chilli.md), [Aji Amarillo](Aji%20Amarillo.md), [Rocoto](Rocoto.md)
 origin:: Peru
 heat_level:: 1,000–1,500 SHU (Mild)
 tasteatlas_rating:: 4.3
@@ -15,6 +15,6 @@ A mild Peruvian chilli with a fruity flavor, ají panca is often used dried or m
 - **Culinary use:** Marinades & stews
 - **Common forms:** Dried & paste
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Aji Panca.jpg]]
+![](../_attachments_/Aji%20Panca.jpg)

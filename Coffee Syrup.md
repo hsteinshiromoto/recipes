@@ -14,12 +14,12 @@ date modified: Friday, 6th January 2023, 21:14:29
 
 - 2 Cups Water
 - 2 Cups Sugar
-- 1 Cup Ground [[Coffee]]
+- 1 Cup Ground [Coffee](Ingredients/Coffee.md)
 
 ## Instructions
 
 - Heat Until Dissolved
-- Strain Through [[Coffee Filter]]
+- Strain Through [Coffee Filter](Equipments/coffee%20filter.md)
 
 ## References
 

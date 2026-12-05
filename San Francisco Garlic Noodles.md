@@ -11,17 +11,17 @@ source:: Short video of a cook making Helen An's garlic noodles, creator not rec
 status::
 # San Francisco Garlic Noodles
 
-A fast pantry dish from 1970 that mixes Asian sauces with Parmesan. The original uses 12 cloves of garlic. The cook in the video used fewer. See also [[Chilli Garlic Noodles]].
+A fast pantry dish from 1970 that mixes Asian sauces with Parmesan. The original uses 12 cloves of garlic. The cook in the video used fewer. See also [Chilli Garlic Noodles](Chilli%20Garlic%20Noodles.md).
 
 ## Ingredients
-- [ ] [[Butter]]
-- [ ] [[Garlic]], up to 12 cloves in the original recipe
-- [ ] [[Soy Sauce|soy sauce]]
-- [ ] [[Fish Sauce|fish sauce]]
-- [ ] [[Oyster Sauce|oyster sauce]]
-- [ ] [[Linguine]]
-- [ ] [[Scallion|scallion]], sliced
-- [ ] [[Parmesan|Parmesan cheese]]
+- [ ] [Butter](Ingredients/butter.md)
+- [ ] [Garlic](Ingredients/Garlic.md), up to 12 cloves in the original recipe
+- [ ] [soy sauce](Ingredients/soy%20sauce.md)
+- [ ] [fish sauce](Ingredients/Fish%20Sauce.md)
+- [ ] [oyster sauce](Ingredients/oyster%20sauce.md)
+- [ ] [Linguine](Linguine.md)
+- [ ] [scallion](Ingredients/scallion.md), sliced
+- [ ] [Parmesan cheese](Ingredients/Parmiggiano.md)
 - [ ] Pasta water
 
 The video does not give quantities.

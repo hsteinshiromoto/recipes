@@ -3,7 +3,7 @@ alias: [bhut jolokia, ghost pepper]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Trinidad Moruga Scorpion]]
+related_ingredients:: [Chilli](Chilli.md), [Trinidad Moruga Scorpion](Trinidad%20Moruga%20Scorpion.md)
 origin:: Northeastern India
 heat_level:: 855,000–1,041,427 SHU (Extreme)
 tasteatlas_rating:: 3.5
@@ -15,6 +15,6 @@ Also known as ghost pepper, bhut jolokia is grown in northeastern India. Its ext
 - **Culinary use:** Sauces & pickles
 - **Also known as:** Ghost Pepper
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Bhut Jolokia.jpg]]
+![](../_attachments_/Bhut%20Jolokia.jpg)

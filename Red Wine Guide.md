@@ -10,7 +10,7 @@ status::
 
 Red wine varieties mapped by body (light-bodied: light, delicate, higher acidity → full-bodied: rich, bold, higher tannin) and flavour profile (fruity: bright red fruit, berry, cherry → savory: earthy, herbal, spice).
 
-![[Find Your Red Wine.jpg]]
+![](_attachments_/Find%20Your%20Red%20Wine.jpg)
 
 ## Quadrants
 

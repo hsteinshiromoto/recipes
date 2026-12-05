@@ -3,7 +3,7 @@ alias: [anaheim, anaheim pepper, New Mexico chile]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Poblano]]
+related_ingredients:: [Chilli](Chilli.md), [Poblano](Poblano.md)
 origin:: USA
 heat_level:: 500–2,500 SHU (Mild)
 tasteatlas_rating:: 2.9
@@ -15,6 +15,6 @@ Originating in New Mexico, this mild chilli takes its name from Anaheim, Califor
 - **Culinary use:** Stuffing & stews
 - **Preparation:** Roasted & peeled
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Anaheim.jpg]]
+![](../_attachments_/Anaheim.jpg)

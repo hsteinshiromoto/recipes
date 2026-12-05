@@ -14,12 +14,12 @@ status::
 Vietnamese fish sauce dipping sauce. The "golden ratio" is **1:1:5**: equal parts fish sauce and sugar, and five times that amount of water.
 
 ## Ingredients
-- [ ] 1/4 cup [[Fish Sauce|fish sauce]]
+- [ ] 1/4 cup [fish sauce](Ingredients/Fish%20Sauce.md)
 - [ ] 1/4 cup sugar
 - [ ] 1 1/4 cups filtered water
-- [ ] 1 tbsp minced [[Garlic|garlic]]
-- [ ] 3 [[Thai Chilli|Thai chillies]], chopped
-- [ ] 1 [[Lime|lime]], juiced
+- [ ] 1 tbsp minced [garlic](Ingredients/Garlic.md)
+- [ ] 3 [Thai chillies](Ingredients/Thai%20Chilli.md), chopped
+- [ ] 1 [lime](Ingredients/Lime.md), juiced
 
 ## Equipment
 
@@ -32,7 +32,7 @@ Vietnamese fish sauce dipping sauce. The "golden ratio" is **1:1:5**: equal part
 ### Variations
 
 - Substitute the water with coconut water, Coco Rico, or even Sprite.
-- Swap the lime for vinegar (e.g. [[Rice Vinegar|rice vinegar]]).
+- Swap the lime for vinegar (e.g. [rice vinegar](Ingredients/Rice%20Vinegar.md)).
 
 ## References
 

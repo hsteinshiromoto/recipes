@@ -6,11 +6,11 @@ status:
 
 # Cooking Functions Quick Reference Charts
 
-Ideal water levels and estimated cook times for the [[Cosori Rice Cooker]]. Cook time is an estimate and may vary with the amount of grain and water, room temperature, water temperature, and voltage.
+Ideal water levels and estimated cook times for the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md). Cook time is an estimate and may vary with the amount of grain and water, room temperature, water temperature, and voltage.
 
 | Grain Type                | Function                 | Water Level Marking | Grain : Water Ratio | Cups* | Estimated Cook Time (Minutes) |
 | ------------------------- | ------------------------ | ------------------- | ------------------- | ----- | ----------------------------- |
-| Long Grain White [[Rice]] | WHITE RICE / LONG GRAIN  | LONG GRAIN WHITE    | 1 : 1¼              | 1     | 35–45                         |
+| Long Grain White [Rice](../../Ingredients/Rice.md) | WHITE RICE / LONG GRAIN  | LONG GRAIN WHITE    | 1 : 1¼              | 1     | 35–45                         |
 |                           |                          |                     |                     | 5     | 45–55                         |
 |                           |                          |                     |                     | 10    | 55–65                         |
 | Short Grain White Rice    | WHITE RICE / SHORT GRAIN | MED/SHORT WHITE     | 1 : 1¼              | 1     | 32–42                         |
@@ -34,7 +34,7 @@ Ideal water levels and estimated cook times for the [[Cosori Rice Cooker]]. Cook
 | Quick Brown Rice**        | BROWN RICE / QUICK       | BROWN               | 1 : 1½              | 1     | 50–60                         |
 |                           |                          |                     |                     | 4     | 55–65                         |
 |                           |                          |                     |                     | 8     | 60–70                         |
-| [[Quinoa]]                | GRAINS / QUINOA          | QUINOA              | 1 : 1¼              | 1     | 37–47                         |
+| [Quinoa](../../Ingredients/Quinoa.md)                | GRAINS / QUINOA          | QUINOA              | 1 : 1¼              | 1     | 37–47                         |
 |                           |                          |                     |                     | 3     | 42–52                         |
 |                           |                          |                     |                     | 6     | 46–56                         |
 | Porridge                  | GRAINS / PORRIDGE        | PORRIDGE            | 1 : 5               | ½     | 35–45                         |
@@ -52,4 +52,4 @@ Ideal water levels and estimated cook times for the [[Cosori Rice Cooker]]. Cook
 
 Note: the inner pot has no water level marking for 1 cup. When cooking 1 cup, use the "Grain : Water Ratio" column to determine the water.
 
-See also: [[Function Time Ranges and Defaults]]
+See also: [Function Time Ranges and Defaults](Function%20Time%20Ranges%20and%20Defaults.md)

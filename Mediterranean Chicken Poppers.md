@@ -14,15 +14,15 @@ status::
 A hot protein snack ready in 20 minutes. Ground chicken and spices are wrapped in rice paper and air fried. The reviewer says each serving has about 200 calories and 24 to 25 g of protein.
 
 ## Ingredients
-- [ ] Ground [[Chicken|chicken]]
+- [ ] Ground [chicken](Chicken.md)
 - [ ] Spices, not named in the video
-- [ ] [[Rice Paper|rice paper]] sheets
+- [ ] [rice paper](Rice%20Paper.md) sheets
 
 The video does not give quantities.
 
 ## Equipment
-- [[Air Fryer]]
-- [[Bowl]]
+- [Air Fryer](Equipments/Air%20Fryer.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 1. Mix the ground chicken and the spices.

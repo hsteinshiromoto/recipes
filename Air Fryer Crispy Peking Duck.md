@@ -16,12 +16,12 @@ Blanching the duck, chilling it in an ice bath, and drying it uncovered in the f
 ## Ingredients
 - [ ] 1 whole duck
 - [ ] Seasoning for the skin and meat, not named in the video
-- [ ] [[Honey]], to brush on
+- [ ] [Honey](Ingredients/Honey.md), to brush on
 - [ ] Ice, for the ice bath
 
 ## Equipment
-- [[Air Fryer]]
-- [[Bowl]]
+- [Air Fryer](Equipments/Air%20Fryer.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 1. Poke tiny holes in the duck skin.

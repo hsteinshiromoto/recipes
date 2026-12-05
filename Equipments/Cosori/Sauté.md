@@ -6,7 +6,7 @@ status:
 
 # Sauté
 
-How to sauté food in the [[Cosori Rice Cooker]].
+How to sauté food in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Place the inner pot in the rice cooker. You can leave the lid open or close it for faster preheating.
 2. Plug in the rice cooker. Tap MODE four times to select "SAUTE".

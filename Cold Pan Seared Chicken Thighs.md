@@ -14,9 +14,9 @@ status::
 Skin-on thighs start in a cold stainless steel pan, so the fat renders slowly and the skin turns crisp. The key ingredient is patience: the chicken sticks at first and releases by itself.
 
 ## Ingredients
-- [ ] Skin-on [[Chicken Thighs|chicken thighs]]
-- [ ] Salt and [[Black Pepper|black pepper]]
-- [ ] 1 tbsp high smoke point [[Vegetable Oil|oil]], optional, to stop the smoke alarm
+- [ ] Skin-on [chicken thighs](Ingredients/Chicken%20Thighs.md)
+- [ ] Salt and [black pepper](Ingredients/Black%20Pepper.md)
+- [ ] 1 tbsp high smoke point [oil](Ingredients/Vegetable%20Oil.md), optional, to stop the smoke alarm
 
 ## Equipment
 - Stainless steel pan. The video says cast iron and non-stick give worse results.
@@ -31,7 +31,7 @@ Skin-on thighs start in a cold stainless steel pan, so the fat renders slowly an
 5. Season the upper side with salt and pepper just before you flip.
 6. Flip the thighs and cook them uncovered. A lid ruins the crust.
 7. If the pan smokes too much, add 1 tablespoon of high smoke point oil.
-8. Take the thighs off at about 77°C (170°F). Thighs stay tender up to 88°C (190°F). See the [[Meat Temperature Guide]].
+8. Take the thighs off at about 77°C (170°F). Thighs stay tender up to 88°C (190°F). See the [Meat Temperature Guide](Meat%20Temperature%20Guide.md).
 9. Lift them gently so the skin stays whole.
 
 ## References

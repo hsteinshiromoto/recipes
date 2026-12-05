@@ -14,25 +14,25 @@ status::
 Boneless chicken thighs soak in a sweet and spicy gochujang marinade, then cook in the air fryer until crisp. Brown sugar is the key ingredient. Marinate for at least one hour, because the flavor deepens with time.
 
 ## Ingredients
-- [ ] 1 kg boneless, skinless [[Chicken Thighs|chicken thighs]]
-- [ ] 1.5 tbsp [[Brown Sugar|brown sugar]]
-- [ ] 2.5 tbsp [[soy sauce]]
-- [ ] 1 tbsp [[sesame oil]]
-- [ ] 1 tbsp [[Mirin|mirin]]
-- [ ] 1 tbsp [[Rice Vinegar|rice vinegar]]
-- [ ] 4 tbsp [[Gochujang]], or to taste
-- [ ] 1 pinch [[Chinese Five Spice|Chinese five spice]]
-- [ ] 1 tsp [[Garlic Power|garlic powder]]
-- [ ] 1 tsp [[Onion Powder|onion powder]]
-- [ ] 1 tsp [[Black Pepper|black pepper]]
-- [ ] 1 tsp [[Smoked Paprika|paprika]], for color
-- [ ] [[Chilli Flakes|red pepper powder]], to taste
-- [ ] 1 tbsp pre-minced [[Garlic]]
-- [ ] [[Sesame Seeds|sesame seeds]], to serve
+- [ ] 1 kg boneless, skinless [chicken thighs](Ingredients/Chicken%20Thighs.md)
+- [ ] 1.5 tbsp [brown sugar](Ingredients/Brown%20Sugar.md)
+- [ ] 2.5 tbsp [soy sauce](Ingredients/soy%20sauce.md)
+- [ ] 1 tbsp [sesame oil](Ingredients/sesame%20oil.md)
+- [ ] 1 tbsp [mirin](Ingredients/Mirin.md)
+- [ ] 1 tbsp [rice vinegar](Ingredients/Rice%20Vinegar.md)
+- [ ] 4 tbsp [Gochujang](Ingredients/Gochujang.md), or to taste
+- [ ] 1 pinch [Chinese five spice](Ingredients/Chinese%20Five%20Spice.md)
+- [ ] 1 tsp [garlic powder](Ingredients/Garlic%20Power.md)
+- [ ] 1 tsp [onion powder](Ingredients/Onion%20Powder.md)
+- [ ] 1 tsp [black pepper](Ingredients/Black%20Pepper.md)
+- [ ] 1 tsp [paprika](Ingredients/Smoked%20Paprika.md), for color
+- [ ] [red pepper powder](Ingredients/Chilli%20Flakes.md), to taste
+- [ ] 1 tbsp pre-minced [Garlic](Ingredients/Garlic.md)
+- [ ] [sesame seeds](Ingredients/Sesame%20Seeds.md), to serve
 
 ## Equipment
-- [[Air Fryer]]
-- [[Bowl]]
+- [Air Fryer](Equipments/Air%20Fryer.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 1. Mix the brown sugar, soy sauce, sesame oil, mirin, rice vinegar, and gochujang in a bowl.

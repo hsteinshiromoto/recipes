@@ -14,21 +14,21 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Prawns]] - 500g, peeled and deveined
-- [ ] [[Asparagus]] - 300g, trimmed and cut into 4cm pieces
-- [ ] [[Cherry Tomatoes]] - 150g, halved
-- [ ] [[Garlic]] - 4 cloves, minced
-- [ ] [[Chilli Flakes]] - 1/4 tsp
-- [ ] [[Lemon]] - 1, juiced and zested
-- [ ] [[Parsley]] - handful, chopped
-- [ ] [[Quinoa]] - 200g, cooked (use batch-prepped from Saturday)
+- [ ] [Prawns](Ingredients/Prawns.md) - 500g, peeled and deveined
+- [ ] [Asparagus](Ingredients/Asparagus.md) - 300g, trimmed and cut into 4cm pieces
+- [ ] [Cherry Tomatoes](Ingredients/Cherry%20Tomatoes.md) - 150g, halved
+- [ ] [Garlic](Ingredients/Garlic.md) - 4 cloves, minced
+- [ ] [Chilli Flakes](Ingredients/Chilli%20Flakes.md) - 1/4 tsp
+- [ ] [Lemon](Ingredients/Lemon.md) - 1, juiced and zested
+- [ ] [Parsley](Ingredients/Parsley.md) - handful, chopped
+- [ ] [Quinoa](Ingredients/Quinoa.md) - 200g, cooked (use batch-prepped from Saturday)
 - [ ] Olive oil - 1 tsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Wok]]
-- [[Bowl]]
+- [Wok](Equipments/wok.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

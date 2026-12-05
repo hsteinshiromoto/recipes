@@ -14,13 +14,13 @@ status::
 Cold brew steeped with real orange pieces, poured over ice and topped with vanilla cream, orange zest and nutmeg.
 
 ## Ingredients
-- [ ] 100 g [[Coffee|coffee]], ground coarse
-- [ ] 2 [[Orange|oranges]], each cut into eighths
+- [ ] 100 g [coffee](Ingredients/Coffee.md), ground coarse
+- [ ] 2 [oranges](Orange.md), each cut into eighths
 - [ ] 800 g filtered water
-- [ ] Fresh [[Cream|cream]]
+- [ ] Fresh [cream](Cream.md)
 - [ ] A little vanilla syrup
 - [ ] Fresh orange zest, to finish
-- [ ] [[Nutmeg]], to finish
+- [ ] [Nutmeg](Ingredients/Nutmeg.md), to finish
 - [ ] Ice
 
 ## Equipment

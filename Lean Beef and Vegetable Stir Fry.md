@@ -12,28 +12,28 @@ status:: draft
 # Lean Beef and Vegetable Stir Fry
 
 ## Ingredients
-- [ ] [[Flank Steak]] - 400g, sliced thin against the grain
-- [ ] [[Broccoli]] - 200g, cut into florets
-- [ ] [[Capsicum]] - 1, sliced
-- [ ] [[Carrot]] - 1, sliced thin on the bias
-- [ ] [[Garlic]] - 3 cloves, minced
-- [ ] [[Ginger]] - 2cm knob, grated
-- [ ] [[light soy sauce]] - 2 tablespoons
-- [ ] [[Oyster Sauce]] - 1 tablespoon
-- [ ] [[Sesame Seeds]] - 1 tablespoon
-- [ ] [[Rice]] - to serve
+- [ ] [Flank Steak](Ingredients/Flank%20Steak.md) - 400g, sliced thin against the grain
+- [ ] [Broccoli](Ingredients/Broccoli.md) - 200g, cut into florets
+- [ ] [Capsicum](Ingredients/Capsicum.md) - 1, sliced
+- [ ] [Carrot](Ingredients/Carrot.md) - 1, sliced thin on the bias
+- [ ] [Garlic](Ingredients/Garlic.md) - 3 cloves, minced
+- [ ] [Ginger](Ingredients/ginger.md) - 2cm knob, grated
+- [ ] [light soy sauce](Ingredients/light%20soy%20sauce.md) - 2 tablespoons
+- [ ] [Oyster Sauce](Ingredients/oyster%20sauce.md) - 1 tablespoon
+- [ ] [Sesame Seeds](Ingredients/Sesame%20Seeds.md) - 1 tablespoon
+- [ ] [Rice](Ingredients/Rice.md) - to serve
 
 ## Equipment
-- [[wok]]
+- [wok](Equipments/wok.md)
 
 ## Instructions
-1. Heat a [[wok]] over high heat until smoking. Add 1 teaspoon of oil.
-2. Sear the [[Flank Steak]] slices in batches for 1-2 minutes per side. Remove and set aside.
-3. Add the [[Broccoli]], [[Capsicum]], and [[Carrot]] to the [[wok]]. Stir fry for 3-4 minutes.
-4. Add the [[Garlic]] and [[Ginger]], cook for 30 seconds.
-5. Return the beef to the [[wok]].
-6. Add [[light soy sauce]] and [[Oyster Sauce]], toss everything together for 1 minute.
-7. Garnish with [[Sesame Seeds]].
-8. Serve over steamed [[Rice]].
+1. Heat a [wok](Equipments/wok.md) over high heat until smoking. Add 1 teaspoon of oil.
+2. Sear the [Flank Steak](Ingredients/Flank%20Steak.md) slices in batches for 1-2 minutes per side. Remove and set aside.
+3. Add the [Broccoli](Ingredients/Broccoli.md), [Capsicum](Ingredients/Capsicum.md), and [Carrot](Ingredients/Carrot.md) to the [wok](Equipments/wok.md). Stir fry for 3-4 minutes.
+4. Add the [Garlic](Ingredients/Garlic.md) and [Ginger](Ingredients/ginger.md), cook for 30 seconds.
+5. Return the beef to the [wok](Equipments/wok.md).
+6. Add [light soy sauce](Ingredients/light%20soy%20sauce.md) and [Oyster Sauce](Ingredients/oyster%20sauce.md), toss everything together for 1 minute.
+7. Garnish with [Sesame Seeds](Ingredients/Sesame%20Seeds.md).
+8. Serve over steamed [Rice](Ingredients/Rice.md).
 
 ## References

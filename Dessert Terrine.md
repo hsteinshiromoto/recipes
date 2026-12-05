@@ -15,43 +15,43 @@ status: done
 
 ## Ingredients
 
-* 100g of [[Marie cracker]]
-* 50g of [[butter]]
-* 9 [[Egg|eggs]] yolks
-* 2 [[Vanilla|vanilla pods]]
+* 100g of [Marie cracker](Ingredients/Marie%20cracker.md)
+* 50g of [butter](Ingredients/butter.md)
+* 9 [eggs](Ingredients/Egg.md) yolks
+* 2 [vanilla pods](Ingredients/Vanilla.md)
 * 150g of sugar
-* 60g of [[corn flour]]
-* 11g of [[powdered gelatin]]
+* 60g of [corn flour](Ingredients/corn%20flour.md)
+* 11g of [powdered gelatin](Ingredients/powdered%20gelatin.md)
 * 50ml of water
-* 100g of [[raspberry|raspberries]]
+* 100g of [raspberries](Ingredients/raspberry.md)
 
 ## Equipment
 
-* [[Cake mold]]
+* [Cake mold](Equipments/cake%20mold.md)
 
 ## Instructions
 
 ### 1. Make the Base
 
-* 100g of [[Marie cracker]]
-* 50 of [[butter]]
+* 100g of [Marie cracker](Ingredients/Marie%20cracker.md)
+* 50 of [butter](Ingredients/butter.md)
 
-1.1. Soft the [[butter]], break the cracker and mix all in a food processor.
+1.1. Soft the [butter](Ingredients/butter.md), break the cracker and mix all in a food processor.
 1.2. Add the base to mold and in over preheated at 180C and cook for 10 minutes
 
 ### 2. Make the Crème Patissier
 
-* 9 [[Egg|egg]] yolks
-* 2 [[Vanilla|vanilla pods]]
+* 9 [egg](Ingredients/Egg.md) yolks
+* 2 [vanilla pods](Ingredients/Vanilla.md)
 * 150g of sugar
-* 60g of [[corn flour]]
+* 60g of [corn flour](Ingredients/corn%20flour.md)
 
-2.1. Add all ingredients on a [[bowl]] and mix well.
+2.1. Add all ingredients on a [bowl](Equipments/Bowl.md) and mix well.
 2.2. Cook all in a pot on low heat, until the cream get thick.
 2.3. Turn off the heat.
 2.4. Mix the gelatin with cold water.
 
-* 11g of [[powdered gelatin]]
+* 11g of [powdered gelatin](Ingredients/powdered%20gelatin.md)
 * 50ml of water
 
 2.5. Add the mix into the creme.
@@ -61,7 +61,7 @@ status: done
 ### 3. Make the Gelatin
 
 * 1 cup of water.
-* 1 tablespoons of [[powdered gelatin]].
+* 1 tablespoons of [powdered gelatin](Ingredients/powdered%20gelatin.md).
 
 3.1. Bloom the gelatin using 50ml of water.
 3.2. Mix the gelatin into the water and heat to 60C.

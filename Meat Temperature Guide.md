@@ -15,7 +15,7 @@ Target temperatures at the thickest part of the meat, away from bone. Always res
 
 ## Beef & Lamb — Doneness Scale
 
-For steaks and roasts such as [[Flank Steak]] and [[Chuck Roast]].
+For steaks and roasts such as [Flank Steak](Ingredients/Flank%20Steak.md) and [Chuck Roast](Ingredients/Chuck%20Roast.md).
 
 | Doneness | Description | °F | °C |
 |---|---|---|---|
@@ -24,7 +24,7 @@ For steaks and roasts such as [[Flank Steak]] and [[Chuck Roast]].
 | Medium | Pink center, firmer | 145°F | 63°C |
 | Medium Well | Slightly pink, mostly grey | 155°F | 68°C |
 | Well Done | No pink, grey throughout | 160°F | 71°C |
-| 🟢 [[Beef Mince\|Ground Beef]] | Always cook fully — USDA minimum | 160°F | 71°C |
+| 🟢 [Ground Beef](Ingredients/Beef%20Mince.md) | Always cook fully — USDA minimum | 160°F | 71°C |
 
 ---
 
@@ -32,10 +32,10 @@ For steaks and roasts such as [[Flank Steak]] and [[Chuck Roast]].
 
 | Cut | °F | °C |
 |---|---|---|
-| 🟢 [[chicken breast\|Chicken breast]] | 165°F | 74°C |
-| 🟢 [[Chicken Thighs\|Chicken thighs]] / legs | 175°F | 79°C |
-| 🟢 [[Whole Chicken\|Whole chicken]] / turkey | 165°F | 74°C |
-| 🟢 Ground poultry (e.g. [[Turkey Mince\|turkey mince]]) | 165°F | 74°C |
+| 🟢 [Chicken breast](Ingredients/chicken%20breast.md) | 165°F | 74°C |
+| 🟢 [Chicken thighs](Ingredients/Chicken%20Thighs.md) / legs | 175°F | 79°C |
+| 🟢 [Whole chicken](Ingredients/Whole%20Chicken.md) / turkey | 165°F | 74°C |
+| 🟢 Ground poultry (e.g. [turkey mince](Ingredients/Turkey%20Mince.md)) | 165°F | 74°C |
 | 🟡 Duck breast (med. rare) | 135°F | 57°C |
 
 ---
@@ -44,10 +44,10 @@ For steaks and roasts such as [[Flank Steak]] and [[Chuck Roast]].
 
 | Cut | °F | °C |
 |---|---|---|
-| 🟢 [[Pork Chops\|Chops]] / loin / tenderloin | 145°F | 63°C |
+| 🟢 [Chops](Ingredients/Pork%20Chops.md) / loin / tenderloin | 145°F | 63°C |
 | 🟢 Ground pork | 160°F | 71°C |
 | 🔴 Spare ribs / back ribs | 195–203°F | 90–95°C |
-| 🔴 Pulled pork ([[pork shoulder\|shoulder]]) | 195–205°F | 90–96°C |
+| 🔴 Pulled pork ([shoulder](Ingredients/pork%20shoulder.md)) | 195–205°F | 90–96°C |
 | 🟡 Ham (pre-cooked, reheat) | 140°F | 60°C |
 
 ---
@@ -56,7 +56,7 @@ For steaks and roasts such as [[Flank Steak]] and [[Chuck Roast]].
 
 | Cut | °F | °C |
 |---|---|---|
-| 🔴 Rare ([[Lamb Leg Steaks\|leg]], rack, chops) | 125°F | 52°C |
+| 🔴 Rare ([leg](Ingredients/Lamb%20Leg%20Steaks.md), rack, chops) | 125°F | 52°C |
 | 🔴 Medium rare | 135°F | 57°C |
 | 🟡 Medium | 145°F | 63°C |
 | Medium Well | 155°F | 68°C |
@@ -68,10 +68,10 @@ For steaks and roasts such as [[Flank Steak]] and [[Chuck Roast]].
 
 | Cut | °F | °C |
 |---|---|---|
-| 🟢 [[White Fish Fillets\|Fish fillets]] (white fish, cod) | 145°F | 63°C |
-| 🟡 [[Salmon Fillets\|Salmon]] (medium, moist) | 125–130°F | 52–54°C |
-| 🔴 [[Tuna]] (rare sear) | 115–120°F | 46–49°C |
-| 🟢 [[Prawns\|Shrimp]] / crab / lobster | 145°F | 63°C |
+| 🟢 [Fish fillets](Ingredients/White%20Fish%20Fillets.md) (white fish, cod) | 145°F | 63°C |
+| 🟡 [Salmon](Ingredients/Salmon%20Fillets.md) (medium, moist) | 125–130°F | 52–54°C |
+| 🔴 [Tuna](Ingredients/Tuna.md) (rare sear) | 115–120°F | 46–49°C |
+| 🟢 [Shrimp](Ingredients/Prawns.md) / crab / lobster | 145°F | 63°C |
 | 🟡 Scallops (med. rare sear) | 130°F | 54°C |
 
 ---

@@ -8,4 +8,4 @@ date created: Monday, 19th August 2024, 21:58:18
 
 # Onion Powder
 
-related_ingredients:: [[Onion|Onions]]
+related_ingredients:: [Onions](Onion.md)

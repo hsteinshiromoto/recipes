@@ -14,7 +14,7 @@ Rules for the mount:
 
 - Ownership facts stay in the inventory repository. Cooking use, functions and settings stay here.
 - Links go one way, from a note here to a card. Never add a link from a card back to a recipe: a card must use a relative Markdown link, and the target is outside its repository.
-- Link a card by an alias, for example `[[HBA574EB3A]]`. A card file name carries a nanoid, so its title does not resolve.
+- Link a card with a relative Markdown link to its file. A card file name carries a nanoid, so read the exact name from the mount. Older links that use an alias wikilink, for example `[[HBA574EB3A]]`, convert with `python3 bin/wikilinks_to_markdown.py --write` while the mount is present.
 - The whole repository root is mounted, not `kitchen/` alone, because a card links its map of content and its manuals through `../`.
 
 **This repository is published to `humberto.stein-shiromoto.net/recipes` on every push to `main`, and the cards hold purchase and warranty data.** Two guards keep the cards out of the build: `Inventory` is in `.gitignore`, so the CI checkout never contains it, and the rsync step of `.github/workflows/deploy.yml` excludes it as well. Keep both. A local Quartz build does follow symlinks, so do not run `make public`, whose `QUARTZ_PATH` no longer exists anyway.
@@ -22,6 +22,14 @@ Rules for the mount:
 Only a brand and a model may be written into a note here. Never a price, a serial number, a part number, a warranty date or a supplier.
 
 The Obsidian Linter in this vault runs on save and on file change, and its rules rewrite frontmatter and headings. `Inventory` is listed in its `foldersToIgnore` so that it cannot rewrite a card. Keep it there.
+
+# Links
+
+Notes link each other with standard Markdown links, with a path relative to the linking note, for example `[eggs](Ingredients/Egg.md)`. Obsidian writes links in this form because `.obsidian/app.json` sets `"useMarkdownLinks": true` and `"newLinkFormat": "relative"`. The Waypoint plugin and obsidian.nvim (`.lazy.lua`) also write Markdown links. The deploy workflow sets `markdownLinkResolution: relative` in the Quartz configuration to match.
+
+Frontmatter keeps wikilinks, because Obsidian properties do not recognise Markdown links.
+
+`bin/wikilinks_to_markdown.py` converts any remaining wikilinks. Run it without `--write` to see what it would change.
 
 # Installing Quartz
 
@@ -55,12 +63,12 @@ Select `Symlink an existing folder` and use the **full path** (i.e. `/home/recip
 
 #### 3.2. You should then see something like this:
 ```
-Choose how Quartz should resolve links in your content. You can change this later in `quartz.config.ts`.
+Choose how Quartz should resolve links in your content. You can change this later in `quartz.config.yaml`.
 - Treat links as absolute path
 - Treat links as shortest path
 - Treat links as relative paths
 ```
-What you select here is dependent on how you prefer to handle links in Obsidian. By default, Obsidian uses the shortest path where possible.
+Select `Treat links as relative paths`, because this vault writes relative Markdown links.
 
 ### 4. Link the GitHub repository
 

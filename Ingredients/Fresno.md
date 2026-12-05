@@ -3,7 +3,7 @@ alias: [fresno, fresno chilli]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Jalapeno]]
+related_ingredients:: [Chilli](Chilli.md), [Jalapeno](Jalapeno.md)
 origin:: California, USA
 heat_level:: 2,500–10,000 SHU (Medium)
 tasteatlas_rating:: N/A
@@ -15,6 +15,6 @@ Named after Fresno, California, this chilli is used in salsas and hot sauces. It
 - **Culinary use:** Salsas & hot sauces
 - **Ripening:** Green → Red
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Fresno.jpg]]
+![](../_attachments_/Fresno.jpg)

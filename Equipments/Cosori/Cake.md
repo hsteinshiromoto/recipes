@@ -6,7 +6,7 @@ status:
 
 # Cake
 
-How to bake a cake in the [[Cosori Rice Cooker]].
+How to bake a cake in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Evenly grease the inner pot with butter or oil.
 2. Pour the cake batter into the inner pot. Place the inner pot in the rice cooker. Close the lid.

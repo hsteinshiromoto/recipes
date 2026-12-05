@@ -11,10 +11,10 @@ date created: Wednesday, 27th March 2024, 17:07:26
 ## Ingredients
 
 - 200 grams 1 pkg. Butter Biscuits Leibniz is best
-- 150 grams [[Dark Chocolate]]
-- 450 grams [[Milk Chocolate]]
-- 150 grams of [[Coconut Fat]]
-- 1 cup [[Heavy Cream]]
+- 150 grams [Dark Chocolate](Ingredients/Dark%20Chocolate.md)
+- 450 grams [Milk Chocolate](Ingredients/Milk%20Chocolate.md)
+- 150 grams of [Coconut Fat](Ingredients/Coconut%20Fat.md)
+- 1 cup [Heavy Cream](Ingredients/Heavy%20Cream.md)
 - 2 Tsp Vanilla Extract
 - 3 Tb. Granulated Sugar
 - 2 Tbl Rum optional

@@ -17,4 +17,4 @@ date created: Sunday, 20th April 2026, 00:00:00
 
 ## Used In
 
-- [[Flan Creme Caramel]]
+- [Flan Creme Caramel](../Flan%20Creme%20Caramel.md)

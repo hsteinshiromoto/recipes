@@ -15,12 +15,12 @@ date modified: Monday, 23rd January 2023, 22:39:09
 
 ## Ingredients
 
-- 3/4 cup [[yoghurt]]
-- 1/2 cup [[mayonnaise]]
-- Zest of a [[lemon]]
-- Half [[lemon]] juice
-- 1 [[Garlic|clove of garlic]] grated
-- Chopped [[dill]]
+- 3/4 cup [yoghurt](Ingredients/Yoghurt.md)
+- 1/2 cup [mayonnaise](Ingredients/Mayonnaise.md)
+- Zest of a [lemon](Ingredients/Lemon.md)
+- Half [lemon](Ingredients/Lemon.md) juice
+- 1 [clove of garlic](Ingredients/Garlic.md) grated
+- Chopped [dill](Ingredients/Dill.md)
 - Salt and pepper
 
 ## Equipment

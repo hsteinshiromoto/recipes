@@ -6,7 +6,7 @@ status:
 
 # Steam
 
-How to steam food in the [[Cosori Rice Cooker]].
+How to steam food in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Add water to the inner pot up to the "STEAM" water level marking.
 2. Place food in the steam basket, then place the steam basket in the inner pot.

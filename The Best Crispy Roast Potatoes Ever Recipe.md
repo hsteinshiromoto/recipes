@@ -8,50 +8,50 @@ date created: Monday, 2nd January 2023, 15:28:24
 date modified: Tuesday, 3rd January 2023, 15:12:20
 ---
 
-# The Best Crispy Roast [[potato|Potatoes]] Ever Recipe
+# The Best Crispy Roast [Potatoes](Ingredients/potato.md) Ever Recipe
 
 ## Ingredients
 
 - Kosher salt
-- 1/2 teaspoon (4g) [[Baking Soda]]
-- 4 pounds (about 2 kg) russet or Yukon Gold [[potato|potatoes]], peeled and cut into quarters, sixths, or eighths, depending on size (see note)
-- 5 tablespoons (75ml) extra-virgin [[olive oil]], [[duck fat]], goose fat, or beef fat
-- Small handful picked fresh [[rosemary]] leaves, finely chopped
-- 3 medium cloves [[Garlic]], minced
+- 1/2 teaspoon (4g) [Baking Soda](Ingredients/baking%20soda.md)
+- 4 pounds (about 2 kg) russet or Yukon Gold [potatoes](Ingredients/potato.md), peeled and cut into quarters, sixths, or eighths, depending on size (see note)
+- 5 tablespoons (75ml) extra-virgin [olive oil](Ingredients/olive%20oil.md), [duck fat](Ingredients/duck%20fat.md), goose fat, or beef fat
+- Small handful picked fresh [rosemary](Ingredients/rosemary.md) leaves, finely chopped
+- 3 medium cloves [Garlic](Ingredients/Garlic.md), minced
 - Freshly ground black pepper
-- Small handful fresh [[Parsley]] leaves, minced
+- Small handful fresh [Parsley](Ingredients/Parsley.md) leaves, minced
 
 ## Instructions
 
-1. Adjust [[oven]] rack to center position and preheat [[oven]] to 450°F (230°C) (or 400°F (200°C) if using convection). Heat 2 quarts (2L) water in a large pot over high heat until boiling. Add 2 tablespoons kosher salt (about 1 ounce; 25g), [[Baking Soda]], and [[potato|potatoes]] and stir. Return to a boil, reduce to a simmer, and cook until a knife meets little resistance when inserted into a [[potato]] chunk, about 10 minutes after returning to a boil.
-2. Meanwhile, combine [[olive oil]], [[duck fat]], or beef fat with [[rosemary]], [[Garlic]], and a few grinds of black pepper in a small saucepan and heat over medium heat. Cook, stirring and shaking pan constantly, until [[Garlic]] just begins to turn golden, about 3 minutes. Immediately strain oil through a fine-mesh [[strainer]] set in a large bowl. Set [[Garlic]]/[[rosemary]] mixture aside and reserve separately.
-3. When [[potato|potatoes]] are cooked, drain carefully and let them rest in the pot for about 30 seconds to allow excess moisture to evaporate. Transfer to [[bowl]] with infused oil, season to taste with a little more salt and pepper, and toss to coat, shaking [[bowl]] roughly, until a thick layer of mashed [[potato]]–like paste has built up on the [[potato]] chunks.
-4. Transfer [[potato|potatoes]] to a large rimmed baking sheet and separate them, spreading them out evenly. Transfer to [[oven]] and roast, without moving, for 20 minutes. Using a thin, flexible metal spatula to release any stuck [[potato|potatoes]], shake pan and turn [[potato|potatoes]]. Continue roasting until [[potato|potatoes]] are deep brown and crisp all over, turning and shaking them a few times during cooking, 30 to 40 minutes longer.
-5. Transfer [[potato|potatoes]] to a large [[bowl]] and add [[Garlic]]/[[rosemary]] mixture and minced [[Parsley]]. Toss to coat and season with more salt and pepper to taste. Serve immediately.
+1. Adjust [oven](Equipments/oven.md) rack to center position and preheat [oven](Equipments/oven.md) to 450°F (230°C) (or 400°F (200°C) if using convection). Heat 2 quarts (2L) water in a large pot over high heat until boiling. Add 2 tablespoons kosher salt (about 1 ounce; 25g), [Baking Soda](Ingredients/baking%20soda.md), and [potatoes](Ingredients/potato.md) and stir. Return to a boil, reduce to a simmer, and cook until a knife meets little resistance when inserted into a [potato](Ingredients/potato.md) chunk, about 10 minutes after returning to a boil.
+2. Meanwhile, combine [olive oil](Ingredients/olive%20oil.md), [duck fat](Ingredients/duck%20fat.md), or beef fat with [rosemary](Ingredients/rosemary.md), [Garlic](Ingredients/Garlic.md), and a few grinds of black pepper in a small saucepan and heat over medium heat. Cook, stirring and shaking pan constantly, until [Garlic](Ingredients/Garlic.md) just begins to turn golden, about 3 minutes. Immediately strain oil through a fine-mesh [strainer](Equipments/strainer.md) set in a large bowl. Set [Garlic](Ingredients/Garlic.md)/[rosemary](Ingredients/rosemary.md) mixture aside and reserve separately.
+3. When [potatoes](Ingredients/potato.md) are cooked, drain carefully and let them rest in the pot for about 30 seconds to allow excess moisture to evaporate. Transfer to [bowl](Equipments/Bowl.md) with infused oil, season to taste with a little more salt and pepper, and toss to coat, shaking [bowl](Equipments/Bowl.md) roughly, until a thick layer of mashed [potato](Ingredients/potato.md)–like paste has built up on the [potato](Ingredients/potato.md) chunks.
+4. Transfer [potatoes](Ingredients/potato.md) to a large rimmed baking sheet and separate them, spreading them out evenly. Transfer to [oven](Equipments/oven.md) and roast, without moving, for 20 minutes. Using a thin, flexible metal spatula to release any stuck [potatoes](Ingredients/potato.md), shake pan and turn [potatoes](Ingredients/potato.md). Continue roasting until [potatoes](Ingredients/potato.md) are deep brown and crisp all over, turning and shaking them a few times during cooking, 30 to 40 minutes longer.
+5. Transfer [potatoes](Ingredients/potato.md) to a large [bowl](Equipments/Bowl.md) and add [Garlic](Ingredients/Garlic.md)/[rosemary](Ingredients/rosemary.md) mixture and minced [Parsley](Ingredients/Parsley.md). Toss to coat and season with more salt and pepper to taste. Serve immediately.
 
 ## Equipment
 
-* [[Baking tray]].
-* [[Strainer]].
+* [Baking tray](Equipments/Baking%20tray.md).
+* [Strainer](Equipments/strainer.md).
 
 ## Why It Works
 
-- Large chunks of [[potato]] maximize the contrast between exterior and interior.
-- Parboiling the [[potato|potatoes]] in alkaline water breaks down their surfaces, creating tons of starchy slurry for added surface area and crunch.
-- Offering you the choice of oil, [[duck fat]], goose fat, or beef fat means you can get whichever flavor you want.
-- Infusing the oil or fat with [[Garlic]] and herbs gives the [[potato]] crust extra flavor.
+- Large chunks of [potato](Ingredients/potato.md) maximize the contrast between exterior and interior.
+- Parboiling the [potatoes](Ingredients/potato.md) in alkaline water breaks down their surfaces, creating tons of starchy slurry for added surface area and crunch.
+- Offering you the choice of oil, [duck fat](Ingredients/duck%20fat.md), goose fat, or beef fat means you can get whichever flavor you want.
+- Infusing the oil or fat with [Garlic](Ingredients/Garlic.md) and herbs gives the [potato](Ingredients/potato.md) crust extra flavor.
 
-The Brits get a bad rap for their cuisine, and in some cases rightfully so—the beef cooked until gray and the gravy-made-from-granules that I ate every Sunday while staying in England were not the height of culinary greatness— but dang if there aren't a lot of things they do better than almost anyone else. I'm talking savory pies, fried fish, [Yorkshire puddings](https://www.seriouseats.com/the-best-yorkshire-pudding-popover-recipe), and roasted [[potato|potatoes]]. The British method of roasting [[potato|potatoes]] is one that I've taken a strong liking to. It's simple, and it produces amazing results. Boil chunks of [[potato]] until they're just tender, toss them none-too-gently with fat (ideally beef drippings) to rough up their surface, then roast them until they're crisp and crackling.
+The Brits get a bad rap for their cuisine, and in some cases rightfully so—the beef cooked until gray and the gravy-made-from-granules that I ate every Sunday while staying in England were not the height of culinary greatness— but dang if there aren't a lot of things they do better than almost anyone else. I'm talking savory pies, fried fish, [Yorkshire puddings](https://www.seriouseats.com/the-best-yorkshire-pudding-popover-recipe), and roasted [potatoes](Ingredients/potato.md). The British method of roasting [potatoes](Ingredients/potato.md) is one that I've taken a strong liking to. It's simple, and it produces amazing results. Boil chunks of [potato](Ingredients/potato.md) until they're just tender, toss them none-too-gently with fat (ideally beef drippings) to rough up their surface, then roast them until they're crisp and crackling.
 
-The boiling and roughing-up steps are the real keys. They create a thin slurry of mashed [[potato]] that clings to the surface of the [[potato]] chunks, which ends up crisping beautifully in the [[oven]] as the [[potato|potatoes]] roast. It's the technique I use for the [Ultra-Crispy Roast Potatoes](https://www.seriouseats.com/ultra-crispy-roast-potatoes-recipe) recipe I published back in 2011, and the technique I use for pretty much every holiday.
+The boiling and roughing-up steps are the real keys. They create a thin slurry of mashed [potato](Ingredients/potato.md) that clings to the surface of the [potato](Ingredients/potato.md) chunks, which ends up crisping beautifully in the [oven](Equipments/oven.md) as the [potatoes](Ingredients/potato.md) roast. It's the technique I use for the [Ultra-Crispy Roast Potatoes](https://www.seriouseats.com/ultra-crispy-roast-potatoes-recipe) recipe I published back in 2011, and the technique I use for pretty much every holiday.
 
-This year, I decided to reexamine the method from the ground up with the idea of completely maximizing that crisp-to-creamy contrast in each chunk of roast [[potato]], testing and retesting every variable, from cut size to [[potato]] type to boiling and roasting methods. The result is this recipe, which I firmly and un-humbly believe will deliver the greatest roast [[potato|potatoes]] you've ever tasted: incredibly crisp and crunchy on the outside, with centers that are creamy and packed with [[potato]] flavor. I dare you to make them and _not_ love them. I double-dare you.
+This year, I decided to reexamine the method from the ground up with the idea of completely maximizing that crisp-to-creamy contrast in each chunk of roast [potato](Ingredients/potato.md), testing and retesting every variable, from cut size to [potato](Ingredients/potato.md) type to boiling and roasting methods. The result is this recipe, which I firmly and un-humbly believe will deliver the greatest roast [potatoes](Ingredients/potato.md) you've ever tasted: incredibly crisp and crunchy on the outside, with centers that are creamy and packed with [potato](Ingredients/potato.md) flavor. I dare you to make them and _not_ love them. I double-dare you.
 
 Here's how the testing went down.
 
-## Choosing the Right [[Potato]] Size and Variety
+## Choosing the Right [Potato](Ingredients/potato.md) Size and Variety
 
-First things first: Let's talk about size. In my original roast-[[potato|potatoes]] recipe, I cut the [[potato|potatoes]] into smallish, two-inch chunks. This time around, I wanted to maximize the contrast between the center and the exterior even more, so I decided to leave the [[potato|potatoes]] in really large chunks. A full quarter of a potato each. That means each chunk turns into a two-biter, but it makes it easier to crisp them up.
+First things first: Let's talk about size. In my original roast-[potatoes](Ingredients/potato.md) recipe, I cut the [potatoes](Ingredients/potato.md) into smallish, two-inch chunks. This time around, I wanted to maximize the contrast between the center and the exterior even more, so I decided to leave the [potatoes](Ingredients/potato.md) in really large chunks. A full quarter of a potato each. That means each chunk turns into a two-biter, but it makes it easier to crisp them up.
 
 For variety, I tried the three most common supermarket types: russet, Yukon Gold, and red.
 

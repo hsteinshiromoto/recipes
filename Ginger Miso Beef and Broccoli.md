@@ -14,21 +14,21 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Flank Steak]] - 400g, sliced thin against the grain
-- [ ] [[Broccoli]] - 500g, cut into florets (autumn seasonal)
-- [ ] [[Garlic]] - 3 cloves, minced
-- [ ] [[Ginger]] - 2cm knob, grated
-- [ ] [[light soy sauce]] - 2 tbsp
-- [ ] [[Rice Vinegar]] - 1 tbsp
-- [ ] [[Honey]] - 1 tsp
-- [ ] [[Sesame Seeds]] - 1 tbsp
-- [ ] [[scallion]] - 3 stalks, sliced for garnish
-- [ ] [[Rice]] - 300g dry rice, cooked as per packet
+- [ ] [Flank Steak](Ingredients/Flank%20Steak.md) - 400g, sliced thin against the grain
+- [ ] [Broccoli](Ingredients/Broccoli.md) - 500g, cut into florets (autumn seasonal)
+- [ ] [Garlic](Ingredients/Garlic.md) - 3 cloves, minced
+- [ ] [Ginger](Ingredients/ginger.md) - 2cm knob, grated
+- [ ] [light soy sauce](Ingredients/light%20soy%20sauce.md) - 2 tbsp
+- [ ] [Rice Vinegar](Ingredients/Rice%20Vinegar.md) - 1 tbsp
+- [ ] [Honey](Ingredients/Honey.md) - 1 tsp
+- [ ] [Sesame Seeds](Ingredients/Sesame%20Seeds.md) - 1 tbsp
+- [ ] [scallion](Ingredients/scallion.md) - 3 stalks, sliced for garnish
+- [ ] [Rice](Ingredients/Rice.md) - 300g dry rice, cooked as per packet
 
 ## Equipment
 
-- [[Wok]]
-- [[Bowl]]
+- [Wok](Equipments/wok.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

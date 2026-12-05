@@ -14,26 +14,26 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Chicken Breast]] - 450g
-- [ ] [[Kale]] - 200g, stems removed and leaves roughly torn (autumn seasonal)
-- [ ] [[Carrot]] - 2, peeled and julienned
-- [ ] [[Cabbage]] - 150g red or napa, shredded
-- [ ] [[scallion]] - 3, sliced
-- [ ] [[Sesame Seeds]] - 1 tbsp
+- [ ] [Chicken Breast](Ingredients/chicken%20breast.md) - 450g
+- [ ] [Kale](Ingredients/Kale.md) - 200g, stems removed and leaves roughly torn (autumn seasonal)
+- [ ] [Carrot](Ingredients/Carrot.md) - 2, peeled and julienned
+- [ ] [Cabbage](Ingredients/Cabbage.md) - 150g red or napa, shredded
+- [ ] [scallion](Ingredients/scallion.md) - 3, sliced
+- [ ] [Sesame Seeds](Ingredients/Sesame%20Seeds.md) - 1 tbsp
 
-### Dressing (adapted from [[Asian Peanut Ginger Dressing]])
-- [ ] [[Ginger]] - 10g, grated
-- [ ] [[Garlic]] - 1 clove, grated
-- [ ] [[Rice Vinegar]] - 3 tbsp
-- [ ] [[light soy sauce]] - 2 tbsp
-- [ ] [[Honey]] - 1 tsp
-- [ ] [[Sesame Seeds]] - 1 tsp toasted
+### Dressing (adapted from [Asian Peanut Ginger Dressing](Asian%20Peanut%20Ginger%20Dressing.md))
+- [ ] [Ginger](Ingredients/ginger.md) - 10g, grated
+- [ ] [Garlic](Ingredients/Garlic.md) - 1 clove, grated
+- [ ] [Rice Vinegar](Ingredients/Rice%20Vinegar.md) - 3 tbsp
+- [ ] [light soy sauce](Ingredients/light%20soy%20sauce.md) - 2 tbsp
+- [ ] [Honey](Ingredients/Honey.md) - 1 tsp
+- [ ] [Sesame Seeds](Ingredients/Sesame%20Seeds.md) - 1 tsp toasted
 - [ ] Olive oil - 1 tsp
 
 ## Equipment
 
-- [[Bowl]]
-- [[Wok]]
+- [Bowl](Equipments/Bowl.md)
+- [Wok](Equipments/wok.md)
 
 ## Instructions
 

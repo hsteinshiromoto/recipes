@@ -12,9 +12,9 @@ date modified: Friday, 6th January 2023, 21:13:42
 
 ## Ingredients
 
-- 2 oz or 60 ml [[Rum]]
-- 1 oz or 30 ml [[Coffee]] Syrup
-- 1 oz or 30 ml [[Heavy Cream]]
+- 2 oz or 60 ml [Rum](Ingredients/Rum.md)
+- 1 oz or 30 ml [Coffee](Ingredients/Coffee.md) Syrup
+- 1 oz or 30 ml [Heavy Cream](Ingredients/Heavy%20Cream.md)
 - Build in Glass over Crushed Ice
 
 ## References

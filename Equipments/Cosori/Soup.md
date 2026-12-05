@@ -6,7 +6,7 @@ status:
 
 # Soup
 
-How to cook soup in the [[Cosori Rice Cooker]].
+How to cook soup in the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Place food and water in the inner pot.
    - a. Do not fill past the 10-cup long grain white rice water level marking.

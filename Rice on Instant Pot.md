@@ -11,12 +11,12 @@ preparation_time: 5 minutes
 
 ## Ingredients
 
-- 1 volume unit of [[rice]] (at least 1.5 cups).
-- 1 volume unit of water (+25% for fluffier [[rice]]).
+- 1 volume unit of [rice](Ingredients/Rice.md) (at least 1.5 cups).
+- 1 volume unit of water (+25% for fluffier [rice](Ingredients/Rice.md)).
 
 ## Equipment
 
-- [[Instant Pot]]
+- [Instant Pot](Equipments/Instant%20Pot.md)
 
 ## Directions
 

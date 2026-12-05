@@ -8,7 +8,7 @@ source:: Short video, creator not recorded.
 status:: stub
 # Vietnamese Noodle Soups Beyond Pho
 
-[[Pho|Phở]] travelled, so it stands for Vietnamese noodle soup abroad. At home it is one bowl among many. The soups differ by noodle and by broth, not by garnish.
+[Phở](Pho.md) travelled, so it stands for Vietnamese noodle soup abroad. At home it is one bowl among many. The soups differ by noodle and by broth, not by garnish.
 
 | Bowl | Noodle | Broth |
 | --- | --- | --- |

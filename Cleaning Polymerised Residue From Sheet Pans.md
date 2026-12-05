@@ -8,18 +8,18 @@ source:: Short video, creator not recorded.
 status:: draft
 # Cleaning Polymerised Residue From Sheet Pans
 
-The brown and black film on an old [[Baking tray|baking tray]] is not burnt food. It is oil that has polymerised: heat has joined the fat molecules into a hard, plastic-like layer bonded to the metal. Detergent slides over it, because there is no longer any fat for the detergent to lift.
+The brown and black film on an old [baking tray](Equipments/Baking%20tray.md) is not burnt food. It is oil that has polymerised: heat has joined the fat molecules into a hard, plastic-like layer bonded to the metal. Detergent slides over it, because there is no longer any fat for the detergent to lift.
 
 An alkali breaks the layer instead.
 
 ## Ingredients
-- [ ] [[Baking Soda]], to be converted to washing soda
+- [ ] [Baking Soda](Ingredients/baking%20soda.md), to be converted to washing soda
 - [ ] 3% hydrogen peroxide
 - [ ] A few drops of dish soap
 
 ## Equipment
-- [[oven|oven]]
-- [[Baking tray|a second baking tray]] for the baking soda
+- [oven](Equipments/oven.md)
+- [a second baking tray](Equipments/Baking%20tray.md) for the baking soda
 - Gloves
 - A nylon scourer
 

@@ -14,24 +14,24 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Chicken Breast]] - 500g, butterflied
-- [ ] [[Zucchini]] - 2 medium, sliced lengthwise into 1cm planks (late summer seasonal)
-- [ ] [[Cherry Tomatoes]] - 200g, halved
-- [ ] [[Cucumber]] - 1, diced
-- [ ] [[Arugula]] - 100g
-- [ ] [[Fetta]] - 40g low-fat, crumbled
-- [ ] [[Lemon]] - 1, juiced and zested
-- [ ] [[Garlic]] - 2 cloves, minced
-- [ ] [[oregano]] - 1 tsp dried
-- [ ] [[Onion]] - 1/2 red, thinly sliced
-- [ ] [[Quinoa]] - 200g, cooked
+- [ ] [Chicken Breast](Ingredients/chicken%20breast.md) - 500g, butterflied
+- [ ] [Zucchini](Ingredients/Zucchini.md) - 2 medium, sliced lengthwise into 1cm planks (late summer seasonal)
+- [ ] [Cherry Tomatoes](Ingredients/Cherry%20Tomatoes.md) - 200g, halved
+- [ ] [Cucumber](Ingredients/Cucumber.md) - 1, diced
+- [ ] [Arugula](Ingredients/Arugula.md) - 100g
+- [ ] [Fetta](Ingredients/Fetta.md) - 40g low-fat, crumbled
+- [ ] [Lemon](Ingredients/Lemon.md) - 1, juiced and zested
+- [ ] [Garlic](Ingredients/Garlic.md) - 2 cloves, minced
+- [ ] [oregano](Ingredients/oregano.md) - 1 tsp dried
+- [ ] [Onion](Ingredients/Onion.md) - 1/2 red, thinly sliced
+- [ ] [Quinoa](Ingredients/Quinoa.md) - 200g, cooked
 - [ ] Olive oil - 1 tsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Baking tray]]
-- [[Bowl]]
+- [Baking tray](Equipments/Baking%20tray.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

@@ -6,6 +6,12 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-05: Standard Markdown links
+- **2,646 wikilinks in 229 notes became relative Markdown links**, converted by `bin/wikilinks_to_markdown.py`. Alias links now point at the file that carries the alias. 2,622 links open a file; the other 21 point at 15 notes that never existed, as before.
+- Obsidian writes Markdown links (`useMarkdownLinks`, `newLinkFormat: relative`), and so do Waypoint and obsidian.nvim. Quartz reads them with `markdownLinkResolution: relative`, set in the deploy workflow.
+- The chef and shopping-assistant agents, `CLAUDE.md` and `README.md` now prescribe Markdown links. Frontmatter keeps wikilinks, because Obsidian properties need them.
+- **15 inventory card links stay as alias wikilinks** until the script runs on a machine with the `Inventory` mount.
+
 ### 2026-12-04: Fix the rejected push and purge video from the history
 - `git push` was rejected because `main` and `origin/main` had diverged: three remote commits (the Fresh Herb Falafel recipe and two ingredient notes) against four local ones. The LFS upload in the same command still succeeded, because LFS sends objects before git updates the ref.
 - `git pull --rebase` stopped on the first replayed commit and left a detached `HEAD`, then `git rebase --abort` failed on eleven untracked files from `825395a`. Each was byte-identical to its blob, so moving them aside cleared the abort. **Likely cause: the LFS smudge filter with `filter.lfs.required=true`**, which stops a checkout part way. Signing was ruled out.

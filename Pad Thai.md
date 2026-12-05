@@ -33,50 +33,50 @@ format: list
 
 ### Pad Thai Sauce
 
-- 1 tablespoon [[Fish Sauce]]
+- 1 tablespoon [Fish Sauce](Ingredients/Fish%20Sauce.md)
 - 2-3 tablespoons sugar
-- 1/2-2 teaspoons [[tamarind concentrate]] (I used 2 and loved it, but Lauren thought it was way too acidic)
-- 2 tablespoons [[ketchup]]
-- 1 teaspoon [[soy sauce]] (very optional)
+- 1/2-2 teaspoons [tamarind concentrate](Ingredients/Tamarind%20Concentrate.md) (I used 2 and loved it, but Lauren thought it was way too acidic)
+- 2 tablespoons [ketchup](Ingredients/Ketchup.md)
+- 1 teaspoon [soy sauce](Ingredients/soy%20sauce.md) (very optional)
 
 ### Pad Thai
 
-- 8 ounces dried pad thai [[rice noodles]]
-- 1/2 lb [[chicken breast]], thinly sliced
-- 2 tsp thai sweet soy sauce or just thin [[soy sauce]] i u use that sweet radish
+- 8 ounces dried pad thai [rice noodles](Ingredients/rice%20noodles.md)
+- 1/2 lb [chicken breast](Ingredients/chicken%20breast.md), thinly sliced
+- 2 tsp thai sweet soy sauce or just thin [soy sauce](Ingredients/soy%20sauce.md) i u use that sweet radish
 - 1 tsp corn starch
 - salt to taste
 - 1 tsp white pepper, ground
-- 1/3 cup small [[dried shrimp]]
-- 4 [[Garlic|garlic cloves]], sliced
-- 2 [[Shallot|shallots]], thinly sliced
+- 1/3 cup small [dried shrimp](Ingredients/Dried%20Shrimp.md)
+- 4 [garlic cloves](Ingredients/Garlic.md), sliced
+- 2 [shallots](Ingredients/Shallot.md), thinly sliced
 - 1.5 Tbsp finely minced zha cai (optional but necessary)
-- 3 large [[Egg]]
-- 1 cup mung [[bean sprouts]]
+- 3 large [Egg](Ingredients/Egg.md)
+- 1 cup mung [bean sprouts](Ingredients/bean%20sprouts.md)
 - 1 cup chinese garlic chives
 - 4 Tbsp roasted peanuts, finely chopped
-- 2 [[Lime|limes]]
+- 2 [limes](Ingredients/Lime.md)
 
 ## Instructions
 
 ### Pad Thai Sauce Method
 
-1. In a small [[bowl]], add all the ingredients.
+1. In a small [bowl](Equipments/Bowl.md), add all the ingredients.
 
 ### Pad Thai Method
 
-1. Slice chicken breasts into ⅓” slices. Toss together with kosher salt, ground white pepper and cornstarch. Add [[soy sauce]] and toss together.
-2. Place noodles in a large [[bowl]] and cover with hot water. Soak for 15-20 minutes until done then drain.
-3. For [[dried shrimp]], place [[dried shrimp]] into the food processor and process at high speed into a powder.
-4. In a large [[wok]] over medium-high heat, add vegetable oil and once shimmering add chicken in batches, stir 2-3 minutes per side. Set to the side.
-5. Add more oil to the [[wok]] over medium-high. Once ripping hot, add in ground shrimp. Shake the pan and stir vigorously until golden brown and toasted.
-6. Add in [[Shallot|shallots]] and stir fry 2-3 minutes before adding in [[Garlic]] and stir frying another 2-3 minutes.
+1. Slice chicken breasts into ⅓” slices. Toss together with kosher salt, ground white pepper and cornstarch. Add [soy sauce](Ingredients/soy%20sauce.md) and toss together.
+2. Place noodles in a large [bowl](Equipments/Bowl.md) and cover with hot water. Soak for 15-20 minutes until done then drain.
+3. For [dried shrimp](Ingredients/Dried%20Shrimp.md), place [dried shrimp](Ingredients/Dried%20Shrimp.md) into the food processor and process at high speed into a powder.
+4. In a large [wok](Equipments/wok.md) over medium-high heat, add vegetable oil and once shimmering add chicken in batches, stir 2-3 minutes per side. Set to the side.
+5. Add more oil to the [wok](Equipments/wok.md) over medium-high. Once ripping hot, add in ground shrimp. Shake the pan and stir vigorously until golden brown and toasted.
+6. Add in [shallots](Ingredients/Shallot.md) and stir fry 2-3 minutes before adding in [Garlic](Ingredients/Garlic.md) and stir frying another 2-3 minutes.
 7. Optionally add in zha cai and stir fry 1-2 minutes.
 8. Add in the noodles followed by the pad thai sauce. Increase heat to high and stir vigorously until fully incorporated.
-9. Reduce heat to medium-high. Push noodles to one side, add in beaten [[Egg]] and let cook for 30 seconds before scrambling.
-10. Toss [[Egg]] with noodles until incorporated.
-11. Add in chinese garlic chives, mung [[bean sprouts]], and cooked chicken. Stir fry until chives begin to wilt.
-12. Remove from heat. Plate with crushed peanuts, fresh mung [[bean sprouts]], and [[lime]] wedges.
+9. Reduce heat to medium-high. Push noodles to one side, add in beaten [Egg](Ingredients/Egg.md) and let cook for 30 seconds before scrambling.
+10. Toss [Egg](Ingredients/Egg.md) with noodles until incorporated.
+11. Add in chinese garlic chives, mung [bean sprouts](Ingredients/bean%20sprouts.md), and cooked chicken. Stir fry until chives begin to wilt.
+12. Remove from heat. Plate with crushed peanuts, fresh mung [bean sprouts](Ingredients/bean%20sprouts.md), and [lime](Ingredients/Lime.md) wedges.
 
 ## References
 

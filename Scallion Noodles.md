@@ -18,12 +18,12 @@ date modified: Monday, 20th March 2023, 21:38:12
 
 **Simple Scallion Noodles Ingredients:**
 
-- 4 [[scallion|scallions]], cut into 1-inch segments + more to garnish
+- 4 [scallions](Ingredients/scallion.md), cut into 1-inch segments + more to garnish
 - ⅓-½ Cup neutral oil
 - 1 Tbsp kosher salt
 - 8 oz wheat noodles of choice (i.e. frozen lo mein noodles)
-- 2 Tbsp light [[soy sauce]]
-- 1 ½ Tbsp [[dark soy sauce]]
+- 2 Tbsp light [soy sauce](Ingredients/soy%20sauce.md)
+- 1 ½ Tbsp [dark soy sauce](Ingredients/dark%20soy%20sauce.md)
 - 1 ½ tsp granulated sugar 
 
 **Advanced Scallion Noodles Ingredients:**

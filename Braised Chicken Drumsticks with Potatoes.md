@@ -11,21 +11,21 @@ source:: Short video, creator not recorded
 status::
 # Braised Chicken Drumsticks with Potatoes
 
-A one-pot meal for a family on a budget. The drumsticks brown first, then braise in stock with a [[Mirepoix]] and potatoes. The dish improves if it rests for 15 to 20 minutes before serving.
+A one-pot meal for a family on a budget. The drumsticks brown first, then braise in stock with a [Mirepoix](Mirepoix.md) and potatoes. The dish improves if it rests for 15 to 20 minutes before serving.
 
 ## Ingredients
 - [ ] Chicken drumsticks, seasoned with salt and pepper beforehand
-- [ ] [[Olive Oil|olive oil]]
-- [ ] [[Carrot|carrots]], cut thick
-- [ ] [[Onion|onions]], cut thick
-- [ ] [[Celery|celery]], cut thick
-- [ ] Salt and [[Black Pepper|black pepper]]
-- [ ] [[Butter]]
-- [ ] [[Garlic]]
-- [ ] A little [[Flour|flour]], optional, to give the sauce body
+- [ ] [olive oil](Ingredients/olive%20oil.md)
+- [ ] [carrots](Ingredients/Carrot.md), cut thick
+- [ ] [onions](Ingredients/Onion.md), cut thick
+- [ ] [celery](Ingredients/Celery.md), cut thick
+- [ ] Salt and [black pepper](Ingredients/Black%20Pepper.md)
+- [ ] [Butter](Ingredients/butter.md)
+- [ ] [Garlic](Ingredients/Garlic.md)
+- [ ] A little [flour](Flour.md), optional, to give the sauce body
 - [ ] Chicken stock
-- [ ] [[Potato|potatoes]]
-- [ ] Juice of 1 [[Lemon|lemon]]
+- [ ] [potatoes](Ingredients/potato.md)
+- [ ] Juice of 1 [lemon](Ingredients/Lemon.md)
 
 The video does not give quantities.
 

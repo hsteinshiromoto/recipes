@@ -8,4 +8,4 @@ date created: Thursday, 15th August 2024, 22:06:15
 
 # Pinto Beans
 
-related_ingredients:: [[Black Beans|black beans]]
+related_ingredients:: [black beans](Black%20Beans.md)

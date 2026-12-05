@@ -11,22 +11,22 @@ source:: Instagram reel by @victor.wokmanyama
 status::
 # Cumin Lamb
 
-Xinjiang-style wok-seared [[Lamb Leg Steaks|lamb]], cubed small and marinated in egg for a silky coating, seared hard, then tossed with garlic, red onion, spring onion and toasted cumin seeds and chilli flakes.
+Xinjiang-style wok-seared [lamb](Ingredients/Lamb%20Leg%20Steaks.md), cubed small and marinated in egg for a silky coating, seared hard, then tossed with garlic, red onion, spring onion and toasted cumin seeds and chilli flakes.
 
 ## Ingredients
-- [ ] 400g [[Lamb Leg Steaks|lamb]], cut into 1–2cm cubes
-- [ ] 1 [[Egg]], beaten
-- [ ] 2 cloves [[Garlic]], minced
+- [ ] 400g [lamb](Ingredients/Lamb%20Leg%20Steaks.md), cut into 1–2cm cubes
+- [ ] 1 [Egg](Ingredients/Egg.md), beaten
+- [ ] 2 cloves [Garlic](Ingredients/Garlic.md), minced
 - [ ] 1 red onion, cut into wedges
 - [ ] 2–3 spring onions, cut into batons
-- [ ] 1 tbsp [[Cumin]] seeds
+- [ ] 1 tbsp [Cumin](Ingredients/Cumin.md) seeds
 - [ ] 1 tsp chilli flakes
 - [ ] Sesame seeds, for garnish
 - [ ] Neutral cooking oil
 - [ ] Salt, to taste
 
 ## Equipment
-- [ ] [[wok]]
+- [ ] [wok](Equipments/wok.md)
 
 ## Instructions
 

@@ -11,22 +11,22 @@ source:: Instagram reel by @thosewasiantwins
 status::
 # Chinese Bolognese
 
-A Cantonese take on bolognese: ground beef is browned hard, a finely diced "Hong Kong sofrito" of [[Ham|ham]], [[Carrot|carrot]], [[Onion|onion]], [[Celery|celery]] and spring onion is cooked separately to keep its texture, then both are combined with [[Tomato Puree|tomato puree]] and red wine and simmered low for depth of colour and flavour.
+A Cantonese take on bolognese: ground beef is browned hard, a finely diced "Hong Kong sofrito" of [ham](Ingredients/Ham.md), [carrot](Ingredients/Carrot.md), [onion](Ingredients/Onion.md), [celery](Ingredients/Celery.md) and spring onion is cooked separately to keep its texture, then both are combined with [tomato puree](Ingredients/Tomato%20Puree.md) and red wine and simmered low for depth of colour and flavour.
 
 ## Ingredients
-- [ ] 500g ground [[Beef Mince|beef]]
-- [ ] 150g [[Ham]], finely diced
-- [ ] 1 [[Carrot]], finely diced
-- [ ] 1 [[Onion]], finely diced
-- [ ] 2 stalks [[Celery]], finely diced
+- [ ] 500g ground [beef](Ingredients/Beef%20Mince.md)
+- [ ] 150g [Ham](Ingredients/Ham.md), finely diced
+- [ ] 1 [Carrot](Ingredients/Carrot.md), finely diced
+- [ ] 1 [Onion](Ingredients/Onion.md), finely diced
+- [ ] 2 stalks [Celery](Ingredients/Celery.md), finely diced
 - [ ] 2 spring onions, finely diced
-- [ ] 2 tbsp [[Tomato Puree|tomato puree]]
+- [ ] 2 tbsp [tomato puree](Ingredients/Tomato%20Puree.md)
 - [ ] 1 cup red wine
 - [ ] Olive oil
 - [ ] Salt, to taste
 
 ## Equipment
-- [ ] [[wok]] or heavy-bottomed pot
+- [ ] [wok](Equipments/wok.md) or heavy-bottomed pot
 
 ## Instructions
 

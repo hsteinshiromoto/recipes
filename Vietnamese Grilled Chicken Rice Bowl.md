@@ -16,20 +16,20 @@ A rice bowl with Vietnamese flavors: grilled chicken, fresh herbs, a sweet fish 
 The video is a short teaser and gives no quantities. The amounts below are a starting point. Adjust to taste.
 
 ## Ingredients
-- [ ] 500 g [[Chicken Thighs|chicken thighs]] (or [[chicken breast]])
-- [ ] 2 tbsp [[Fish Sauce|fish sauce]]
-- [ ] 1 tbsp [[Caster Sugar|sugar]]
-- [ ] 2 cloves [[Garlic]], minced
-- [ ] 1 [[Lime]], juiced
-- [ ] 1 tsp [[Cumin|ground spice]]
-- [ ] Steamed [[Rice|rice]], to serve
-- [ ] [[mint]], [[Cilantro|cilantro]], and [[Thai basil]], to serve
-- [ ] 4 [[scallion|spring onions]], sliced
-- [ ] 3 tbsp [[Vegetable Oil|neutral oil]], for the spring onion oil
+- [ ] 500 g [chicken thighs](Ingredients/Chicken%20Thighs.md) (or [chicken breast](Ingredients/chicken%20breast.md))
+- [ ] 2 tbsp [fish sauce](Ingredients/Fish%20Sauce.md)
+- [ ] 1 tbsp [sugar](Ingredients/Caster%20Sugar.md)
+- [ ] 2 cloves [Garlic](Ingredients/Garlic.md), minced
+- [ ] 1 [Lime](Ingredients/Lime.md), juiced
+- [ ] 1 tsp [ground spice](Ingredients/Cumin.md)
+- [ ] Steamed [rice](Ingredients/Rice.md), to serve
+- [ ] [mint](Ingredients/mint.md), [cilantro](Ingredients/Cilantro.md), and [Thai basil](Ingredients/Thai%20basil.md), to serve
+- [ ] 4 [spring onions](Ingredients/scallion.md), sliced
+- [ ] 3 tbsp [neutral oil](Ingredients/Vegetable%20Oil.md), for the spring onion oil
 
 ## Equipment
-- [[Frying Pan]] or grill
-- [[Bowl]]
+- [Frying Pan](Equipments/Frying%20Pan.md) or grill
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 1. Mix the fish sauce, sugar, garlic, lime juice, and spice in a bowl.

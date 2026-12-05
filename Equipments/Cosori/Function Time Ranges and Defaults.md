@@ -6,7 +6,7 @@ status:
 
 # Function Time Ranges and Defaults
 
-Adjustable time range, default time, and default temperature for each function of the [[Cosori Rice Cooker]].
+Adjustable time range, default time, and default temperature for each function of the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 | Function | Time Range | Default Time | Default Temperature |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@ Adjustable time range, default time, and default temperature for each function o
 | Keep Warm | 10 min–24 hr | — | 70°C / 158°F |
 | Delay Timer | 10 min–24 hr | — | — |
 
-See also: [[Cooking Functions Quick Reference Charts]]
+See also: [Cooking Functions Quick Reference Charts](Cooking%20Functions%20Quick%20Reference%20Charts.md)

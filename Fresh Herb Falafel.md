@@ -16,18 +16,18 @@ Crispy falafel made with dried (not canned) chickpeas and plenty of fresh cilant
 Total time: 45 minutes plus overnight soaking.
 
 ## Ingredients
-- [ ] 225 g dried [[Chickpeas|chickpeas]], soaked overnight, drained
-- [ ] 1/2 [[Onion|onion]], coarsely chopped
-- [ ] 1 [[Jalapeno|jalapeño]], coarsely chopped
-- [ ] 1 [[Garlic|garlic]] clove, crushed
-- [ ] 3/4 cup chopped fresh [[Cilantro|cilantro]] leaves with tender stems
-- [ ] 1/2 cup chopped fresh [[Parsley|parsley]] leaves with tender stems
-- [ ] 3 tbsp [[Chickpea Flour|chickpea flour]]
-- [ ] 2 1/2 tsp. Diamond Crystal or 1 1/4 tsp. Morton kosher [[Salt|salt]]
-- [ ] 1 tsp [[baking powder]]
-- [ ] 1 tsp ground [[Cardamom|cardamom]]
-- [ ] 1/2 tsp ground [[Cumin|cumin]]
-- [ ] [[Vegetable Oil|Vegetable oil]] for frying (about 2 litres)
+- [ ] 225 g dried [chickpeas](Ingredients/Chickpeas.md), soaked overnight, drained
+- [ ] 1/2 [onion](Ingredients/Onion.md), coarsely chopped
+- [ ] 1 [jalapeño](Ingredients/Jalapeno.md), coarsely chopped
+- [ ] 1 [garlic](Ingredients/Garlic.md) clove, crushed
+- [ ] 3/4 cup chopped fresh [cilantro](Ingredients/Cilantro.md) leaves with tender stems
+- [ ] 1/2 cup chopped fresh [parsley](Ingredients/Parsley.md) leaves with tender stems
+- [ ] 3 tbsp [chickpea flour](Ingredients/Chickpea%20Flour.md)
+- [ ] 2 1/2 tsp. Diamond Crystal or 1 1/4 tsp. Morton kosher [salt](Ingredients/Salt.md)
+- [ ] 1 tsp [baking powder](Ingredients/baking%20powder.md)
+- [ ] 1 tsp ground [cardamom](Ingredients/Cardamom.md)
+- [ ] 1/2 tsp ground [cumin](Ingredients/Cumin.md)
+- [ ] [Vegetable oil](Ingredients/Vegetable%20Oil.md) for frying (about 2 litres)
 
 ### For serving (optional)
 - Shredded cabbage salad with pomegranate and tomatoes

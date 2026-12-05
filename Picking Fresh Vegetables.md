@@ -23,7 +23,7 @@ Cut surface tells you the texture.
 
 ## Celery
 
-Press a fingernail into the stalk. If the nail does not go in, the stalk is crisp. Heavier bunches hold more water and snap better. The same test works on [[Asparagus|asparagus]].
+Press a fingernail into the stalk. If the nail does not go in, the stalk is crisp. Heavier bunches hold more water and snap better. The same test works on [asparagus](Ingredients/Asparagus.md).
 
 ## Capsicums
 

@@ -14,14 +14,14 @@ status::
 Chickpea canning water whips into thick white peaks like egg whites, so the mousse needs no eggs and no cream. The reviewer says each serving has 15 calories and rates it 9.35 out of 10.
 
 ## Ingredients
-- [ ] Liquid from 1 can of [[Chickpeas|chickpeas]] (aquafaba)
-- [ ] [[Cocoa Powder|cocoa powder]]
-- [ ] Sugar-free [[Maple Syrup|maple syrup]], a little
+- [ ] Liquid from 1 can of [chickpeas](Ingredients/Chickpeas.md) (aquafaba)
+- [ ] [cocoa powder](Ingredients/Cocoa%20Powder.md)
+- [ ] Sugar-free [maple syrup](Maple%20Syrup.md), a little
 
 The video does not give quantities for the cocoa or the syrup.
 
 ## Equipment
-- [[Bowl]]
+- [Bowl](Equipments/Bowl.md)
 - Electric whisk
 
 ## Instructions

@@ -23,14 +23,15 @@ A brand and a model are allowed, because a recipe needs to say which tool it was
 - Never copy a fact from a card into a note here, except the brand and the model.
 - Ownership facts stay in the inventory repository. Cooking use, functions and settings stay here.
 - Links go one way: a note here may link a card. Never add a link from a card to a recipe, because a card must use a relative Markdown link and the target is outside its repository.
-- Link a card by an alias, for example `[[HBA574EB3A]]` or `[[Duo Crisp]]`. A card file name carries a nanoid, so the card title does not resolve.
+- Link a card with a relative Markdown link to its file, for example `[Bosch oven](../Inventory/kitchen/<card file>.md)` from `Equipments/`. A card file name carries a nanoid, so read the exact name from the mount. Links written before the mount existed still use an alias wikilink, for example `[[HBA574EB3A]]`. Convert them with `python3 bin/wikilinks_to_markdown.py --write` on a machine where `Inventory` is mounted.
 - `Inventory` is in the Obsidian Linter's `foldersToIgnore`. Keep it there: the Linter runs on file change and its rules rewrite frontmatter and headings, which breaks the card schema.
 - Do not run `make public`. A local Quartz build follows symlinks and would publish the cards.
 
 ## Notes
 
 - A new note gets the frontmatter of `_meta_/_templates_/Recipe.md`, or `Ingredient.md` under `Ingredients/`. Templater applies these on file creation.
-- Use wikilinks, which is the convention of this vault.
+- Use Markdown links with a path relative to the note, for example `[eggs](Ingredients/Egg.md)` from the vault root or `[eggs](../Ingredients/Egg.md)` from a subfolder. Write each space as `%20`. Link to the file, not to an alias. This is the Obsidian setting "New link format: Relative path to file" with "Use [[Wikilinks]]" off, and Quartz reads links with `markdownLinkResolution: relative`.
+- Keep wikilinks only in frontmatter, because Obsidian properties do not recognise Markdown links.
 - Write a fact only when a source gives it. Say so when a source gives no quantity, no method or no safety limit, and set `status:: stub` or `status:: draft`.
 - Keep every safety limit and warning that a source gives, and add the one it omits when it matters.
 

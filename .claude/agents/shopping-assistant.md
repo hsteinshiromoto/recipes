@@ -18,7 +18,7 @@ You receive the path to a meal plan file (e.g., `plans/2026-W09/meal-plan.md`).
 1. Read the meal plan file using `Read` tool from the current working directory
 2. Locate the `## Ingredient Summary` section
 3. Extract all ingredients with their quantities
-4. Resolve wiki-link names: if an ingredient is `[[butter]]`, look up `Ingredients/butter.md` to find aliases
+4. Resolve the link targets: if an ingredient is `[butter](../../Ingredients/Butter.md)`, read that file to find its aliases
 
 Build a normalized list of ingredients with quantities and common names suitable for supermarket search.
 
@@ -96,7 +96,7 @@ meal_plan: "[[plans/YYYY-WNN/meal-plan]]"
 
 # Shopping List YYYY-WNN
 
-> Generated from [[plans/YYYY-WNN/meal-plan|Meal Plan YYYY-WNN]]
+> Generated from [Meal Plan YYYY-WNN](meal-plan.md)
 > Prices fetched: YYYY-MM-DD
 
 ## Strategy A: Split Shopping (Cheapest Overall)

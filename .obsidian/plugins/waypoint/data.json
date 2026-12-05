@@ -5,7 +5,7 @@
   "showFolderNotes": false,
   "showNonMarkdownFiles": false,
   "debugLogging": false,
-  "useWikiLinks": true,
+  "useWikiLinks": false,
   "useFrontMatterTitle": false,
   "showEnclosingNote": false,
   "folderNoteType": "INSIDE_FOLDER",

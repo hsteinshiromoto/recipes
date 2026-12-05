@@ -14,22 +14,22 @@ date modified: Monday, 20th March 2023, 21:30:39
 
 **Steak**
 
-- 350 g (0.75 lb) [[flank steak]] (or cut of choice), cubed
+- 350 g (0.75 lb) [flank steak](Ingredients/Flank%20Steak.md) (or cut of choice), cubed
 - 10 g (2 tsp) peanut or neutral oil (for cooking)
 - Kosher salt
 
 **Sweet & Spicy Stir Fry Sauce**
 
-- 10 g (2 tsp) [[soy sauce]]
-- 15 g (1 tbsp) [[hoisin]]
-- 10 g (2 tsp) chili garlic paste ([[Sambal]] Oelek)
-- 5 g (1 tsp) toasted [[sesame seeds]]
+- 10 g (2 tsp) [soy sauce](Ingredients/soy%20sauce.md)
+- 15 g (1 tbsp) [hoisin](Ingredients/Hoisin.md)
+- 10 g (2 tsp) chili garlic paste ([Sambal](Ingredients/Sambal.md) Oelek)
+- 5 g (1 tsp) toasted [sesame seeds](Ingredients/Sesame%20Seeds.md)
 
 **Sauteed Vegetables**
 
-- 5 [[shitake]] mushrooms, thinly sliced
-- 1/2 bunch of asparagus, woody stem section removed, and chopped into 1” pieces or [[snow peas]]
-- 2 cloves [[garlic]], thinly sliced
+- 5 [shitake](Ingredients/Shitake.md) mushrooms, thinly sliced
+- 1/2 bunch of asparagus, woody stem section removed, and chopped into 1” pieces or [snow peas](Ingredients/snow%20peas.md)
+- 2 cloves [garlic](Ingredients/Garlic.md), thinly sliced
 - 5 g (1 tsp) peanut or neutral oil (for cooking)
 - Kosher salt
 - Sprinkle of MSG, **optional**
@@ -38,9 +38,9 @@ date modified: Monday, 20th March 2023, 21:30:39
 
 - Serving of leftover rice
 - Additional toasted sesame seeds
-- [[Pickled ginger]]
-- [[scallion|scallions]], thinly sliced
-- 3 g [[Kewpie|kewpie mayo]], **optional**
+- [Pickled ginger](Ingredients/Pickled%20ginger.md)
+- [scallions](Ingredients/scallion.md), thinly sliced
+- 3 g [kewpie mayo](Ingredients/Kewpie.md), **optional**
 
 ## Instructions
 
@@ -50,7 +50,7 @@ Combine all **Sweet & Spicy Stir Fry Sauce** ingredients together until homogene
 
 **Stir fry the vegetables:**
 
-To cook, heat a [[wok]] (or a large fry pan) over high heat. Add 5 grams of neutral oil and the garlic and cook for 20 seconds. Add the mushrooms and asparagus with a pinch of salt and saute for a couple of minutes. Set aside, and wipe the wok clean.
+To cook, heat a [wok](Equipments/wok.md) (or a large fry pan) over high heat. Add 5 grams of neutral oil and the garlic and cook for 20 seconds. Add the mushrooms and asparagus with a pinch of salt and saute for a couple of minutes. Set aside, and wipe the wok clean.
 
 **Stir fry the steak:**
 

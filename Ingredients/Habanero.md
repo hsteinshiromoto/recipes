@@ -3,7 +3,7 @@ alias: [habanero, habaneros]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Scotch Bonnet]]
+related_ingredients:: [Chilli](Chilli.md), [Scotch Bonnet](Scotch%20Bonnet.md)
 origin:: Yucatán, Mexico
 heat_level:: 100,000–350,000 SHU (Very hot)
 tasteatlas_rating:: N/A
@@ -15,6 +15,6 @@ Closely associated with Yucatán cuisine, habaneros bring intense heat and a fru
 - **Culinary use:** Salsas & hot sauces
 - **Flavor:** Fruity & floral
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Habanero.jpg]]
+![](../_attachments_/Habanero.jpg)

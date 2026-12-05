@@ -32,14 +32,14 @@ You'll need a 6- to 8-quart pressure cooker to make a batch of beans. I use a [6
 
 You can cook any kind of bean in the instant pot, including:
 
-- [[Black beans]]
-- [[Black-eyed peas]]
-- [[Great Northern beans]]
-- [[Navy beans]]
-- [[Pinto beans]]
-- [[White Beans|Cannellini beans]]
-- [[Chickpeas]] (garbanzo beans)
-- [[Red kidney beans]] though I recommend boiling the beans for about 10 minutes first to break down the lectins.
+- [Black beans](Ingredients/Black%20Beans.md)
+- [Black-eyed peas](Ingredients/Black-eyed%20Peas.md)
+- [Great Northern beans](Ingredients/Great%20Northern%20Beans.md)
+- [Navy beans](Ingredients/Navy%20Beans.md)
+- [Pinto beans](Ingredients/Pinto%20Beans.md)
+- [Cannellini beans](Ingredients/White%20Beans.md)
+- [Chickpeas](Ingredients/Chickpeas.md) (garbanzo beans)
+- [Red kidney beans](Ingredients/Red%20Kidney%20Beans.md) though I recommend boiling the beans for about 10 minutes first to break down the lectins.
 
 Cooking time will vary based on the bean variety and the age of your beans. Check out the cooking time table in the recipe for specific times!
 

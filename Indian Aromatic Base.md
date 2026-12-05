@@ -5,6 +5,6 @@ tags: India, aromatic_base
 
 ## Ingredients
 
-- 1 unit of [[ginger]]
+- 1 unit of [ginger](Ingredients/ginger.md)
 - 1 unit of onions
-- 1 unit of [[garlic]]
+- 1 unit of [garlic](Ingredients/Garlic.md)

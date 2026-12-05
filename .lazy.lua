@@ -3,6 +3,7 @@ return {
 		"epwalsh/obsidian.nvim",
 		opts = {
 			wiki_link_func = "prepend_note_path",
+			preferred_link_style = "markdown",
 		}
 	}
 }

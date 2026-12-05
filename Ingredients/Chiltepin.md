@@ -3,7 +3,7 @@ alias: [chiltepin, chiltepín, chile tepin]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]]
+related_ingredients:: [Chilli](Chilli.md)
 origin:: Northern Mexico / Southwestern USA
 heat_level:: 50,000–100,000 SHU (Hot)
 tasteatlas_rating:: N/A
@@ -15,6 +15,6 @@ This tiny wild chilli grows in northern Mexico and the southwestern United State
 - **Culinary use:** Salsas & seasoning
 - **Common forms:** Fresh, dried & pickled
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Chiltepin.jpg]]
+![](../_attachments_/Chiltepin.jpg)

@@ -17,28 +17,28 @@ date modified: Monday, 19th June 2023, 15:37:20
 
 ### Main Ingredients
 
-- 1kg [[Chicken Thighs]] or [[pork chops]]
-- 1.5 [[Onion|red onion]]
-- 1.5 [[Onion|white onion]]
-- 7 cloves [[garlic]]
-- 100 mL [[corn flour]]
+- 1kg [Chicken Thighs](Ingredients/Chicken%20Thighs.md) or [pork chops](Ingredients/Pork%20Chops.md)
+- 1.5 [red onion](Ingredients/Onion.md)
+- 1.5 [white onion](Ingredients/Onion.md)
+- 7 cloves [garlic](Ingredients/Garlic.md)
+- 100 mL [corn flour](Ingredients/corn%20flour.md)
 - 70 mL peanut oil
 
 ### Marinade
 
-- 40 mL [[Oyster Sauce]]
-- 40 mL [[Soy Sauce]]
-- 40 mL [[Shaoxing wine]]
+- 40 mL [Oyster Sauce](Ingredients/oyster%20sauce.md)
+- 40 mL [Soy Sauce](Ingredients/soy%20sauce.md)
+- 40 mL [Shaoxing wine](Ingredients/Shaoxing%20wine.md)
 - 11g salt
 - 11g sugar
 - 6g white pepper
-- 70g [[corn flour]]
-- 30g [[ginger]]
+- 70g [corn flour](Ingredients/corn%20flour.md)
+- 30g [ginger](Ingredients/ginger.md)
 
 ### Miscellaneous
 
-- 40 mL [[Shaoxing wine]]
-- 6g [[garlic salt]]
+- 40 mL [Shaoxing wine](Ingredients/Shaoxing%20wine.md)
+- 6g [garlic salt](Ingredients/garlic%20salt.md)
 
 ## Equipment
 
@@ -46,12 +46,12 @@ date modified: Monday, 19th June 2023, 15:37:20
 
 ### 1. Prepare the Marinade
 
-- Mince the [[ginger]] and mix all the ingredients.
+- Mince the [ginger](Ingredients/ginger.md) and mix all the ingredients.
 
 ### 2. Cut the Aromatics
 
-- Mince the [[Garlic]]
-- Cut the [[Onion|white onion]] and the [[Onion|red onion]] into slices; the thickness is up to how crunchy you like your onions. Slice them more thinly if you want them to melt into the dish, or cut thicker slices if you prefer crisp bites of onion.
+- Mince the [Garlic](Ingredients/Garlic.md)
+- Cut the [white onion](Ingredients/Onion.md) and the [red onion](Ingredients/Onion.md) into slices; the thickness is up to how crunchy you like your onions. Slice them more thinly if you want them to melt into the dish, or cut thicker slices if you prefer crisp bites of onion.
 
 ### 3. Prepare the Protein
 

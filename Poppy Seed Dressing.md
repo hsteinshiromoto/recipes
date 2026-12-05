@@ -5,7 +5,7 @@ alias:
 date created: Wednesday, 14th August 2024, 22:14:49
 ---
 
-author:: [[Brian Lagerstrom]]
+author:: [Brian Lagerstrom](Brian%20Lagerstrom.md)
 cooking_time:: [mins]
 preparation_time:: [mins]
 serves:: [int]
@@ -16,15 +16,15 @@ status::
 
 ## Ingredients
 
-- 25g (2T) [[champagne vinegar]]
-- 55g (1/4c) [[white vinegar|white distilled vinegar]]
-- 40g (2 1/2T) grainy [[mustard]]
-- 15g (1T) [[Mayonnaise|mayonnaise]]
+- 25g (2T) [champagne vinegar](Ingredients/Champagne%20Vinegar.md)
+- 55g (1/4c) [white distilled vinegar](Ingredients/White%20Vinegar.md)
+- 40g (2 1/2T) grainy [mustard](Ingredients/mustard.md)
+- 15g (1T) [mayonnaise](Ingredients/Mayonnaise.md)
 - 40g (3T) sugar
 - 3g (1/2t) salt
 - 1g (1/3t) black pepper
 - 235g (1c) neutral oil (e.g., avocado, canola oil)
-- 15g (1 1/2T) [[Poppy Seed|poppy seeds]]
+- 15g (1 1/2T) [poppy seeds](Ingredients/Poppy%20Seed.md)
 
 ## Instructions
 

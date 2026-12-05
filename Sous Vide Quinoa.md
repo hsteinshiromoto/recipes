@@ -14,12 +14,12 @@ status::
 
 ## Ingredients
 
-- [ ] [[Quinoa]]
-- [ ] 2 Cloves of [[Garlic]]
+- [ ] [Quinoa](Ingredients/Quinoa.md)
+- [ ] 2 Cloves of [Garlic](Ingredients/Garlic.md)
 
 ## Equipment
 
-[[Sous vide]]
+[Sous vide](Equipments/Sous%20Vide.md)
 
 ## Instructions
 

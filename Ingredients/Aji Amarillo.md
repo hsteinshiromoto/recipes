@@ -3,7 +3,7 @@ alias: [ají amarillo, aji amarillo, ají mirasol]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Aji Panca]], [[Rocoto]]
+related_ingredients:: [Chilli](Chilli.md), [Aji Panca](Aji%20Panca.md), [Rocoto](Rocoto.md)
 origin:: Peru
 heat_level:: 30,000–50,000 SHU (Hot)
 tasteatlas_rating:: 4.5
@@ -15,6 +15,6 @@ A staple of Peruvian cooking, ají amarillo brings fruity heat and a rich orange
 - **Culinary use:** Sauces & stews
 - **Dried form:** Ají Mirasol
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Aji Amarillo.jpg]]
+![](../_attachments_/Aji%20Amarillo.jpg)

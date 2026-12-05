@@ -14,26 +14,26 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Lamb Leg Steaks]] - 450g, trimmed of visible fat
-- [ ] [[Cauliflower]] - 1 small head, cut into florets (autumn seasonal)
-- [ ] [[Pumpkin]] - 250g, peeled and cubed (autumn seasonal)
-- [ ] [[Onion]] - 1 red onion, cut into wedges
-- [ ] [[Garlic]] - 4 cloves, whole
-- [ ] [[Cumin]] - 1 tsp ground
-- [ ] [[Coriander Seed]] - 1 tsp ground
-- [ ] [[Smoked Paprika]] - 1 tsp
-- [ ] [[Cinnamon]] - 1/4 tsp
-- [ ] [[Turmeric]] - 1/4 tsp
-- [ ] [[Lemon]] - 1, juiced and zested
-- [ ] [[Olive oil]] - 1 tbsp
-- [ ] [[Parsley]] - handful, chopped
+- [ ] [Lamb Leg Steaks](Ingredients/Lamb%20Leg%20Steaks.md) - 450g, trimmed of visible fat
+- [ ] [Cauliflower](Ingredients/Cauliflower.md) - 1 small head, cut into florets (autumn seasonal)
+- [ ] [Pumpkin](Ingredients/Pumpkin.md) - 250g, peeled and cubed (autumn seasonal)
+- [ ] [Onion](Ingredients/Onion.md) - 1 red onion, cut into wedges
+- [ ] [Garlic](Ingredients/Garlic.md) - 4 cloves, whole
+- [ ] [Cumin](Ingredients/Cumin.md) - 1 tsp ground
+- [ ] [Coriander Seed](Ingredients/Coriander%20Seed.md) - 1 tsp ground
+- [ ] [Smoked Paprika](Ingredients/Smoked%20Paprika.md) - 1 tsp
+- [ ] [Cinnamon](Ingredients/Cinnamon.md) - 1/4 tsp
+- [ ] [Turmeric](Ingredients/Turmeric.md) - 1/4 tsp
+- [ ] [Lemon](Ingredients/Lemon.md) - 1, juiced and zested
+- [ ] [Olive oil](Ingredients/olive%20oil.md) - 1 tbsp
+- [ ] [Parsley](Ingredients/Parsley.md) - handful, chopped
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Baking tray]]
-- [[Oven]]
-- [[Bowl]]
+- [Baking tray](Equipments/Baking%20tray.md)
+- [Oven](Equipments/oven.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

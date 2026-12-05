@@ -48,6 +48,9 @@ jobs:
 
           setValue("pageTitle", "Recipes")
           setValue("baseUrl", "humberto.stein-shiromoto.net/recipes")
+          // The vault writes Markdown links with a path relative to the note
+          // (Obsidian "New link format: Relative path to file").
+          setValue("markdownLinkResolution", "relative")
 
           const cname = /(  - source: "@quartz-community\/cname"\n)(    enabled: true)/
           if (!cname.test(text)) throw new Error("Missing cname plugin entry")
@@ -56,7 +59,7 @@ jobs:
           fs.writeFileSync(file, text)
           console.log("Quartz config written")
           NODE
-          grep -E "pageTitle:|baseUrl:" quartz.config.yaml
+          grep -E "pageTitle:|baseUrl:|markdownLinkResolution:" quartz.config.yaml
 
       - name: Copy vault content into Quartz
         run: |

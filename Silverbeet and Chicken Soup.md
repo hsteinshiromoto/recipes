@@ -14,24 +14,24 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Chicken Breast]] - 400g
-- [ ] [[Silverbeet]] - 200g, stems removed and leaves roughly chopped (autumn seasonal)
-- [ ] [[White Beans]] - 1 x 400g can, drained and rinsed
-- [ ] [[Chicken Broth]] - 1.2L
-- [ ] [[Leek]] - 1, white and pale green parts, sliced (autumn seasonal)
-- [ ] [[Celery]] - 2 stalks, diced
-- [ ] [[Carrot]] - 2, diced
-- [ ] [[Garlic]] - 3 cloves, minced
-- [ ] [[Lemon]] - 1, juiced
-- [ ] [[Parsley]] - handful, chopped
-- [ ] [[Chilli Flakes]] - pinch
+- [ ] [Chicken Breast](Ingredients/chicken%20breast.md) - 400g
+- [ ] [Silverbeet](Ingredients/Silverbeet.md) - 200g, stems removed and leaves roughly chopped (autumn seasonal)
+- [ ] [White Beans](Ingredients/White%20Beans.md) - 1 x 400g can, drained and rinsed
+- [ ] [Chicken Broth](Ingredients/Chicken%20Broth.md) - 1.2L
+- [ ] [Leek](Ingredients/Leek.md) - 1, white and pale green parts, sliced (autumn seasonal)
+- [ ] [Celery](Ingredients/Celery.md) - 2 stalks, diced
+- [ ] [Carrot](Ingredients/Carrot.md) - 2, diced
+- [ ] [Garlic](Ingredients/Garlic.md) - 3 cloves, minced
+- [ ] [Lemon](Ingredients/Lemon.md) - 1, juiced
+- [ ] [Parsley](Ingredients/Parsley.md) - handful, chopped
+- [ ] [Chilli Flakes](Ingredients/Chilli%20Flakes.md) - pinch
 - [ ] Olive oil - 1 tsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Instant Pot]]
-- [[Bowl]]
+- [Instant Pot](Equipments/Instant%20Pot.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

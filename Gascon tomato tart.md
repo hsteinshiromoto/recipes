@@ -9,20 +9,20 @@ date created: Monday, 4th March 2024, 21:16:03
 
 ## Ingredients
 
-- **125 g** unsalted [[butter]], cubed
+- **125 g** unsalted [butter](Ingredients/butter.md), cubed
 - **210 g** plain flour
 - Sea salt flakes
 - **1** egg
 - **25 ml** cold water
-- **30 g** [[Arugula|rocket]] leaves, to serve
+- **30 g** [rocket](Ingredients/Arugula.md) leaves, to serve
 - Extra virgin olive oil, to serve
 
 **For the filling**
 
-- **60 g** [[Dijon mustard]]
-- **500 g - 1 kg** mixed heirloom [[Tomato|tomatoes]], thinly sliced
+- **60 g** [Dijon mustard](Ingredients/Dijon%20mustard.md)
+- **500 g - 1 kg** mixed heirloom [tomatoes](Ingredients/Tomato.md), thinly sliced
 - Sea salt flakes and black pepper
-- **100 g** [[goat cheese|goat’s cheese]] of your choice
+- **100 g** [goat’s cheese](Ingredients/goat%20cheese.md) of your choice
 
 **Chilling time** 30 minutes
 

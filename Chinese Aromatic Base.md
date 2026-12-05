@@ -5,6 +5,6 @@ tags: China, aromatic_base
 
 ## Ingredients
 
-- 1 unit of [[ginger]]
-- 1 unit of [[scallion|spring onions]]
-- 1 unit of [[garlic]]
+- 1 unit of [ginger](Ingredients/ginger.md)
+- 1 unit of [spring onions](Ingredients/scallion.md)
+- 1 unit of [garlic](Ingredients/Garlic.md)

@@ -15,14 +15,14 @@ status::
 
 The video gives no quantities; allow 2–3 dates per person.
 
-![[Dates with Gorgonzola and Anchovies.jpg]]
+![](_attachments_/Dates%20with%20Gorgonzola%20and%20Anchovies.jpg)
 
 ## Ingredients
-- [ ] [[Medjool Dates|Medjool dates]]
-- [ ] [[Gorgonzola]] (about 1 tsp per date)
-- [ ] [[Anchovies|Anchovy fillets]] in oil (1 per date)
-- [ ] Extra virgin [[olive oil]]
-- [ ] [[Chilli Flakes|Chilli flakes]]
+- [ ] [Medjool dates](Ingredients/Medjool%20Dates.md)
+- [ ] [Gorgonzola](Ingredients/Gorgonzola.md) (about 1 tsp per date)
+- [ ] [Anchovy fillets](Ingredients/Anchovies.md) in oil (1 per date)
+- [ ] Extra virgin [olive oil](Ingredients/olive%20oil.md)
+- [ ] [Chilli flakes](Ingredients/Chilli%20Flakes.md)
 
 ## Equipment
 

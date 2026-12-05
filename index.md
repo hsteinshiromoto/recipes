@@ -9,255 +9,255 @@ date created: Sunday, 16th June 2024, 22:38:35
 
 ## Recipes
 
-- [[Air Fryer Crispy Fried Chicken with Gravy]]
-- [[Asian Pantry Guide]]
-- [[Banana Nut Bread]]
-- [[Black Forest Terrine]]
-- [[Cantonese Chow Mein]]
-- [[Chana Masala]]
-- [[Cheesy Bean and Tomato Bake]]
-- [[Chicken Rice]]
-- [[Chili Peppers]]
-- [[Chilli Garlic Noodles]]
-- [[Chinese Black Bean Garlic Sauce]]
-- [[Chinese Bolognese]]
-- [[Chinese Pan Fried Protein]]
-- [[Chinese sausages]]
-- [[Coffee Syrup]]
-- [[Cooking Beans on Pressure Cooker]]
-- [[Cumin Lamb]]
-- [[Curau de Milho]]
-- [[Dates with Gorgonzola and Anchovies]]
-- [[Dessert Terrine]]
-- [[Espresso Brownies]]
-- [[Fermented Mustard]]
-- [[French Terrine]]
-- [[Hario V60 vs Kalita Wave]]
-- [[Kebab White Sauce]]
-- [[Laoganma Crispy Chilli Oil]]
-- [[Macaroni and Cheese Bake]]
-- [[Nuoc Cham]]
-- [[Pad Thai]]
-- [[Pao de Queijo Yoki]]
-- [[Peanut Butter Mousse Crunch Cake]]
-- [[Pho]]
-- [[Pizza Dough]]
-- [[Prik Nam Pla]]
-- [[Red Wine Guide]]
-- [[Rice Cooker Bibimbap]]
-- [[Rice on Instant Pot]]
-- [[Salmon, Fetta, and Spinach Pasta]]
-- [[Scallion Noodles]]
-- [[Sweet and Spicy Steak Rice Bowl]]
-- [[Tenderising Mince Beef Using BiCarb Soda]]
-- [[Thai Basil Chicken Stir Fry]]
-- [[The Best Crispy Roast Potatoes Ever Recipe]]
-- [[Three Cheese Tomato Tart]]
-- [[Tiramisu]]
-- [[Tomatoes with smoky and salty feta cheese]]
-- [[Tuna Poke Bowl]]
-- [[What's the Difference Between Baking Powder and Baking Soda  Ask The Food Lab]]
-- [[White Cuban]]
-- [[Whole Chicken, Cabbage and Apple Soup]]
-- [[Why Baking Soda Is the Most Useful Ingredient in Your Kitchen]]
+- [Air Fryer Crispy Fried Chicken with Gravy](Air%20Fryer%20Crispy%20Fried%20Chicken%20with%20Gravy.md)
+- [Asian Pantry Guide](Asian%20Pantry%20Guide.md)
+- [Banana Nut Bread](Banana%20Nut%20Bread.md)
+- [Black Forest Terrine](Black%20Forest%20Terrine.md)
+- [Cantonese Chow Mein](Cantonese%20Chow%20Mein.md)
+- [Chana Masala](Chana%20Masala.md)
+- [Cheesy Bean and Tomato Bake](Cheesy%20Bean%20and%20Tomato%20Bake.md)
+- [Chicken Rice](Chicken%20Rice.md)
+- [Chili Peppers](Chili%20Peppers.md)
+- [Chilli Garlic Noodles](Chilli%20Garlic%20Noodles.md)
+- [Chinese Black Bean Garlic Sauce](Chinese%20Black%20Bean%20Garlic%20Sauce.md)
+- [Chinese Bolognese](Chinese%20Bolognese.md)
+- [Chinese Pan Fried Protein](Chinese%20Pan%20Fried%20Protein.md)
+- [Chinese sausages](Ingredients/Chinese%20sausages.md)
+- [Coffee Syrup](Coffee%20Syrup.md)
+- [Cooking Beans on Pressure Cooker](Cooking%20Beans%20on%20Pressure%20Cooker.md)
+- [Cumin Lamb](Cumin%20Lamb.md)
+- [Curau de Milho](Curau%20de%20Milho.md)
+- [Dates with Gorgonzola and Anchovies](Dates%20with%20Gorgonzola%20and%20Anchovies.md)
+- [Dessert Terrine](Dessert%20Terrine.md)
+- [Espresso Brownies](Espresso%20Brownies.md)
+- [Fermented Mustard](Fermented%20Mustard.md)
+- [French Terrine](French%20Terrine.md)
+- [Hario V60 vs Kalita Wave](Hario%20V60%20vs%20Kalita%20Wave.md)
+- [Kebab White Sauce](Kebab%20White%20Sauce.md)
+- [Laoganma Crispy Chilli Oil](Laoganma%20Crispy%20Chilli%20Oil.md)
+- [Macaroni and Cheese Bake](Macaroni%20and%20Cheese%20Bake.md)
+- [Nuoc Cham](Nuoc%20Cham.md)
+- [Pad Thai](Pad%20Thai.md)
+- [Pao de Queijo Yoki](Pao%20de%20Queijo%20Yoki.md)
+- [Peanut Butter Mousse Crunch Cake](Peanut%20Butter%20Mousse%20Crunch%20Cake.md)
+- [Pho](Pho.md)
+- [Pizza Dough](Pizza%20Dough.md)
+- [Prik Nam Pla](Prik%20Nam%20Pla.md)
+- [Red Wine Guide](Red%20Wine%20Guide.md)
+- [Rice Cooker Bibimbap](Rice%20Cooker%20Bibimbap.md)
+- [Rice on Instant Pot](Rice%20on%20Instant%20Pot.md)
+- [Salmon, Fetta, and Spinach Pasta](Salmon,%20Fetta,%20and%20Spinach%20Pasta.md)
+- [Scallion Noodles](Scallion%20Noodles.md)
+- [Sweet and Spicy Steak Rice Bowl](Sweet%20and%20Spicy%20Steak%20Rice%20Bowl.md)
+- [Tenderising Mince Beef Using BiCarb Soda](Tenderising%20Mince%20Beef%20Using%20BiCarb%20Soda.md)
+- [Thai Basil Chicken Stir Fry](Thai%20Basil%20Chicken%20Stir%20Fry.md)
+- [The Best Crispy Roast Potatoes Ever Recipe](The%20Best%20Crispy%20Roast%20Potatoes%20Ever%20Recipe.md)
+- [Three Cheese Tomato Tart](Three%20Cheese%20Tomato%20Tart.md)
+- [Tiramisu](Tiramisu.md)
+- [Tomatoes with smoky and salty feta cheese](Tomatoes%20with%20smoky%20and%20salty%20feta%20cheese.md)
+- [Tuna Poke Bowl](Tuna%20Poke%20Bowl.md)
+- [What's the Difference Between Baking Powder and Baking Soda  Ask The Food Lab](What's%20the%20Difference%20Between%20Baking%20Powder%20and%20Baking%20Soda%20%20Ask%20The%20Food%20Lab.md)
+- [White Cuban](White%20Cuban.md)
+- [Whole Chicken, Cabbage and Apple Soup](Whole%20Chicken,%20Cabbage%20and%20Apple%20Soup.md)
+- [Why Baking Soda Is the Most Useful Ingredient in Your Kitchen](Why%20Baking%20Soda%20Is%20the%20Most%20Useful%20Ingredient%20in%20Your%20Kitchen.md)
 
 ## Ingredients
 
-- [[00 flour]]
-- [[Aji Amarillo]]
-- [[Aji Panca]]
-- [[Anaheim]]
-- [[Anchovies]]
-- [[Baking Soda]]
-- [[Basil]]
-- [[Beef Bone]]
-- [[Beef Mince]]
-- [[Bhut Jolokia]]
-- [[Biscoff Biscuits]]
-- [[Biscoff Spread]]
-- [[Black Cardamom]]
-- [[Black-eyed Peas]]
-- [[Bok Choy]]
-- [[Bread flour]]
-- [[Carrot]]
-- [[Caster Sugar]]
-- [[Cheddar]]
-- [[Chicken Broth]]
-- [[Chicken Skin]]
-- [[Chicken Thighs]]
-- [[Chile de Arbol]]
-- [[Chilli]]
-- [[Chiltepin]]
-- [[Chocolate]]
-- [[Chow mein noodles]]
-- [[Chuck Roast]]
-- [[Cilantro]]
-- [[Cinnamon]]
-- [[Cocoa Powder]]
-- [[Coconut Milk]]
-- [[Coffee]]
-- [[Corn]]
-- [[Cream Cheese]]
-- [[Dashi Powder]]
-- [[Dill]]
-- [[Doenjang]]
-- [[Double Cream]]
-- [[Dried Shrimp]]
-- [[Elbow Macaroni]]
-- [[Espelette Pepper]]
-- [[Evaporated Milk]]
-- [[Fennel]]
-- [[Fermented black soybeans]]
-- [[Fetta]]
-- [[Flank Steak]]
-- [[Fresno]]
-- [[Furikake]]
-- [[Garlic]]
-- [[Gochujang]]
-- [[Gorgonzola]]
-- [[Great Northern Beans]]
-- [[Habanero]]
-- [[Hoisin]]
-- [[Honey]]
-- [[Hungarian Hot Wax]]
-- [[Instant dry yeast]]
-- [[Jalapeno]]
-- [[Ketchup]]
-- [[Kewpie]]
-- [[Kimchi]]
-- [[Lemon]]
-- [[Lime]]
-- [[Little Gem]]
-- [[Marie cracker]]
-- [[Mascarpone]]
-- [[Mayonnaise]]
-- [[Medjool Dates]]
-- [[Mozzarella]]
-- [[MSG]]
-- [[Napa Cabbage]]
-- [[Navy Beans]]
-- [[Pao de Queijo Dough]]
-- [[Parmiggiano]]
-- [[Pasta]]
-- [[Peanut]]
-- [[Phyllo Dough]]
-- [[Pickled ginger]]
-- [[Poblano]]
-- [[Polenta]]
-- [[Pork Chops]]
-- [[Puff pastry]]
-- [[Radicchio]]
-- [[Red Cabbage]]
-- [[Red Kidney Beans]]
-- [[Rice Vinegar]]
-- [[Rice]]
-- [[Rocoto]]
-- [[Romaine Lettuce]]
-- [[Rum]]
-- [[Salt]]
-- [[Sambal]]
-- [[Scotch Bonnet]]
-- [[Serrano]]
-- [[Sesame Paste]]
-- [[Sesame Seeds]]
-- [[Shaoxing wine]]
-- [[Shitake]]
-- [[Sponge Fingers]]
-- [[Squash]]
-- [[Sriracha]]
-- [[Star Anise]]
-- [[Sweet Chilli Sauce]]
-- [[Tabasco Pepper]]
-- [[Tamarind Concentrate]]
-- [[Thai Chilli]]
-- [[Thai basil]]
-- [[Tomato]]
-- [[Trinidad Moruga Scorpion]]
-- [[Tuna]]
-- [[Walnuts]]
-- [[White Pepper]]
-- [[Whole Chicken]]
-- [[Wholemeal flour]]
-- [[Yoghurt]]
-- [[allspice]]
-- [[bacon]]
-- [[baking powder]]
-- [[bean sprouts]]
-- [[butter]]
-- [[cake flour]]
-- [[cherry liquor]]
-- [[chicken bouillon powder]]
-- [[chicken breast]]
-- [[chinese black vinegar]]
-- [[chives]]
-- [[clove]]
-- [[Coriander Seed]]
-- [[corn flour]]
-- [[corn syrup]]
-- [[cramberries]]
-- [[dark soy sauce]]
-- [[duck fat]]
-- [[Egg]]
-- [[Fish Sauce]]
-- [[garlic salt]]
-- [[gewurztraminer]]
-- [[ginger]]
-- [[Heavy Cream]]
-- [[hong kong noodles]]
-- [[Kale]]
-- [[light soy sauce]]
-- [[liquid smoke]]
-- [[marjoram]]
-- [[mint]]
-- [[mustard]]
-- [[olive oil]]
-- [[Onion]]
-- [[oregano]]
-- [[oyster sauce]]
-- [[Parsley]]
-- [[peanut butter]]
-- [[pistachios]]
-- [[pork liver]]
-- [[pork shoulder]]
-- [[potato]]
-- [[powdered gelatin]]
-- [[prague powder]]
-- [[puffed rice]]
-- [[raspberry]]
-- [[rice noodles]]
-- [[rosemary]]
-- [[sauternes]]
-- [[scallion]]
-- [[sesame oil]]
-- [[Shallot]]
-- [[shortcrust pastry]]
-- [[snow peas]]
-- [[sour cherries]]
-- [[soy sauce]]
-- [[tamari]]
-- [[tangerine]]
-- [[tarragon]]
-- [[thyme]]
-- [[Vanilla]]
+- [00 flour](Ingredients/00%20flour.md)
+- [Aji Amarillo](Ingredients/Aji%20Amarillo.md)
+- [Aji Panca](Ingredients/Aji%20Panca.md)
+- [Anaheim](Ingredients/Anaheim.md)
+- [Anchovies](Ingredients/Anchovies.md)
+- [Baking Soda](Ingredients/baking%20soda.md)
+- [Basil](Ingredients/Basil.md)
+- [Beef Bone](Ingredients/Beef%20Bone.md)
+- [Beef Mince](Ingredients/Beef%20Mince.md)
+- [Bhut Jolokia](Ingredients/Bhut%20Jolokia.md)
+- [Biscoff Biscuits](Ingredients/Biscoff%20Biscuits.md)
+- [Biscoff Spread](Ingredients/Biscoff%20Spread.md)
+- [Black Cardamom](Ingredients/Black%20Cardamom.md)
+- [Black-eyed Peas](Ingredients/Black-eyed%20Peas.md)
+- [Bok Choy](Ingredients/Bok%20Choy.md)
+- [Bread flour](Ingredients/Bread%20flour.md)
+- [Carrot](Ingredients/Carrot.md)
+- [Caster Sugar](Ingredients/Caster%20Sugar.md)
+- [Cheddar](Ingredients/Cheddar.md)
+- [Chicken Broth](Ingredients/Chicken%20Broth.md)
+- [Chicken Skin](Ingredients/Chicken%20Skin.md)
+- [Chicken Thighs](Ingredients/Chicken%20Thighs.md)
+- [Chile de Arbol](Ingredients/Chile%20de%20Arbol.md)
+- [Chilli](Ingredients/Chilli.md)
+- [Chiltepin](Ingredients/Chiltepin.md)
+- [Chocolate](Ingredients/Chocolate.md)
+- [Chow mein noodles](Ingredients/Chow%20mein%20noodles.md)
+- [Chuck Roast](Ingredients/Chuck%20Roast.md)
+- [Cilantro](Ingredients/Cilantro.md)
+- [Cinnamon](Ingredients/Cinnamon.md)
+- [Cocoa Powder](Ingredients/Cocoa%20Powder.md)
+- [Coconut Milk](Ingredients/Coconut%20Milk.md)
+- [Coffee](Ingredients/Coffee.md)
+- [Corn](Ingredients/Corn.md)
+- [Cream Cheese](Ingredients/Cream%20Cheese.md)
+- [Dashi Powder](Ingredients/Dashi%20Powder.md)
+- [Dill](Ingredients/Dill.md)
+- [Doenjang](Ingredients/Doenjang.md)
+- [Double Cream](Ingredients/Double%20Cream.md)
+- [Dried Shrimp](Ingredients/Dried%20Shrimp.md)
+- [Elbow Macaroni](Ingredients/Elbow%20Macaroni.md)
+- [Espelette Pepper](Ingredients/Espelette%20Pepper.md)
+- [Evaporated Milk](Ingredients/Evaporated%20Milk.md)
+- [Fennel](Ingredients/Fennel.md)
+- [Fermented black soybeans](Ingredients/Fermented%20black%20soybeans.md)
+- [Fetta](Ingredients/Fetta.md)
+- [Flank Steak](Ingredients/Flank%20Steak.md)
+- [Fresno](Ingredients/Fresno.md)
+- [Furikake](Ingredients/Furikake.md)
+- [Garlic](Ingredients/Garlic.md)
+- [Gochujang](Ingredients/Gochujang.md)
+- [Gorgonzola](Ingredients/Gorgonzola.md)
+- [Great Northern Beans](Ingredients/Great%20Northern%20Beans.md)
+- [Habanero](Ingredients/Habanero.md)
+- [Hoisin](Ingredients/Hoisin.md)
+- [Honey](Ingredients/Honey.md)
+- [Hungarian Hot Wax](Ingredients/Hungarian%20Hot%20Wax.md)
+- [Instant dry yeast](Ingredients/Instant%20dry%20yeast.md)
+- [Jalapeno](Ingredients/Jalapeno.md)
+- [Ketchup](Ingredients/Ketchup.md)
+- [Kewpie](Ingredients/Kewpie.md)
+- [Kimchi](Ingredients/Kimchi.md)
+- [Lemon](Ingredients/Lemon.md)
+- [Lime](Ingredients/Lime.md)
+- [Little Gem](Ingredients/Little%20Gem.md)
+- [Marie cracker](Ingredients/Marie%20cracker.md)
+- [Mascarpone](Ingredients/Mascarpone.md)
+- [Mayonnaise](Ingredients/Mayonnaise.md)
+- [Medjool Dates](Ingredients/Medjool%20Dates.md)
+- [Mozzarella](Ingredients/Mozzarella.md)
+- [MSG](Ingredients/MSG.md)
+- [Napa Cabbage](Ingredients/Napa%20Cabbage.md)
+- [Navy Beans](Ingredients/Navy%20Beans.md)
+- [Pao de Queijo Dough](Ingredients/Pao%20de%20Queijo%20Dough.md)
+- [Parmiggiano](Ingredients/Parmiggiano.md)
+- [Pasta](Ingredients/Pasta.md)
+- [Peanut](Ingredients/Peanut.md)
+- [Phyllo Dough](Ingredients/Phyllo%20Dough.md)
+- [Pickled ginger](Ingredients/Pickled%20ginger.md)
+- [Poblano](Ingredients/Poblano.md)
+- [Polenta](Ingredients/Polenta.md)
+- [Pork Chops](Ingredients/Pork%20Chops.md)
+- [Puff pastry](Ingredients/Puff%20pastry.md)
+- [Radicchio](Ingredients/Radicchio.md)
+- [Red Cabbage](Ingredients/Red%20Cabbage.md)
+- [Red Kidney Beans](Ingredients/Red%20Kidney%20Beans.md)
+- [Rice Vinegar](Ingredients/Rice%20Vinegar.md)
+- [Rice](Ingredients/Rice.md)
+- [Rocoto](Ingredients/Rocoto.md)
+- [Romaine Lettuce](Ingredients/Romaine%20Lettuce.md)
+- [Rum](Ingredients/Rum.md)
+- [Salt](Ingredients/Salt.md)
+- [Sambal](Ingredients/Sambal.md)
+- [Scotch Bonnet](Ingredients/Scotch%20Bonnet.md)
+- [Serrano](Ingredients/Serrano.md)
+- [Sesame Paste](Ingredients/Sesame%20Paste.md)
+- [Sesame Seeds](Ingredients/Sesame%20Seeds.md)
+- [Shaoxing wine](Ingredients/Shaoxing%20wine.md)
+- [Shitake](Ingredients/Shitake.md)
+- [Sponge Fingers](Ingredients/Sponge%20Fingers.md)
+- [Squash](Ingredients/Squash.md)
+- [Sriracha](Ingredients/Sriracha.md)
+- [Star Anise](Ingredients/Star%20Anise.md)
+- [Sweet Chilli Sauce](Ingredients/Sweet%20Chilli%20Sauce.md)
+- [Tabasco Pepper](Ingredients/Tabasco%20Pepper.md)
+- [Tamarind Concentrate](Ingredients/Tamarind%20Concentrate.md)
+- [Thai Chilli](Ingredients/Thai%20Chilli.md)
+- [Thai basil](Ingredients/Thai%20basil.md)
+- [Tomato](Ingredients/Tomato.md)
+- [Trinidad Moruga Scorpion](Ingredients/Trinidad%20Moruga%20Scorpion.md)
+- [Tuna](Ingredients/Tuna.md)
+- [Walnuts](Ingredients/Walnuts.md)
+- [White Pepper](Ingredients/White%20Pepper.md)
+- [Whole Chicken](Ingredients/Whole%20Chicken.md)
+- [Wholemeal flour](Ingredients/Wholemeal%20flour.md)
+- [Yoghurt](Ingredients/Yoghurt.md)
+- [allspice](Ingredients/allspice.md)
+- [bacon](Ingredients/bacon.md)
+- [baking powder](Ingredients/baking%20powder.md)
+- [bean sprouts](Ingredients/bean%20sprouts.md)
+- [butter](Ingredients/butter.md)
+- [cake flour](Ingredients/cake%20flour.md)
+- [cherry liquor](Ingredients/cherry%20liquor.md)
+- [chicken bouillon powder](Ingredients/chicken%20bouillon%20powder.md)
+- [chicken breast](Ingredients/chicken%20breast.md)
+- [chinese black vinegar](Ingredients/chinese%20black%20vinegar.md)
+- [chives](Ingredients/chives.md)
+- [clove](Ingredients/clove.md)
+- [Coriander Seed](Ingredients/Coriander%20Seed.md)
+- [corn flour](Ingredients/corn%20flour.md)
+- [corn syrup](Ingredients/corn%20syrup.md)
+- [cramberries](Ingredients/cramberries.md)
+- [dark soy sauce](Ingredients/dark%20soy%20sauce.md)
+- [duck fat](Ingredients/duck%20fat.md)
+- [Egg](Ingredients/Egg.md)
+- [Fish Sauce](Ingredients/Fish%20Sauce.md)
+- [garlic salt](Ingredients/garlic%20salt.md)
+- [gewurztraminer](Ingredients/gewurztraminer.md)
+- [ginger](Ingredients/ginger.md)
+- [Heavy Cream](Ingredients/Heavy%20Cream.md)
+- [hong kong noodles](Ingredients/hong%20kong%20noodles.md)
+- [Kale](Ingredients/Kale.md)
+- [light soy sauce](Ingredients/light%20soy%20sauce.md)
+- [liquid smoke](Ingredients/liquid%20smoke.md)
+- [marjoram](Ingredients/marjoram.md)
+- [mint](Ingredients/mint.md)
+- [mustard](Ingredients/mustard.md)
+- [olive oil](Ingredients/olive%20oil.md)
+- [Onion](Ingredients/Onion.md)
+- [oregano](Ingredients/oregano.md)
+- [oyster sauce](Ingredients/oyster%20sauce.md)
+- [Parsley](Ingredients/Parsley.md)
+- [peanut butter](Ingredients/peanut%20butter.md)
+- [pistachios](Ingredients/pistachios.md)
+- [pork liver](Ingredients/pork%20liver.md)
+- [pork shoulder](Ingredients/pork%20shoulder.md)
+- [potato](Ingredients/potato.md)
+- [powdered gelatin](Ingredients/powdered%20gelatin.md)
+- [prague powder](Ingredients/prague%20powder.md)
+- [puffed rice](Ingredients/puffed%20rice.md)
+- [raspberry](Ingredients/raspberry.md)
+- [rice noodles](Ingredients/rice%20noodles.md)
+- [rosemary](Ingredients/rosemary.md)
+- [sauternes](Ingredients/sauternes.md)
+- [scallion](Ingredients/scallion.md)
+- [sesame oil](Ingredients/sesame%20oil.md)
+- [Shallot](Ingredients/Shallot.md)
+- [shortcrust pastry](Ingredients/shortcrust%20pastry.md)
+- [snow peas](Ingredients/snow%20peas.md)
+- [sour cherries](Ingredients/sour%20cherries.md)
+- [soy sauce](Ingredients/soy%20sauce.md)
+- [tamari](Ingredients/tamari.md)
+- [tangerine](Ingredients/tangerine.md)
+- [tarragon](Ingredients/tarragon.md)
+- [thyme](Ingredients/thyme.md)
+- [Vanilla](Ingredients/Vanilla.md)
 
 ## Equipment
 
-- [[Air Fryer]]
-- [[Baking tray]]
-- [[Bowl]]
-- [[Instant Pot]]
-- [[Kalita Wave]]
-- [[cake mold]]
-- [[coffee filter]]
-- [[Hario V60]]
-- [[Nordic Ware Formed Tube Cake Pan 12 Cup]]
-- [[oven]]
-- [[Pressure Cooker]]
-- [[Rice Cooker]]
-- [[rolling pin]]
-- [[Sous Vide]]
-- [[Stand Mixer]]
-- [[strainer]]
-- [[tart pan]]
-- [[wok]]
+- [Air Fryer](Equipments/Air%20Fryer.md)
+- [Baking tray](Equipments/Baking%20tray.md)
+- [Bowl](Equipments/Bowl.md)
+- [Instant Pot](Equipments/Instant%20Pot.md)
+- [Kalita Wave](Equipments/Kalita%20Wave.md)
+- [cake mold](Equipments/cake%20mold.md)
+- [coffee filter](Equipments/coffee%20filter.md)
+- [Hario V60](Equipments/Hario%20V60.md)
+- [Nordic Ware Formed Tube Cake Pan 12 Cup](Equipments/Nordic%20Ware%20Formed%20Tube%20Cake%20Pan%2012%20Cup.md)
+- [oven](Equipments/oven.md)
+- [Pressure Cooker](Equipments/Pressure%20Cooker.md)
+- [Rice Cooker](Equipments/Rice%20Cooker.md)
+- [rolling pin](Equipments/rolling%20pin.md)
+- [Sous Vide](Equipments/Sous%20Vide.md)
+- [Stand Mixer](Equipments/Stand%20Mixer.md)
+- [strainer](Equipments/strainer.md)
+- [tart pan](Equipments/tart%20pan.md)
+- [wok](Equipments/wok.md)
 

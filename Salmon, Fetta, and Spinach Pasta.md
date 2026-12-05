@@ -15,13 +15,13 @@ date modified: Sunday, 20th August 2023, 22:48:52
 
 ## Ingredients
 
-- [[Fetta]]
-- [[Spinach]]
-- [[Salmon fillets]]
-- [[Cherry tomatoes]]
-- [[Onion|Onions]]
-- [[Garlic]]
-- [[Pasta]]
+- [Fetta](Ingredients/Fetta.md)
+- [Spinach](Ingredients/Spinach.md)
+- [Salmon fillets](Ingredients/Salmon%20Fillets.md)
+- [Cherry tomatoes](Ingredients/Cherry%20Tomatoes.md)
+- [Onions](Ingredients/Onion.md)
+- [Garlic](Ingredients/Garlic.md)
+- [Pasta](Ingredients/Pasta.md)
 
 ## Equipment
 

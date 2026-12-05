@@ -3,7 +3,7 @@ alias: [rocoto, rocoto pepper]
 season: [autumn, winter, spring, summer]
 tags: chilli
 ---
-related_ingredients:: [[Chilli]], [[Aji Amarillo]], [[Aji Panca]]
+related_ingredients:: [Chilli](Chilli.md), [Aji Amarillo](Aji%20Amarillo.md), [Aji Panca](Aji%20Panca.md)
 origin:: Peru / Bolivia
 heat_level:: 30,000–100,000 SHU (Hot)
 tasteatlas_rating:: 4.3
@@ -15,6 +15,6 @@ An Andean chilli with thick, juicy flesh and dark seeds, rocoto is used in sauce
 - **Culinary use:** Stuffing & sauces
 - **Distinctive feature:** Dark seeds
 
-See [[Chili Peppers]] for the full heat chart.
+See [Chili Peppers](../Chili%20Peppers.md) for the full heat chart.
 
-![[Rocoto.jpg]]
+![](../_attachments_/Rocoto.jpg)

@@ -14,22 +14,22 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Egg]] - 8 large eggs
-- [ ] [[Mushroom]] - 200g button or Swiss brown mushrooms, sliced (autumn seasonal)
-- [ ] [[Leek]] - 1 large leek, white and pale green parts, sliced (autumn seasonal)
-- [ ] [[Garlic]] - 2 cloves, minced
-- [ ] [[Fetta]] - 60g low-fat, crumbled
-- [ ] [[Spinach]] - 60g baby spinach
-- [ ] [[Parsley]] - 2 tbsp, chopped
-- [ ] [[Milk]] - 2 tbsp skim milk
+- [ ] [Egg](Ingredients/Egg.md) - 8 large eggs
+- [ ] [Mushroom](Ingredients/Mushroom.md) - 200g button or Swiss brown mushrooms, sliced (autumn seasonal)
+- [ ] [Leek](Ingredients/Leek.md) - 1 large leek, white and pale green parts, sliced (autumn seasonal)
+- [ ] [Garlic](Ingredients/Garlic.md) - 2 cloves, minced
+- [ ] [Fetta](Ingredients/Fetta.md) - 60g low-fat, crumbled
+- [ ] [Spinach](Ingredients/Spinach.md) - 60g baby spinach
+- [ ] [Parsley](Ingredients/Parsley.md) - 2 tbsp, chopped
+- [ ] [Milk](Ingredients/Milk.md) - 2 tbsp skim milk
 - [ ] Olive oil - 1 tsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Baking tray]]
-- [[Oven]]
-- [[Bowl]]
+- [Baking tray](Equipments/Baking%20tray.md)
+- [Oven](Equipments/oven.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

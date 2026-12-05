@@ -13,23 +13,23 @@ status:: draft
 
 No water goes in. The liquid comes out of the onions, the apple and the wombok as they cook down. The result is concentrated, so it suits being tossed through noodles rather than drunk as a thin broth.
 
-This is the same method as [[Whole Chicken, Cabbage and Apple Soup]], finished as a noodle bowl.
+This is the same method as [Whole Chicken, Cabbage and Apple Soup](Whole%20Chicken,%20Cabbage%20and%20Apple%20Soup.md), finished as a noodle bowl.
 
 ## Ingredients
-- [ ] [[Chicken Drumsticks|chicken drumsticks]], or a whole chicken
-- [ ] [[Onion|onions]]
-- [ ] [[Apple|apple]]
-- [ ] [[Wombok|napa cabbage]]
-- [ ] [[Ginger|ginger]]
-- [ ] [[Salt|salt]]
-- [ ] [[Udon|udon noodles]], frozen
-- [ ] [[Spring Onion|spring onions]], chopped
-- [ ] Hot [[Vegetable Oil|oil]], to finish
+- [ ] [chicken drumsticks](Chicken%20Drumsticks.md), or a whole chicken
+- [ ] [onions](Ingredients/Onion.md)
+- [ ] [apple](Ingredients/Apple.md)
+- [ ] [napa cabbage](Ingredients/Napa%20Cabbage.md)
+- [ ] [ginger](Ingredients/ginger.md)
+- [ ] [salt](Ingredients/Salt.md)
+- [ ] [udon noodles](Udon.md), frozen
+- [ ] [spring onions](Spring%20Onion.md), chopped
+- [ ] Hot [oil](Ingredients/Vegetable%20Oil.md), to finish
 
 The video gives no quantities. Pack the pot full; the vegetables must touch the base to release their liquid.
 
 ## Equipment
-- [[Pressure Cooker|pressure cooker]], or a heavy pot with a lid
+- [pressure cooker](Equipments/Pressure%20Cooker.md), or a heavy pot with a lid
 
 ## Instructions
 1. Layer the onion, apple and wombok in the pot. Put the ginger in with them.

@@ -14,29 +14,29 @@ status::
 Air fryer crispy fried chicken paired with an OG Jollibee-inspired gravy.
 
 ## Ingredients
-- [ ] 4 [[Chicken Thighs|chicken thighs]]
+- [ ] 4 [chicken thighs](Ingredients/Chicken%20Thighs.md)
 - [ ] Cooking oil spray
 
 ### Marinade
-- [ ] 1 tsp [[Garlic Power|garlic powder]]
+- [ ] 1 tsp [garlic powder](Ingredients/Garlic%20Power.md)
 - [ ] 1/4 tsp black pepper
 - [ ] 1 tsp salt
 - [ ] 1 tsp paprika
-- [ ] 1 tbsp [[baking powder]] (for the skin only)
+- [ ] 1 tbsp [baking powder](Ingredients/baking%20powder.md) (for the skin only)
 
 ### Flour Coating
 - [ ] 1/2 cup all-purpose flour
-- [ ] 1/2 cup cornstarch ([[corn flour]])
+- [ ] 1/2 cup cornstarch ([corn flour](Ingredients/corn%20flour.md))
 - [ ] A few drops of water
 
 ### Gravy
-- [ ] 3 tbsp unsalted [[butter]]
+- [ ] 3 tbsp unsalted [butter](Ingredients/butter.md)
 - [ ] 3 tbsp flour
 - [ ] 1/2 tsp black pepper
-- [ ] [[chicken bouillon powder|Chicken bouillon]] or [[Chicken Broth|broth]] (about 1 to 1 1/2 cups, adjust as needed)
+- [ ] [Chicken bouillon](Ingredients/chicken%20bouillon%20powder.md) or [broth](Ingredients/Chicken%20Broth.md) (about 1 to 1 1/2 cups, adjust as needed)
 
 ## Equipment
-- [[Air Fryer]]
+- [Air Fryer](Equipments/Air%20Fryer.md)
 - Container with a lid
 
 ## Instructions
@@ -58,4 +58,4 @@ Air fryer crispy fried chicken paired with an OG Jollibee-inspired gravy.
 
 - Instagram post by jaida_ow (21 May)
 
-![[Air Fryer Crispy Fried Chicken with Gravy.png]]
+![](_attachments_/Air%20Fryer%20Crispy%20Fried%20Chicken%20with%20Gravy.png)

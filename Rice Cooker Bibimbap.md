@@ -15,30 +15,30 @@ A "cheats" one-pot bibimbap: marinated beef and vegetables cook on top of the ri
 
 The video gives no quantities. These are reasonable amounts for 2 serves; adjust to taste.
 
-![[Rice Cooker Bibimbap.jpg]]
+![](_attachments_/Rice%20Cooker%20Bibimbap.jpg)
 
 ## Ingredients
-- [ ] 1 cup (200 g) short-grain [[Rice|rice]], rinsed
+- [ ] 1 cup (200 g) short-grain [rice](Ingredients/Rice.md), rinsed
 - [ ] Water to the rice cooker's line for that much rice
-- [ ] 1 tbsp [[sesame oil]] (or neutral oil), for a crispy base
-- [ ] 250 g thinly sliced beef (e.g. [[Flank Steak|flank steak]])
+- [ ] 1 tbsp [sesame oil](Ingredients/sesame%20oil.md) (or neutral oil), for a crispy base
+- [ ] 250 g thinly sliced beef (e.g. [flank steak](Ingredients/Flank%20Steak.md))
 - [ ] 1–2 tbsp sweet & spicy Korean BBQ seasoning (or a bulgogi marinade)
-- [ ] A handful of sliced [[Shitake|shiitake mushrooms]]
-- [ ] A handful of baby [[Spinach|spinach]]
-- [ ] 1 [[Carrot|carrot]], julienned
-- [ ] 1/2 [[Cucumber|cucumber]], julienned
-- [ ] A handful of [[bean sprouts]]
-- [ ] 2 [[Egg|eggs]], fried
-- [ ] 2 tbsp [[Gochujang|gochujang]] sauce
+- [ ] A handful of sliced [shiitake mushrooms](Ingredients/Shitake.md)
+- [ ] A handful of baby [spinach](Ingredients/Spinach.md)
+- [ ] 1 [carrot](Ingredients/Carrot.md), julienned
+- [ ] 1/2 [cucumber](Ingredients/Cucumber.md), julienned
+- [ ] A handful of [bean sprouts](Ingredients/bean%20sprouts.md)
+- [ ] 2 [eggs](Ingredients/Egg.md), fried
+- [ ] 2 tbsp [gochujang](Ingredients/Gochujang.md) sauce
 
 ### To serve
-- [ ] Sliced [[scallion|spring onion]]
-- [ ] [[Sesame Seeds|Sesame seeds]]
-- [ ] [[Kimchi]]
+- [ ] Sliced [spring onion](Ingredients/scallion.md)
+- [ ] [Sesame seeds](Ingredients/Sesame%20Seeds.md)
+- [ ] [Kimchi](Ingredients/Kimchi.md)
 - [ ] Hot sauce (optional)
 
 ## Equipment
-- [[Rice Cooker]]
+- [Rice Cooker](Equipments/Rice%20Cooker.md)
 
 ## Instructions
 

@@ -11,35 +11,35 @@ source:: Cooking for Engineers–style tabular recipe card
 status::
 # Macaroni and Cheese Bake
 
-![[Macaroni and Cheese Bake.jpg]]
+![](_attachments_/Macaroni%20and%20Cheese%20Bake.jpg)
 
 ## Ingredients
 
 ### Boiled Macaroni
 - [ ] 4 L (4 qt) water
 - [ ] 18 g (1 tbsp) table salt
-- [ ] 450 g (1 lb) [[Elbow Macaroni|elbow macaroni]]
+- [ ] 450 g (1 lb) [elbow macaroni](Ingredients/Elbow%20Macaroni.md)
 
 ### Cheese Sauce
-- [ ] 55 g (4 tbsp) melted [[butter]]
+- [ ] 55 g (4 tbsp) melted [butter](Ingredients/butter.md)
 - [ ] 45 g (5 tbsp) all-purpose flour
-- [ ] 1 L (3 × 12 oz cans) [[Evaporated Milk|evaporated milk]]
-- [ ] 0.3 g (1/8 tsp) ground [[Nutmeg|nutmeg]]
+- [ ] 1 L (3 × 12 oz cans) [evaporated milk](Ingredients/Evaporated%20Milk.md)
+- [ ] 0.3 g (1/8 tsp) ground [nutmeg](Ingredients/Nutmeg.md)
 - [ ] 3.3 g (1 tsp) ground mustard seed
 - [ ] 12 g (2 tsp) table salt
 - [ ] 5 mL (1 tsp) hot sauce
 - [ ] 140 g (5 oz) American cheese
-- [ ] 225 g (8 oz) extra sharp [[Cheddar|cheddar cheese]]
+- [ ] 225 g (8 oz) extra sharp [cheddar cheese](Ingredients/Cheddar.md)
 - [ ] 85 g (3 oz) Monterey Jack cheese
 - [ ] 1/2 cup reserved pasta water
 
 ### Topping
 - [ ] 4 slices white sandwich bread
-- [ ] 55 g (4 tbsp) melted [[butter]]
-- [ ] 35 g (1/4 cup) grated [[Parmiggiano|Parmesan cheese]]
+- [ ] 55 g (4 tbsp) melted [butter](Ingredients/butter.md)
+- [ ] 35 g (1/4 cup) grated [Parmesan cheese](Ingredients/Parmiggiano.md)
 
 ## Equipment
-- [[oven]]
+- [oven](Equipments/oven.md)
 - 9×13 in baking pan
 - Food processor
 

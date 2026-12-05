@@ -14,28 +14,28 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Pumpkin]] - 800g, peeled and cubed (autumn seasonal)
-- [ ] [[Red Lentils]] - 200g, rinsed
-- [ ] [[Onion]] - 1 large, diced
-- [ ] [[Garlic]] - 4 cloves, minced
-- [ ] [[Ginger]] - 2cm knob, grated
-- [ ] [[Carrot]] - 2 medium, diced
-- [ ] [[Celery]] - 2 stalks, diced
-- [ ] [[Chicken Broth]] - 1.5L
-- [ ] [[Cumin]] - 1 tsp ground
-- [ ] [[Turmeric]] - 1/2 tsp ground
-- [ ] [[Smoked Paprika]] - 1 tsp
-- [ ] [[Coriander Seed]] - 1 tsp ground
-- [ ] [[Chilli Flakes]] - pinch
-- [ ] [[Lemon]] - 1, juiced
-- [ ] [[Parsley]] - small handful, chopped
+- [ ] [Pumpkin](Ingredients/Pumpkin.md) - 800g, peeled and cubed (autumn seasonal)
+- [ ] [Red Lentils](Ingredients/Red%20Lentils.md) - 200g, rinsed
+- [ ] [Onion](Ingredients/Onion.md) - 1 large, diced
+- [ ] [Garlic](Ingredients/Garlic.md) - 4 cloves, minced
+- [ ] [Ginger](Ingredients/ginger.md) - 2cm knob, grated
+- [ ] [Carrot](Ingredients/Carrot.md) - 2 medium, diced
+- [ ] [Celery](Ingredients/Celery.md) - 2 stalks, diced
+- [ ] [Chicken Broth](Ingredients/Chicken%20Broth.md) - 1.5L
+- [ ] [Cumin](Ingredients/Cumin.md) - 1 tsp ground
+- [ ] [Turmeric](Ingredients/Turmeric.md) - 1/2 tsp ground
+- [ ] [Smoked Paprika](Ingredients/Smoked%20Paprika.md) - 1 tsp
+- [ ] [Coriander Seed](Ingredients/Coriander%20Seed.md) - 1 tsp ground
+- [ ] [Chilli Flakes](Ingredients/Chilli%20Flakes.md) - pinch
+- [ ] [Lemon](Ingredients/Lemon.md) - 1, juiced
+- [ ] [Parsley](Ingredients/Parsley.md) - small handful, chopped
 - [ ] Olive oil - 1 tbsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Instant Pot]]
-- [[Bowl]]
+- [Instant Pot](Equipments/Instant%20Pot.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

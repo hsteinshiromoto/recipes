@@ -14,23 +14,23 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Salmon Fillets]] - 3 fillets, approx 150g each
-- [ ] [[light soy sauce]] - 3 tbsp (low-sodium)
-- [ ] [[Honey]] - 1.5 tbsp
-- [ ] [[Rice Vinegar]] - 1 tbsp
-- [ ] [[Garlic]] - 2 cloves, minced
-- [ ] [[Ginger]] - 1cm knob, grated
-- [ ] [[Rice]] - 300g dry, cooked as per packet (to make extra for reuse)
-- [ ] [[Edamame]] - 200g frozen, thawed and shelled
-- [ ] [[Cucumber]] - 1, thinly sliced
-- [ ] [[Carrot]] - 1, peeled and julienned
-- [ ] [[Sesame Seeds]] - 1 tbsp
-- [ ] [[scallion]] - 3 stalks, sliced thinly
+- [ ] [Salmon Fillets](Ingredients/Salmon%20Fillets.md) - 3 fillets, approx 150g each
+- [ ] [light soy sauce](Ingredients/light%20soy%20sauce.md) - 3 tbsp (low-sodium)
+- [ ] [Honey](Ingredients/Honey.md) - 1.5 tbsp
+- [ ] [Rice Vinegar](Ingredients/Rice%20Vinegar.md) - 1 tbsp
+- [ ] [Garlic](Ingredients/Garlic.md) - 2 cloves, minced
+- [ ] [Ginger](Ingredients/ginger.md) - 1cm knob, grated
+- [ ] [Rice](Ingredients/Rice.md) - 300g dry, cooked as per packet (to make extra for reuse)
+- [ ] [Edamame](Ingredients/Edamame.md) - 200g frozen, thawed and shelled
+- [ ] [Cucumber](Ingredients/Cucumber.md) - 1, thinly sliced
+- [ ] [Carrot](Ingredients/Carrot.md) - 1, peeled and julienned
+- [ ] [Sesame Seeds](Ingredients/Sesame%20Seeds.md) - 1 tbsp
+- [ ] [scallion](Ingredients/scallion.md) - 3 stalks, sliced thinly
 
 ## Equipment
 
-- [[Wok]]
-- [[Bowl]]
+- [Wok](Equipments/wok.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 

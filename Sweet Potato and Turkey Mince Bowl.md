@@ -14,28 +14,28 @@ status:: draft
 
 ## Ingredients
 
-- [ ] [[Sweet Potato]] - 600g, peeled and cubed (autumn seasonal)
-- [ ] [[Turkey Mince]] - 450g
-- [ ] [[Black Beans]] - 1 x 400g can, drained and rinsed
-- [ ] [[Onion]] - 1, diced
-- [ ] [[Garlic]] - 3 cloves, minced
-- [ ] [[Capsicum]] - 1 red, diced
-- [ ] [[Cumin]] - 1 tsp
-- [ ] [[Smoked Paprika]] - 1 tsp
-- [ ] [[Chilli Flakes]] - 1/4 tsp
-- [ ] [[Tomato Paste]] - 2 tbsp
-- [ ] [[Chicken Broth]] - 100ml
-- [ ] [[Lime]] - 1, juiced
-- [ ] [[Cilantro]] - handful, chopped
-- [ ] [[Greek Yoghurt]] - 3 tbsp fat-free, for serving
+- [ ] [Sweet Potato](Ingredients/Sweet%20Potato.md) - 600g, peeled and cubed (autumn seasonal)
+- [ ] [Turkey Mince](Ingredients/Turkey%20Mince.md) - 450g
+- [ ] [Black Beans](Ingredients/Black%20Beans.md) - 1 x 400g can, drained and rinsed
+- [ ] [Onion](Ingredients/Onion.md) - 1, diced
+- [ ] [Garlic](Ingredients/Garlic.md) - 3 cloves, minced
+- [ ] [Capsicum](Ingredients/Capsicum.md) - 1 red, diced
+- [ ] [Cumin](Ingredients/Cumin.md) - 1 tsp
+- [ ] [Smoked Paprika](Ingredients/Smoked%20Paprika.md) - 1 tsp
+- [ ] [Chilli Flakes](Ingredients/Chilli%20Flakes.md) - 1/4 tsp
+- [ ] [Tomato Paste](Ingredients/Tomato%20Paste.md) - 2 tbsp
+- [ ] [Chicken Broth](Ingredients/Chicken%20Broth.md) - 100ml
+- [ ] [Lime](Ingredients/Lime.md) - 1, juiced
+- [ ] [Cilantro](Ingredients/Cilantro.md) - handful, chopped
+- [ ] [Greek Yoghurt](Ingredients/Greek%20Yoghurt.md) - 3 tbsp fat-free, for serving
 - [ ] Olive oil - 1 tsp
 - [ ] Salt and pepper to taste
 
 ## Equipment
 
-- [[Wok]]
-- [[Baking tray]]
-- [[Oven]]
+- [Wok](Equipments/wok.md)
+- [Baking tray](Equipments/Baking%20tray.md)
+- [Oven](Equipments/oven.md)
 
 ## Instructions
 

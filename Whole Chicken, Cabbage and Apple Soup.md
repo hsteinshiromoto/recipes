@@ -11,13 +11,13 @@ source:: Instagram reel by @eatwithcarmen_
 status::
 # Whole Chicken, Cabbage and Apple Soup
 
-A deliberately simple soup: a whole chicken is pressure-cooked low and slow on a bed of [[Napa Cabbage|cabbage]], [[Onion|onion]] and [[Apple|apple]], producing a sweet, concentrated broth with no need for extra aromatics.
+A deliberately simple soup: a whole chicken is pressure-cooked low and slow on a bed of [cabbage](Ingredients/Napa%20Cabbage.md), [onion](Ingredients/Onion.md) and [apple](Ingredients/Apple.md), producing a sweet, concentrated broth with no need for extra aromatics.
 
 ## Ingredients
-- [ ] 1 large [[Whole Chicken|whole chicken]]
-- [ ] 1/2 head [[Napa Cabbage|napa cabbage]], roughly chopped
-- [ ] 1 [[Onion]], sliced
-- [ ] 1 [[Apple]], sliced
+- [ ] 1 large [whole chicken](Ingredients/Whole%20Chicken.md)
+- [ ] 1/2 head [napa cabbage](Ingredients/Napa%20Cabbage.md), roughly chopped
+- [ ] 1 [Onion](Ingredients/Onion.md), sliced
+- [ ] 1 [Apple](Ingredients/Apple.md), sliced
 - [ ] Salt, to taste
 
 ## Equipment

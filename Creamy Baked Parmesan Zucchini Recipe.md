@@ -37,14 +37,14 @@ A simple zucchini casserole with a creamy Parmesan cheese sauce.
 
 ## Ingredients
 
--   2 pounds [[zucchini]] (about 4 medium or 8 small)
+-   2 pounds [zucchini](Ingredients/Zucchini.md) (about 4 medium or 8 small)
 -   1 1/4 teaspoon kosher salt, divided
--   4 cloves [[garlic]]
--   1 ounce [[Parmiggiano|Parmesan cheese]] (1/2 cup firmly packed freshly grated or 1/3 cup store-bought grated)
--   4 ounces low-moisture [[Mozzarella|mozzarella cheese]]
--   2 tablespoons unsalted [[butter]]
--   1/2 cup [[heavy cream]]
--   1/2 cup [[sour cream]]
+-   4 cloves [garlic](Ingredients/Garlic.md)
+-   1 ounce [Parmesan cheese](Ingredients/Parmiggiano.md) (1/2 cup firmly packed freshly grated or 1/3 cup store-bought grated)
+-   4 ounces low-moisture [mozzarella cheese](Ingredients/Mozzarella.md)
+-   2 tablespoons unsalted [butter](Ingredients/butter.md)
+-   1/2 cup [heavy cream](Ingredients/Heavy%20Cream.md)
+-   1/2 cup [sour cream](Ingredients/Sour%20Cream.md)
 -   1 1/2 teaspoons salt-free Italian seasoning
 -   1/4 teaspoon freshly ground black pepper
 

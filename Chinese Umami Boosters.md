@@ -8,13 +8,13 @@ source:: Short video, creator not recorded.
 status:: draft
 # Chinese Umami Boosters
 
-Fermented and dried store-cupboard ingredients that add savoury depth for very little money. They keep for months or years, so one purchase covers many dishes. Sits alongside the [[Asian Pantry Guide]].
+Fermented and dried store-cupboard ingredients that add savoury depth for very little money. They keep for months or years, so one purchase covers many dishes. Sits alongside the [Asian Pantry Guide](Asian%20Pantry%20Guide.md).
 
 The video says six. Only four are named clearly enough to record.
 
 ## Fermented Black Beans (douchi)
 
-Salted, fermented soybeans. **Fry them in oil first, until the smell comes up, then add everything else.** They are forgiving: the amount is hard to get wrong. See [[Chinese Black Bean Garlic Sauce]].
+Salted, fermented soybeans. **Fry them in oil first, until the smell comes up, then add everything else.** They are forgiving: the amount is hard to get wrong. See [Chinese Black Bean Garlic Sauce](Chinese%20Black%20Bean%20Garlic%20Sauce.md).
 
 ## Fermented Bean Curd (furu)
 

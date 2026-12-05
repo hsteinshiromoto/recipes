@@ -6,7 +6,7 @@ meal_plan: "[[plans/2026-W10/meal-plan]]"
 
 # Shopping List 2026-W10
 
-> Generated from [[plans/2026-W10/meal-plan|Meal Plan 2026-W10]]
+> Generated from [Meal Plan 2026-W10](meal-plan.md)
 > Prices fetched: 2026-02-27
 > Serves: 2 adults + 1 child (week of 2026-03-02 to 2026-03-08)
 

@@ -6,7 +6,7 @@ status:
 
 # Delay Timer
 
-How to use the Delay Timer on the [[Cosori Rice Cooker]].
+How to use the Delay Timer on the [Cosori Rice Cooker](Cosori%20Rice%20Cooker.md).
 
 1. Before cooking, tap DELAY TIMER to set a delay timer.
    - a. You cannot set a delay timer in the "KEEP WARM", "SAUTE", "JAM/SAUCE", or "CAKE" functions.
@@ -15,4 +15,4 @@ How to use the Delay Timer on the [[Cosori Rice Cooker]].
 
 Note: This is not a delayed start. The delay timer takes cook time into account, so food will finish cooking when the delay timer ends.
 
-See also: [[Function Time Ranges and Defaults]]
+See also: [Function Time Ranges and Defaults](Function%20Time%20Ranges%20and%20Defaults.md)

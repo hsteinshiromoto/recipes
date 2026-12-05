@@ -8,9 +8,9 @@ status:
 
 An infographic from TasteAtlas that groups pasta and noodle shapes by form. The families run from slender strands to short shapes. TasteAtlas research staff fact-checked the chart.
 
-![[Pasta and Noodle Shapes-1.jpg]]
+![](_attachments_/Pasta%20and%20Noodle%20Shapes-1.jpg)
 
-![[Pasta and Noodle Shapes-2.jpg]]
+![](_attachments_/Pasta%20and%20Noodle%20Shapes-2.jpg)
 
 ## Shape Families
 
@@ -30,7 +30,7 @@ An infographic from TasteAtlas that groups pasta and noodle shapes by form. The 
 ## Notes
 
 - The chart sorts each shape by family, not by origin. Italian, Korean, Vietnamese, Greek, and other shapes share rows.
-- Use the chart to swap one shape for another with a similar form. See [[Pasta]] and [[rice noodles]] for cooking notes.
+- Use the chart to swap one shape for another with a similar form. See [Pasta](Ingredients/Pasta.md) and [rice noodles](Ingredients/rice%20noodles.md) for cooking notes.
 
 ## References
 

@@ -14,18 +14,18 @@ status::
 A cutlet coating of grated potato and parmesan replaces breadcrumbs. The crust fries crisp and gold. Slice the chicken breast through the middle first, so each cutlet cooks evenly.
 
 ## Ingredients
-- [ ] 2 [[chicken breast|chicken breasts]], halved horizontally into cutlets
-- [ ] 1 large [[potato]], grated
-- [ ] 60 g [[Parmiggiano|parmesan]], finely grated
-- [ ] [[Bread flour|flour]], for dredging
-- [ ] 1 [[Egg]], beaten
-- [ ] Salt and [[Black Pepper|black pepper]], to season
-- [ ] [[Vegetable Oil|oil]], for frying
+- [ ] 2 [chicken breasts](Ingredients/chicken%20breast.md), halved horizontally into cutlets
+- [ ] 1 large [potato](Ingredients/potato.md), grated
+- [ ] 60 g [parmesan](Ingredients/Parmiggiano.md), finely grated
+- [ ] [flour](Ingredients/Bread%20flour.md), for dredging
+- [ ] 1 [Egg](Ingredients/Egg.md), beaten
+- [ ] Salt and [black pepper](Ingredients/Black%20Pepper.md), to season
+- [ ] [oil](Ingredients/Vegetable%20Oil.md), for frying
 
 ## Equipment
-- [[Frying Pan]]
-- [[strainer]]
-- [[Bowl]]
+- [Frying Pan](Equipments/Frying%20Pan.md)
+- [strainer](Equipments/strainer.md)
+- [Bowl](Equipments/Bowl.md)
 
 ## Instructions
 1. Grate the potato. Rinse it in cold water.
