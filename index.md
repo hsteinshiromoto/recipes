@@ -7,6 +7,8 @@ date created: Sunday, 16th June 2024, 22:38:35
 
 # Index
 
+See [Recipes](Recipes.md) for a map of content that lists only the recipes.
+
 ## Recipes
 
 - [Air Fryer Crispy Fried Chicken with Gravy](Air%20Fryer%20Crispy%20Fried%20Chicken%20with%20Gravy.md)
