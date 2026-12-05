@@ -9,7 +9,7 @@ An Obsidian-based recipe collection with various international cuisines includin
 ### 2026-12-05: A map of content for recipes only
 - New note `Recipes.md` lists the **123 recipes** of the vault root in 13 sections, for example Breakfast, Soups, Chicken and Duck, Desserts and Baking, and Sauces, Dressings and Aromatic Bases. Each recipe is in one section only.
 - **19 root notes are not in it**: guides, articles, techniques and project files, for example `Meat Temperature Guide`, `Asian Pantry Guide`, `Tenderising Mince Beef Using BiCarb Soda` and `Laoganma Crispy Chilli Oil` (a product, not a recipe).
-- `index.md` links the new note. The MOC is maintained by hand: add each new recipe to one section.
+- `index.md` and `README.md` link the new note. The MOC is maintained by hand: add each new recipe to one section.
 
 ### 2026-12-05: Standard Markdown links
 - **2,646 wikilinks in 229 notes became relative Markdown links**, converted by `bin/wikilinks_to_markdown.py`. Alias links now point at the file that carries the alias. 2,622 links open a file; the other 21 point at 15 notes that never existed, as before.

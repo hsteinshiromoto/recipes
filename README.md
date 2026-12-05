@@ -2,6 +2,8 @@
 
 This repository is a receipe book developed in [Obsidian](https://www.obsidian.md).
 
+See [Recipes](Recipes.md) for a map of content that lists only the recipes.
+
 # The kitchen inventory mount
 
 `Inventory` is a symlink to `~/Projects/inventory`, the vault that holds the ownership card of each item in this house. It makes the 13 cards in `Inventory/kitchen/` readable from this vault, so an equipment note can link the exact appliance in this kitchen. Recreate it with:
