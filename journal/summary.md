@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-23: Cheese sauce with homemade sodium citrate
+- New note `Cheese Sauce with Homemade Sodium Citrate.md`, from a YouTube Short by Adam Ragusea. Lemon juice and baking soda make the sodium citrate in the pan.
+- The status is `draft`: the video gives no yield, no times, and no quantity for the butter and the seasoning.
+- `Recipes.md` lists it in Sauces, Dressings and Aromatic Bases.
+
 ### 2026-12-05: A map of content for recipes only
 - New note `Recipes.md` lists the **123 recipes** of the vault root in 13 sections, for example Breakfast, Soups, Chicken and Duck, Desserts and Baking, and Sauces, Dressings and Aromatic Bases. Each recipe is in one section only.
 - **19 root notes are not in it**: guides, articles, techniques and project files, for example `Meat Temperature Guide`, `Asian Pantry Guide`, `Tenderising Mince Beef Using BiCarb Soda` and `Laoganma Crispy Chilli Oil` (a product, not a recipe).

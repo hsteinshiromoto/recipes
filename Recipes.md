@@ -147,6 +147,7 @@ Add a new recipe to the section that matches it best.
 
 - [Asian Peanut Ginger Dressing](Asian%20Peanut%20Ginger%20Dressing.md)
 - [Cajun Holy Trinity](Cajun%20Holy%20Trinity.md)
+- [Cheese Sauce with Homemade Sodium Citrate](Cheese%20Sauce%20with%20Homemade%20Sodium%20Citrate.md)
 - [Chinese Aromatic Base](Chinese%20Aromatic%20Base.md)
 - [Chinese Black Bean Garlic Sauce](Chinese%20Black%20Bean%20Garlic%20Sauce.md)
 - [Fermented Mustard](Fermented%20Mustard.md)
