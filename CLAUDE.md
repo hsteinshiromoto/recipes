@@ -22,8 +22,16 @@ This repository uses trunk-based development. `main` is the trunk and the only l
 - Commit to `main`. Do not open a branch for a note, a recipe or a fix.
 - Use a short-lived branch only for a change that must not deploy half finished, for example a change to the Quartz configuration or to the deploy workflow. Merge it into `main` on the same day and delete it.
 - Never rebase or force push `main`.
-- `dev` and `v4` are dead. `dev` was merged into `main` on 2026-12-24 and held nothing that `main` lacked. Do not merge from either branch again, and do not treat `dev` as a staging branch.
 - A push to `main` deploys the site. Read the section above before each push.
+
+`v4` is the one exception to the trunk. It is a long-lived branch that holds the Quartz publishing setup: Quartz 4.4.0 from `jackyzha0/quartz`, with the vault in `content/`. Keep it.
+
+- Never delete `v4`, and never merge it into `main`. The two branches have unrelated histories, so a merge would put the whole generator into the vault root.
+- Change `v4` only for the Quartz build. A recipe never goes there.
+- `content/` on `v4` is a committed copy of the vault, last synced on 2024-12-27. It is a snapshot, not the source. The vault on `main` is the source.
+- Local `v4` and `origin/v4` have fully diverged, at 1351 commits each way, because `git filter-repo` rewrote the local branch on 2026-12-04. Neither can fast-forward to the other. Ask before you reconcile them.
+
+`dev` is dead. It was merged into `main` on 2026-12-24 and held nothing that `main` lacked. Do not merge from it again, and do not treat it as a staging branch.
 
 ## The Inventory mount
 

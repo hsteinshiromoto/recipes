@@ -12,7 +12,19 @@ Write a note, a recipe or a fix directly on `main`. Open a short-lived branch on
 
 Never rebase or force push `main`.
 
-The `dev` and `v4` branches are dead. `dev` was merged into `main` on 2026-12-24 and held no file that `main` lacked. Both remain on the remote only as a record. Do not merge from either one, and do not use `dev` as a staging branch.
+## The `v4` branch
+
+`v4` is the one exception to the trunk, and it stays. It holds the Quartz publishing setup for this vault: Quartz 4.4.0 from [jackyzha0/quartz](https://github.com/jackyzha0/quartz), with `quartz.config.ts`, `quartz.layout.ts` and the vault in `content/`. Its history is unrelated to `main`, so the two branches never merge. Change `v4` only for the Quartz build, and never put a recipe there.
+
+The copy of the vault in `content/` was last synced on 2024-12-27. It is a snapshot for the build, not the source. The vault on `main` is the source.
+
+Local `v4` and `origin/v4` have fully diverged, at 1351 commits each way, because `git filter-repo` rewrote the local branch on 2026-12-04 to purge the video files. Neither branch can fast-forward to the other, and reconciling them needs a force push.
+
+The GitHub Pages workflow on `main` does not build from this branch. It clones Quartz v5 from upstream on each run and copies the vault into `quartz-build/content/`. Use `v4` for a local build and as the record of the Quartz v4 setup.
+
+## The `dev` branch
+
+`dev` is dead. It was merged into `main` on 2026-12-24 and held no file that `main` lacked. Do not merge from it again, and do not use it as a staging branch.
 
 # The kitchen inventory mount
 

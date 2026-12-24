@@ -11,7 +11,8 @@ An Obsidian-based recipe collection with various international cuisines includin
 - **`dev` holds no file that `main` lacks**, and `main` holds 172 that `dev` lacks. **113 conflicts were the link syntax alone**: `dev` keeps the old `[[wikilink]]` form that the 2026-12-05 conversion replaced. The other 18 were an older version of a file `main` has since improved.
 - The `dev` side would have **removed the `Inventory` guard from `.gitignore` and from the Linter's `foldersToIgnore`**, and the inventory section of `README.md`. This vault is published, so the `main` side was the only safe choice.
 - **The purged video blobs did not come back.** `HEAD..MERGE_HEAD` holds no blob above 5 MB and no video path, because the local `dev` was rewritten too. `.git` stays at 25 MB. `origin/dev` and `origin/v4` were not examined.
-- `README.md` and `CLAUDE.md` now record the branching model: **trunk-based development with `main` as the trunk and the only long-lived branch**. A short-lived branch is for a change that must not deploy half finished. `dev` and `v4` are marked dead.
+- `README.md` and `CLAUDE.md` now record the branching model: **trunk-based development with `main` as the trunk**. A short-lived branch is for a change that must not deploy half finished. `dev` is dead.
+- **`v4` is the one long-lived exception and it stays.** It holds the Quartz publishing setup, Quartz 4.4.0 with 230 notes in `content/`, on a history unrelated to `main`. Never merge it into `main`. Two open points: the deploy workflow on `main` clones Quartz **v5** from upstream instead, and **local `v4` and `origin/v4` have fully diverged at 1351 commits each way** after the 2026-12-04 `filter-repo` rewrite.
 
 ### 2026-12-23: Cheese sauce with homemade sodium citrate
 - New note `Cheese Sauce with Homemade Sodium Citrate.md`, from a YouTube Short by Adam Ragusea. Lemon juice and baking soda make the sodium citrate in the pan.
