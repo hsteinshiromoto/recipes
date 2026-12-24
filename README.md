@@ -4,6 +4,16 @@ This repository is a receipe book developed in [Obsidian](https://www.obsidian.m
 
 See [Recipes](Recipes.md) for a map of content that lists only the recipes.
 
+# Branches
+
+This repository uses trunk-based development. `main` is the trunk and the only long-lived branch. Every push to `main` builds the site and deploys it, so each commit on `main` must be publishable.
+
+Write a note, a recipe or a fix directly on `main`. Open a short-lived branch only for a change that must not deploy half finished, for example a change to the Quartz configuration or to the deploy workflow, then merge it into `main` on the same day and delete it.
+
+Never rebase or force push `main`.
+
+The `dev` and `v4` branches are dead. `dev` was merged into `main` on 2026-12-24 and held no file that `main` lacked. Both remain on the remote only as a record. Do not merge from either one, and do not use `dev` as a staging branch.
+
 # The kitchen inventory mount
 
 `Inventory` is a symlink to `~/Projects/inventory`, the vault that holds the ownership card of each item in this house. It makes the 13 cards in `Inventory/kitchen/` readable from this vault, so an equipment note can link the exact appliance in this kitchen. Recreate it with:
