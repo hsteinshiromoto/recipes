@@ -6,6 +6,9 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-25: The two branches in the README
+- The **Branches** section of `README.md` now opens with the model: trunk-based development with two branches, `main` (the trunk) and `v4` (the Quartz deployment branch). The deploy workflow is unchanged: it runs on `main` and clones Quartz v5 from upstream.
+
 ### 2026-12-25: Homemade toum
 - `Homemade Toum.md` is new and `Recipes.md` lists it under Sauces, Dressings and Aromatic Bases. The status is `draft`, because the source gives no creator, yield or storage limit. The note adds a 4-day fridge limit for raw garlic in oil, from Ask Extension.
 

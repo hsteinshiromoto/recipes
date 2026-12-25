@@ -16,6 +16,7 @@ This file records each change that a reader of the vault sees. The format follow
 
 ### Changed
 
+- `README.md` states that this is a trunk-based development repository with two branches: `main`, the trunk, and `v4`, the Quartz deployment branch.
 - Twelve ingredient notes were empty files. They now hold a full note: `allspice`, `bacon`, `goat cheese`, `chives`, `Coffee`, `mustard`, `pork shoulder`, `rosemary`, `Sesame Seeds`, `tarragon`, `thyme` and `Tuna`.
 
 ### Removed

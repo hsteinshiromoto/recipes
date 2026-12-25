@@ -40,7 +40,14 @@ Only `alias`, `season` and `related_ingredients::` come from `_meta_/_templates_
 
 # Branches
 
-This repository uses trunk-based development. `main` is the trunk and the only long-lived branch. Every push to `main` builds the site and deploys it, so each commit on `main` must be publishable.
+This is a trunk-based development repository with two branches:
+
+| Branch | Role |
+| --- | --- |
+| `main` | The trunk. It holds the vault. |
+| `v4` | The Quartz deployment branch. |
+
+Every push to `main` builds the site and deploys it, so each commit on `main` must be publishable.
 
 Write a note, a recipe or a fix directly on `main`. Open a short-lived branch only for a change that must not deploy half finished, for example a change to the Quartz configuration or to the deploy workflow, then merge it into `main` on the same day and delete it.
 
@@ -48,7 +55,7 @@ Never rebase or force push `main`.
 
 ## The `v4` branch
 
-`v4` is the one exception to the trunk, and it stays. It holds the Quartz publishing setup for this vault: Quartz 4.4.0 from [jackyzha0/quartz](https://github.com/jackyzha0/quartz), with `quartz.config.ts`, `quartz.layout.ts` and the vault in `content/`. Its history is unrelated to `main`, so the two branches never merge. Change `v4` only for the Quartz build, and never put a recipe there.
+`v4` is the Quartz deployment branch. It is the one long-lived branch beside the trunk, and it stays. It holds the Quartz publishing setup for this vault: Quartz 4.4.0 from [jackyzha0/quartz](https://github.com/jackyzha0/quartz), with `quartz.config.ts`, `quartz.layout.ts` and the vault in `content/`. Its history is unrelated to `main`, so the two branches never merge. Change `v4` only for the Quartz build, and never put a recipe there.
 
 The copy of the vault in `content/` was last synced on 2024-12-27. It is a snapshot for the build, not the source. The vault on `main` is the source.
 
