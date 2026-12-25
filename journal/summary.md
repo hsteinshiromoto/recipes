@@ -6,6 +6,9 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-25: Homemade toum
+- `Homemade Toum.md` is new and `Recipes.md` lists it under Sauces, Dressings and Aromatic Bases. The status is `draft`, because the source gives no creator, yield or storage limit. The note adds a 4-day fridge limit for raw garlic in oil, from Ask Extension.
+
 ### 2026-12-25: The three documents
 - `CHANGELOG.md` is new. It follows Keep a Changelog, and each entry carries a date because the vault has no version number. The journal stays the long record.
 - `README.md` gains a **Fields** section that states what each inline field holds, and a line that points at the changelog.

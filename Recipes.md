@@ -151,6 +151,7 @@ Add a new recipe to the section that matches it best.
 - [Chinese Aromatic Base](Chinese%20Aromatic%20Base.md)
 - [Chinese Black Bean Garlic Sauce](Chinese%20Black%20Bean%20Garlic%20Sauce.md)
 - [Fermented Mustard](Fermented%20Mustard.md)
+- [Homemade Toum](Homemade%20Toum.md)
 - [Indian Aromatic Base](Indian%20Aromatic%20Base.md)
 - [Italian House Dressing](Italian%20House%20Dressing.md)
 - [Kebab White Sauce](Kebab%20White%20Sauce.md)
