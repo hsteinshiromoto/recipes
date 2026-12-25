@@ -20,7 +20,7 @@ date modified: Wednesday, 28th December 2022, 23:44:15
 * 2.5g [Coriander Seed](Ingredients/Coriander%20Seed.md)
 * 1.5g Black pepper
 * 1.3g [Allspice](Ingredients/allspice.md)
-* 0.75g [Clove](Ingredients/clove.md)
+* 0.75g [Clove](Ingredients/Cloves.md)
 * 15g Salt
 * 1.5g [Prague Powder](Ingredients/prague%20powder.md) No. 1
 * 550g [Pork shoulder](Ingredients/pork%20shoulder.md)
@@ -57,7 +57,7 @@ Making pâté at home isn’t difficult, but it is a project. Cooking it the tra
    * 2.5g [Coriander Seed](Ingredients/Coriander%20Seed.md)
    * 1.5g Black pepper
    * 1.3g [Allspice](Ingredients/allspice.md)
-   * 0.75g [Clove](Ingredients/clove.md)
+   * 0.75g [Clove](Ingredients/Cloves.md)
 
 1.c. Combine Salts by adding salts to a small [bowl](Equipments/Bowl.md) on your digital scale and stir to combine. Set aside.
 

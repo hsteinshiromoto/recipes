@@ -192,7 +192,7 @@ See [Recipes](Recipes.md) for a map of content that lists only the recipes.
 - [chicken breast](Ingredients/chicken%20breast.md)
 - [chinese black vinegar](Ingredients/chinese%20black%20vinegar.md)
 - [chives](Ingredients/chives.md)
-- [clove](Ingredients/clove.md)
+- [Cloves](Ingredients/Cloves.md)
 - [Coriander Seed](Ingredients/Coriander%20Seed.md)
 - [corn flour](Ingredients/corn%20flour.md)
 - [corn syrup](Ingredients/corn%20syrup.md)

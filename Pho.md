@@ -19,7 +19,7 @@ date modified: Thursday, 19th January 2023, 22:03:43
 - 5.25l water
 - 2 large yellow [onions](Ingredients/Onion.md)
 - 1 large whole piece of [ginger](Ingredients/ginger.md)
-- 5 [cloves](Ingredients/clove.md), toasted
+- 5 [cloves](Ingredients/Cloves.md), toasted
 - 5-6 [star anise](Ingredients/Star%20Anise.md), toasted
 - 3 [black cardamom](Ingredients/Black%20Cardamom.md) pods (optional)
 - 35g (1/3 cup) [coriander seeds](Ingredients/Coriander%20Seed.md), toasted
@@ -49,7 +49,7 @@ date modified: Thursday, 19th January 2023, 22:03:43
 3. Sear the [chuck roast](Ingredients/Chuck%20Roast.md) on all sides on a ripping hot oiled medium skillet. 2-3 minutes per side. Place to the side.
 4. Add all the bones to a large stock pot covered with cold water. Let sit for 5 minutes.
 5. Place on the stove and slowly bring to a simmer. Skim off any scum and foam.
-6. Once simmering, add in the [onions](Ingredients/Onion.md), [ginger](Ingredients/ginger.md), seared [chuck roast](Ingredients/Chuck%20Roast.md) with [cloves](Ingredients/clove.md), [star anise](Ingredients/Star%20Anise.md), cardamom pods, [coriander seeds](Ingredients/Coriander%20Seed.md), [cinnamon](Ingredients/Cinnamon.md) stick, [Fish Sauce](Ingredients/Fish%20Sauce.md), and brown sugar. Mix to combine then let simmer uncovered for 2 hours.
+6. Once simmering, add in the [onions](Ingredients/Onion.md), [ginger](Ingredients/ginger.md), seared [chuck roast](Ingredients/Chuck%20Roast.md) with [cloves](Ingredients/Cloves.md), [star anise](Ingredients/Star%20Anise.md), cardamom pods, [coriander seeds](Ingredients/Coriander%20Seed.md), [cinnamon](Ingredients/Cinnamon.md) stick, [Fish Sauce](Ingredients/Fish%20Sauce.md), and brown sugar. Mix to combine then let simmer uncovered for 2 hours.
 7. After 2 hours, remove the [chuck roast](Ingredients/Chuck%20Roast.md) and simmer for another 2 hours.
 8. Remove all the bones and drain into a large pot through a mesh [strainer](Equipments/strainer.md).
 9. Season with a few splashes of [Fish Sauce](Ingredients/Fish%20Sauce.md) and pinches of brown sugar.

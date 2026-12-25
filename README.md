@@ -4,6 +4,20 @@ This repository is a receipe book developed in [Obsidian](https://www.obsidian.m
 
 See [Recipes](Recipes.md) for a map of content that lists only the recipes.
 
+## Folders
+
+| Folder | What it holds |
+| --- | --- |
+| The vault root | The recipes, plus a few guides and articles. |
+| `Ingredients/` | One note for each ingredient. Most carry a flavour pairing section from [The Flavor Bible](Sources/The%20Flavor%20Bible.md). |
+| `Cuisines/` | One note for each world cuisine of that book. |
+| `Concepts/` | The ideas behind the pairings: [Taste](Concepts/Taste.md), [Weight](Concepts/Weight.md), [Volume](Concepts/Volume.md) and [Flavour Affinity](Concepts/Flavour%20Affinity.md), plus the single tastes, the seasons and the kinds of dish. |
+| `Equipments/` | One note for each piece of kitchen equipment. |
+| `Sources/` | One note for each book or other source that several notes cite. |
+| `Inventory/` | A symlink to the ownership cards. It is not part of this repository. See below. |
+
+Each of `Ingredients/`, `Cuisines/` and `Concepts/` has a folder note with a Waypoint block that lists its notes.
+
 # Branches
 
 This repository uses trunk-based development. `main` is the trunk and the only long-lived branch. Every push to `main` builds the site and deploys it, so each commit on `main` must be publishable.
