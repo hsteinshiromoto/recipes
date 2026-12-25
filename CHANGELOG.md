@@ -8,6 +8,7 @@ This file records each change that a reader of the vault sees. The format follow
 
 - Two equipment notes: [Vitamix Explorian E310](Equipments/Vitamix%20Explorian%20E310.md) and [Breville Kitchen Wizz 16](Equipments/Breville%20Kitchen%20Wizz%2016.md). [Blender](Equipments/Blender.md) lists both. Each one is a stub, because no source in this vault gives the settings or the safety limits.
 - [Maps](Maps/Maps.md), with 13 maps of content. Each one follows an idea through the vault and says how the notes relate: technique, flavour, ingredient, dessert and cuisine. `Recipes.md`, `index.md` and `README.md` link to it.
+- A recipe for [Salt and Pepper Tofu](Salt%20and%20Pepper%20Tofu.md), from Made With Lau. Two [Maps](Maps/Maps.md) link it: Crisp Crusts and Skins, and Recipes by Cuisine.
 - A recipe for [Homemade Toum](Homemade%20Toum.md), a garlic dip made with frozen garlic.
 - 609 notes from [The Flavor Bible](Sources/The%20Flavor%20Bible.md) (Dornenburg and Page, 2008). 475 are new and 134 merge into a note that already existed. Each one lists the flavour pairings of its entry in four groups, strongest first.
 - `Cuisines/`, with one note for each world cuisine of that book.

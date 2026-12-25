@@ -116,6 +116,7 @@ Add a new recipe to the section that matches it best.
 - [Ratatouille Pizza Recipe (with Squash, Eggplant, and Tomtato)](Ratatouille%20Pizza%20Recipe%20(with%20Squash,%20Eggplant,%20and%20Tomtato).md)
 - [Recipe Garlic-Marinated Zucchini](Recipe%20Garlic-Marinated%20Zucchini.md)
 - [Recipe Sautéed Zucchini and Squash with Thyme and Feta](Recipe%20Sautéed%20Zucchini%20and%20Squash%20with%20Thyme%20and%20Feta.md)
+- [Salt and Pepper Tofu](Salt%20and%20Pepper%20Tofu.md)
 - [Scarpaccia (Italian Zucchini Tart) Recipe](Scarpaccia%20(Italian%20Zucchini%20Tart)%20Recipe.md)
 - [The Best Crispy Roast Potatoes Ever Recipe](The%20Best%20Crispy%20Roast%20Potatoes%20Ever%20Recipe.md)
 - [Three Cheese Tomato Tart](Three%20Cheese%20Tomato%20Tart.md)

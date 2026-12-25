@@ -6,6 +6,10 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-25: Salt and pepper tofu
+- `Salt and Pepper Tofu.md` is new, from the Made With Lau web page, and it cites the video too. `Recipes.md` lists it under Vegetables and Vegetarian, and two maps link it.
+- The source gives no quantity for the dried chilli. The note says so. The video itself was not watched.
+
 ### 2026-12-25: Two appliances from the Personal repo
 - `Equipments/Vitamix Explorian E310.md` and `Equipments/Breville Kitchen Wizz 16.md` are new, copied from `~/Personal/Home/` with every ownership fact removed. `Equipments/Blender.md` lists both.
 - The source notes were almost entirely ownership data. Only the brand, the model and the kind of machine survived the strip, so both notes are `status: stub`.

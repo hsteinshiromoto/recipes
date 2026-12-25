@@ -39,6 +39,7 @@ A crust needs contact with the hot surface.
 ## Deep frying
 
 - [Fresh Herb Falafel](../Fresh%20Herb%20Falafel.md) fries at 165°C and needs dried chickpeas. See [Beans and Chickpeas](Beans%20and%20Chickpeas.md).
+- [Salt and Pepper Tofu](../Salt%20and%20Pepper%20Tofu.md) uses all the ideas above except the fat. It boils and dries the tofu, coats it in egg and [corn flour](../Ingredients/corn%20flour.md), and leaves it alone in the oil until the crust sets.
 
 ## Tools
 
