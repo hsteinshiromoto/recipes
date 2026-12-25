@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-25: Two appliances from the Personal repo
+- `Equipments/Vitamix Explorian E310.md` and `Equipments/Breville Kitchen Wizz 16.md` are new, copied from `~/Personal/Home/` with every ownership fact removed. `Equipments/Blender.md` lists both.
+- The source notes were almost entirely ownership data. Only the brand, the model and the kind of machine survived the strip, so both notes are `status: stub`.
+- The Breville note links its inventory card. The Vitamix has none. Neither note references the two `Vitamix SN*.jpeg` files, which photograph the serial plate.
+
 ### 2026-12-25: Tokyo Night for the published site
 - The deploy workflow now enables Quartz v5's `@quartz-themes/core` plugin with `theme: Tokyo Night` and `mode: both`, so the site renders in the Tokyo Night palette.
 - Quartz v5 has no "default mode" setting, so a step after the build rewrites the one OS probe in `public/prescript-*.js`. First load is dark; the visitor's own choice still wins and still persists.
