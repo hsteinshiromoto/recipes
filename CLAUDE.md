@@ -50,6 +50,8 @@ This repository uses trunk-based development. `main` is the trunk and the only l
 - A new note gets the frontmatter of `_meta_/_templates_/Recipe.md`, or `Ingredient.md` under `Ingredients/`. Templater applies these on file creation.
 - Use Markdown links with a path relative to the note, for example `[eggs](Ingredients/Egg.md)` from the vault root or `[eggs](../Ingredients/Egg.md)` from a subfolder. Write each space as `%20`. Link to the file, not to an alias. This is the Obsidian setting "New link format: Relative path to file" with "Use [[Wikilinks]]" off, and Quartz reads links with `markdownLinkResolution: relative`.
 - Keep wikilinks only in frontmatter, because Obsidian properties do not recognise Markdown links.
+- Write metadata as an inline Dataview field under the frontmatter, in the form `name:: value`. The vault uses `taste::`, `weight::`, `volume::`, `function::`, `techniques::`, `botanical_relatives::`, `related_ingredients::`, `source::` and `source_season::`. `README.md` says what each one holds. Frontmatter keeps `alias`, `season`, `tags` and `status`.
+- Cite a book or another source that several notes share with a note under `Sources/`, and link it from each note with `source::`.
 - Write a fact only when a source gives it. Say so when a source gives no quantity, no method or no safety limit, and set `status:: stub` or `status:: draft`.
 - Keep every safety limit and warning that a source gives, and add the one it omits when it matters.
 
@@ -63,3 +65,4 @@ This repository uses trunk-based development. `main` is the trunk and the only l
 
 - Use a conventional commit message with a scope, for example `feat(recipes): add two Sichuan braises` or `docs(journal): record the inventory mount`.
 - Update `journal/summary.md` and write a dated entry in `journal/` in the same change set.
+- Add an entry to `CHANGELOG.md` for each change that a reader of the vault sees. A change to the build or to this file does not need one.

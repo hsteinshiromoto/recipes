@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-25: The three documents
+- `CHANGELOG.md` is new. It follows Keep a Changelog, and each entry carries a date because the vault has no version number. The journal stays the long record.
+- `README.md` gains a **Fields** section that states what each inline field holds, and a line that points at the changelog.
+- `CLAUDE.md` now requires an inline Dataview field for metadata, a note under `Sources/` for a shared source, and a changelog entry for each change a reader sees.
+
 ### 2026-12-25: The Flavor Bible becomes 609 notes
 - Every A-to-Z entry of *The Flavor Bible* (Dornenburg and Page, 2008) that carries pairing content is now a note. **134 merged into an existing note, 475 are new**: 394 in `Ingredients/`, 54 in the new `Cuisines/`, 27 in the new `Concepts/`, and the source note in the new `Sources/`. The pairing sections hold about **19,175 Markdown links**, and **zero links are broken** against both the file system and an exact-case file list, because the deploy runs on Linux and this machine is not case-sensitive. Of the book's 615 headwords, six become no note: the chapter legend and five entries whose only content was quotation text.
 - **The user chose the full verbatim copy** after being told that this vault deploys publicly and that a full copy reproduces the charts of a copyrighted book. The chef quotations and the dish lists are dropped: `CLAUDE.md` forbids naming a person who is not a cited author.

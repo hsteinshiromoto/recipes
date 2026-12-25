@@ -1,0 +1,51 @@
+# Changelog
+
+This file records each change that a reader of the vault sees. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The vault has no version number, so each entry carries its date. `journal/` holds the long record of how each change was made.
+
+## 2026-12-25
+
+### Added
+
+- 609 notes from [The Flavor Bible](Sources/The%20Flavor%20Bible.md) (Dornenburg and Page, 2008). 475 are new and 134 merge into a note that already existed. Each one lists the flavour pairings of its entry in four groups, strongest first.
+- `Cuisines/`, with one note for each world cuisine of that book.
+- `Concepts/`, with the ideas behind the pairings: [Taste](Concepts/Taste.md), [Weight](Concepts/Weight.md), [Volume](Concepts/Volume.md) and [Flavour Affinity](Concepts/Flavour%20Affinity.md), plus the single tastes, the seasons and the kinds of dish.
+- `Sources/`, with one note for each book that several notes cite.
+- The inline fields `taste::`, `weight::`, `volume::`, `function::`, `techniques::`, `botanical_relatives::`, `source::` and `source_season::`. `README.md` says what each one holds.
+- A folder note with a Waypoint block in `Ingredients/`, `Cuisines/` and `Concepts/`.
+
+### Changed
+
+- Twelve ingredient notes were empty files. They now hold a full note: `allspice`, `bacon`, `goat cheese`, `chives`, `Coffee`, `mustard`, `pork shoulder`, `rosemary`, `Sesame Seeds`, `tarragon`, `thyme` and `Tuna`.
+
+### Removed
+
+- `Ingredients/clove.md`, which held only an alias. `Ingredients/Cloves.md` carries the entry and lists `clove` as an alias.
+
+## 2026-12-24
+
+### Changed
+
+- `main` is the trunk and the only long-lived branch. `dev` is dead and merged.
+- `v4` holds the Quartz publishing setup. Never merge it into `main`.
+
+## 2026-12-23
+
+### Added
+
+- A recipe for cheese sauce with homemade sodium citrate.
+
+## 2026-12-05
+
+### Added
+
+- [Recipes](Recipes.md), a map of content that lists only the recipes.
+
+### Changed
+
+- Every wikilink in a note body is now a relative Markdown link. Frontmatter keeps wikilinks, because Obsidian properties do not read Markdown links.
+
+## 2026-12-04
+
+### Removed
+
+- The video files and their Git LFS rules. A `.mp4` or a `.mov` is rejected on commit, and the embeds that pointed at the deleted files are gone.

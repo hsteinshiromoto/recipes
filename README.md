@@ -4,6 +4,8 @@ This repository is a receipe book developed in [Obsidian](https://www.obsidian.m
 
 See [Recipes](Recipes.md) for a map of content that lists only the recipes.
 
+See [CHANGELOG.md](CHANGELOG.md) for what changed and when, and `journal/` for how each change was made.
+
 ## Folders
 
 | Folder | What it holds |
@@ -17,6 +19,24 @@ See [Recipes](Recipes.md) for a map of content that lists only the recipes.
 | `Inventory/` | A symlink to the ownership cards. It is not part of this repository. See below. |
 
 Each of `Ingredients/`, `Cuisines/` and `Concepts/` has a folder note with a Waypoint block that lists its notes.
+
+## Fields
+
+A note carries two kinds of metadata. YAML frontmatter holds `alias`, `season`, `tags` and `status`. Inline Dataview fields hold the rest, written as `name:: value` on their own line under the frontmatter.
+
+| Field | What it holds |
+| --- | --- |
+| `taste::` | The tastes the source gives, for example `sweet, pungent`. |
+| `weight::` | Where the ingredient sits on the light to heavy scale. See [Weight](Concepts/Weight.md). |
+| `volume::` | How loud the flavour is, from quiet to very loud. See [Volume](Concepts/Volume.md). |
+| `function::` | Whether the ingredient heats or cools the body. |
+| `techniques::` | The cooking methods the source gives. |
+| `botanical_relatives::` | The plants of the same family. |
+| `related_ingredients::` | The links a cook adds by hand. |
+| `source::` | A link to the note of the source, under `Sources/`. |
+| `source_season::` | The season a source gives, when the note already had its own `season`. |
+
+Only `alias`, `season` and `related_ingredients::` come from `_meta_/_templates_/Ingredient.md`. The other fields were added by the import of [The Flavor Bible](Sources/The%20Flavor%20Bible.md) and appear only where that book gives a value.
 
 # Branches
 
