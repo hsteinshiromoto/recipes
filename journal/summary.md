@@ -9,6 +9,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 ### 2026-12-25: The two branches in the README
 - The **Branches** section of `README.md` now opens with the model: trunk-based development with two branches, `main` (the trunk) and `v4` (the Quartz deployment branch). The deploy workflow is unchanged: it runs on `main` and clones Quartz v5 from upstream.
 
+### 2026-12-25: Maps of content by idea
+- New folder `Maps/` with the hub `Maps.md` and **13 maps**. `Recipes.md` stays the list by kind of dish. A map follows one idea, and a recipe can be in several maps or in none.
+- No recipe changed. The maps link out, and Obsidian and Quartz show the backlinks.
+- The maps record gaps and contradictions, for example a chicken breast temperature below the safe minimum in `Meat Temperature Guide`.
+
 ### 2026-12-25: Homemade toum
 - `Homemade Toum.md` is new and `Recipes.md` lists it under Sauces, Dressings and Aromatic Bases. The status is `draft`, because the source gives no creator, yield or storage limit. The note adds a 4-day fridge limit for raw garlic in oil, from Ask Extension.
 

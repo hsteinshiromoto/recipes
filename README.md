@@ -2,7 +2,7 @@
 
 This repository is a receipe book developed in [Obsidian](https://www.obsidian.md).
 
-See [Recipes](Recipes.md) for a map of content that lists only the recipes.
+See [Recipes](Recipes.md) for a map of content that lists only the recipes. See [Maps](Maps/Maps.md) for the maps of content that follow one idea through the vault.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed and when, and `journal/` for how each change was made.
 
@@ -14,6 +14,7 @@ See [CHANGELOG.md](CHANGELOG.md) for what changed and when, and `journal/` for h
 | `Ingredients/` | One note for each ingredient. Most carry a flavour pairing section from [The Flavor Bible](Sources/The%20Flavor%20Bible.md). |
 | `Cuisines/` | One note for each world cuisine of that book. |
 | `Concepts/` | The ideas behind the pairings: [Taste](Concepts/Taste.md), [Weight](Concepts/Weight.md), [Volume](Concepts/Volume.md) and [Flavour Affinity](Concepts/Flavour%20Affinity.md), plus the single tastes, the seasons and the kinds of dish. |
+| `Maps/` | One map of content for each idea that joins several notes, for example a technique or an ingredient. [Maps](Maps/Maps.md) lists them and says how to add one. |
 | `Equipments/` | One note for each piece of kitchen equipment. |
 | `Sources/` | One note for each book or other source that several notes cite. |
 | `Inventory/` | A symlink to the ownership cards. It is not part of this repository. See below. |

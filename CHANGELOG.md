@@ -6,6 +6,7 @@ This file records each change that a reader of the vault sees. The format follow
 
 ### Added
 
+- [Maps](Maps/Maps.md), with 13 maps of content. Each one follows an idea through the vault and says how the notes relate: technique, flavour, ingredient, dessert and cuisine. `Recipes.md`, `index.md` and `README.md` link to it.
 - A recipe for [Homemade Toum](Homemade%20Toum.md), a garlic dip made with frozen garlic.
 - 609 notes from [The Flavor Bible](Sources/The%20Flavor%20Bible.md) (Dornenburg and Page, 2008). 475 are new and 134 merge into a note that already existed. Each one lists the flavour pairings of its entry in four groups, strongest first.
 - `Cuisines/`, with one note for each world cuisine of that book.

@@ -9,6 +9,8 @@ date created: Sunday, 16th June 2024, 22:38:35
 
 See [Recipes](Recipes.md) for a map of content that lists only the recipes.
 
+See [Maps](Maps/Maps.md) for the maps that follow one idea through the vault, for example [Crisp Crusts and Skins](Maps/Crisp%20Crusts%20and%20Skins.md) or [Aromatic Bases](Maps/Aromatic%20Bases.md).
+
 ## Recipes
 
 - [Air Fryer Crispy Fried Chicken with Gravy](Air%20Fryer%20Crispy%20Fried%20Chicken%20with%20Gravy.md)

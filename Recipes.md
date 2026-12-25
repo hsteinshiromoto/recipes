@@ -10,6 +10,8 @@ This map of content lists only the recipes in this vault. Each recipe is in one 
 
 Guides, articles, techniques, ingredients and equipment are not in this list. Find them in the [Index](index.md).
 
+This list sorts by the kind of dish. The [Maps](Maps/Maps.md) sort by idea: technique, flavour, ingredient and cuisine.
+
 Add a new recipe to the section that matches it best.
 
 ## Breakfast
