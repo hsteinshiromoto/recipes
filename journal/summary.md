@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-25: Tokyo Night for the published site
+- The deploy workflow now enables Quartz v5's `@quartz-themes/core` plugin with `theme: Tokyo Night` and `mode: both`, so the site renders in the Tokyo Night palette.
+- Quartz v5 has no "default mode" setting, so a step after the build rewrites the one OS probe in `public/prescript-*.js`. First load is dark; the visitor's own choice still wins and still persists.
+- **The `v4` branch does not build the site.** The live deploy clones Quartz v5 from upstream on every push. `v4` holds Quartz 4.4.0 and nothing deploys it. The entry below and `README.md` both call `v4` the Quartz deployment branch, and both are wrong.
+
 ### 2026-12-25: The two branches in the README
 - The **Branches** section of `README.md` now opens with the model: trunk-based development with two branches, `main` (the trunk) and `v4` (the Quartz deployment branch). The deploy workflow is unchanged: it runs on `main` and clones Quartz v5 from upstream.
 

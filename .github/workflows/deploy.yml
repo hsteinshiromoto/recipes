@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,11 +28,12 @@ jobs:
 
       - name: Clone and install Quartz
         run: |
-          git clone --branch v5 https://github.com/jackyzha0/quartz.git quartz-build
+          git clone --depth 1 --branch v5 https://github.com/jackyzha0/quartz.git quartz-build
           cd quartz-build && npm ci
 
       - name: Configure Quartz
         run: |
+          (
           cd quartz-build
           cp quartz.config.default.yaml quartz.config.yaml
           node - <<'NODE'
@@ -56,10 +57,20 @@ jobs:
           if (!cname.test(text)) throw new Error("Missing cname plugin entry")
           text = text.replace(cname, "$1    enabled: false")
 
+          const themes =
+            /(  - source: "@quartz-themes\/core"\n)    enabled: false\n    options:\n      theme: Tokyo Night\n      mode: both\n/
+          if (!themes.test(text)) throw new Error("Missing or changed @quartz-themes/core entry")
+          text = text.replace(
+            themes,
+            '$1    enabled: true\n    options:\n      theme: Tokyo Night\n      mode: both\n',
+          )
+
           fs.writeFileSync(file, text)
           console.log("Quartz config written")
           NODE
           grep -E "pageTitle:|baseUrl:|markdownLinkResolution:" quartz.config.yaml
+          grep -A4 'quartz-themes/core' quartz.config.yaml
+          )
 
       - name: Copy vault content into Quartz
         run: |
@@ -83,7 +94,28 @@ jobs:
         run: python3 bin/strip_self_aliases.py quartz-build/content
 
       - name: Build Quartz site
-        run: cd quartz-build && npx quartz build
+        run: (cd quartz-build && npx quartz build)
+
+      - name: Default to the dark palette
+        run: |
+          cd quartz-build
+          node - <<'NODE'
+          const fs = require("fs")
+          // Quartz has no "default mode" setting: the theme toggle probes the visitor's OS.
+          // Replacing that probe makes dark the default; localStorage still overrides it.
+          const probe = 'window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"'
+          let hits = 0
+          for (const name of fs.readdirSync("public").filter((f) => /^prescript-.*\.js$/.test(f))) {
+            const file = "public/" + name
+            const js = fs.readFileSync(file, "utf8")
+            const n = js.split(probe).length - 1
+            if (!n) continue
+            fs.writeFileSync(file, js.split(probe).join('"dark"'))
+            hits += n
+          }
+          if (hits !== 1) throw new Error("Expected 1 theme-default site, found " + hits)
+          console.log("Dark is now the default mode")
+          NODE
 
       - uses: actions/upload-pages-artifact@v3
         with:
