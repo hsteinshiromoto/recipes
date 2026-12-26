@@ -16,7 +16,7 @@ A recipe is here only when its name, its tags or its text gives the origin. An a
 
 - Noodles: [Cantonese Chow Mein](../Cantonese%20Chow%20Mein.md), [Chilli Garlic Noodles](../Chilli%20Garlic%20Noodles.md)
 - Meat: [Cumin Lamb](../Cumin%20Lamb.md) from Xinjiang, [Chinese Pan Fried Protein](../Chinese%20Pan%20Fried%20Protein.md), [Air Fryer Crispy Peking Duck](../Air%20Fryer%20Crispy%20Peking%20Duck.md)
-- Tofu: [Salt and Pepper Tofu](../Salt%20and%20Pepper%20Tofu.md)
+- Tofu: [Salt and Pepper Tofu](../Salt%20and%20Pepper%20Tofu.md), and [Mapo Tofu with Pork](../Mapo%20Tofu%20with%20Pork.md), a Sichuan dish in a mild Cantonese version
 - Sauce: [Chinese Black Bean Garlic Sauce](../Chinese%20Black%20Bean%20Garlic%20Sauce.md)
 
 **[Japanese](../Cuisines/Japanese%20Cuisine.md)**: [Salmon Dashi Rice](../Salmon%20Dashi%20Rice.md), [Teriyaki Salmon Bowl with Edamame](../Teriyaki%20Salmon%20Bowl%20with%20Edamame.md) and [Ginger Miso Beef and Broccoli](../Ginger%20Miso%20Beef%20and%20Broccoli.md).

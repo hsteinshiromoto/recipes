@@ -6,6 +6,10 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-26: Mapo tofu with pork
+- `Mapo Tofu with Pork.md` is new, from the Made With Lau web page, and it cites the video too. `Recipes.md` lists it under Beef, Lamb and Pork, and two maps link it.
+- The source has no doubanjiang and no Sichuan peppercorn. The note says so. The video itself was not watched.
+
 ### 2026-12-26: The four Roman pastas and the first canvas
 - `Cacio e Pepe.md`, `Pasta alla Gricia.md`, `Pasta all'Amatriciana.md` and `Pasta alla Carbonara.md` are new, with `Sources/Basta avec la Carbonara.md` for the video. All four are `draft`, because the video gives no quantities and GialloZafferano supplies them.
 - `Maps/Roman Pastas.canvas` is the first canvas in the vault, and `_attachments_/Roman Pastas.drawio.svg` is the same drawing for draw.io. A change to one does not change the other.

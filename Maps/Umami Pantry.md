@@ -19,6 +19,7 @@ The first guide tells you which layer is missing. The second gives you more choi
 
 - **Soy sauce:** [Scallion Noodles](../Scallion%20Noodles.md) shows it best, because the dish is little more than soy sauce, sugar and spring onion oil.
 - **Black beans:** [Chinese Black Bean Garlic Sauce](../Chinese%20Black%20Bean%20Garlic%20Sauce.md) uses [fermented black soybeans](../Ingredients/Fermented%20black%20soybeans.md).
+- **Ground bean sauce:** [Mapo Tofu with Pork](../Mapo%20Tofu%20with%20Pork.md) fries it for a few seconds before the water, then adds soy sauce and oyster sauce.
 - **[Miso](../Ingredients/Miso.md):** [Miso Beef](../Miso%20Beef.md) mixes it with dark soy sauce.
 - **[Gochujang](../Ingredients/Gochujang.md):** it is a marinade in [Air Fryer Gochujang Chicken](../Air%20Fryer%20Gochujang%20Chicken.md) and a sauce in [Rice Cooker Bibimbap](../Rice%20Cooker%20Bibimbap.md).
 

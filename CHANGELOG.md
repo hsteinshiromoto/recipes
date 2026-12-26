@@ -6,6 +6,7 @@ This file records each change that a reader of the vault sees. The format follow
 
 ### Added
 
+- A recipe for [Mapo Tofu with Pork](Mapo%20Tofu%20with%20Pork.md), a mild Cantonese version from Made With Lau. Two [Maps](Maps/Maps.md) link it: Umami Pantry, and Recipes by Cuisine.
 - Recipes for the four Roman pastas: [Cacio e Pepe](Cacio%20e%20Pepe.md), [Pasta alla Gricia](Pasta%20alla%20Gricia.md), [Pasta all'Amatriciana](Pasta%20all'Amatriciana.md) and [Pasta alla Carbonara](Pasta%20alla%20Carbonara.md). Each one is a draft: the method is from a video, and the quantities are from GialloZafferano.
 - [Roman Pastas](Maps/Roman%20Pastas.canvas), the first canvas of the vault. It shows which ingredient turns one pasta into the next. A [draw.io drawing](_attachments_/Roman%20Pastas.drawio.svg) shows the same picture, and draw.io can edit it.
 - A source note for the video, [Basta avec la Carbonara](Sources/Basta%20avec%20la%20Carbonara.md).

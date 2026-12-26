@@ -95,6 +95,7 @@ Add a new recipe to the section that matches it best.
 - [Ginger Miso Beef and Broccoli](Ginger%20Miso%20Beef%20and%20Broccoli.md)
 - [Hummus with spiced lamb](Hummus%20with%20spiced%20lamb.md)
 - [Lean Beef and Vegetable Stir Fry](Lean%20Beef%20and%20Vegetable%20Stir%20Fry.md)
+- [Mapo Tofu with Pork](Mapo%20Tofu%20with%20Pork.md)
 - [Miso Beef](Miso%20Beef.md)
 - [Spiced Lamb and Cauliflower Tray Bake](Spiced%20Lamb%20and%20Cauliflower%20Tray%20Bake.md)
 - [Spicy Ground Pork Stir-Fry Recipe (With Zucchini)](Spicy%20Ground%20Pork%20Stir-Fry%20Recipe%20(With%20Zucchini).md)
