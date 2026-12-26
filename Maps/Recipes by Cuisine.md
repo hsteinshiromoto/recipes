@@ -53,6 +53,8 @@ A recipe is here only when its name, its tags or its text gives the origin. An a
 
 **[Italian](../Cuisines/Italian%20Cuisine.md)** has the [Soffritto](../Soffritto.md) as its base. The recipes are [Scarpaccia](../Scarpaccia%20(Italian%20Zucchini%20Tart)%20Recipe.md) from Tuscany, [Recipe Garlic-Marinated Zucchini](../Recipe%20Garlic-Marinated%20Zucchini.md) from the Jewish cooking of Rome, [caramelised zucchini pasta](../Zucchini%20Pasta%20Recipe%20Review%20%20The%20Kitchn.md), [Mushroom and Leek Frittata](../Mushroom%20and%20Leek%20Frittata.md), [Pizza Dough](../Pizza%20Dough.md) and [Tiramisu](../Tiramisu.md).
 
+Rome has four pastas that share one base: [Cacio e Pepe](../Cacio%20e%20Pepe.md), [Pasta alla Gricia](../Pasta%20alla%20Gricia.md), [Pasta all'Amatriciana](../Pasta%20all'Amatriciana.md) and [Pasta alla Carbonara](../Pasta%20alla%20Carbonara.md). The [Roman Pastas](Roman%20Pastas.canvas) canvas shows how they relate.
+
 **[French](../Cuisines/French%20Cuisine.md)** has the [Mirepoix](../Mirepoix.md) as its base. The recipes are [French Terrine](../French%20Terrine.md), [Gascon tomato tart](../Gascon%20tomato%20tart.md) and [Flan Creme Caramel](../Flan%20Creme%20Caramel.md).
 
 **[German](../Cuisines/German%20Cuisine.md)**: [Kalter Hund](../Kalter%20Hund.md).

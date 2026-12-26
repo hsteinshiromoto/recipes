@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","x":-60,"y":-300,"width":1180,"height":220,"text":"# The four Roman pastas\nStart with cheese and pepper. Change one ingredient at each step."},
+		{"id":"base","type":"text","x":-60,"y":0,"width":320,"height":340,"color":"3","text":"## The shared base\n- Rigatoni\n- Pecorino Romano\n- Black pepper\n- Starchy pasta water"},
+		{"id":"cacio","type":"file","x":460,"y":-30,"width":400,"height":400,"color":"3","file":"Cacio e Pepe.md","subpath":"#Cacio e Pepe"},
+		{"id":"gricia","type":"file","x":1100,"y":-30,"width":400,"height":400,"color":"2","file":"Pasta alla Gricia.md","subpath":"#Pasta alla Gricia"},
+		{"id":"amatriciana","type":"file","x":1760,"y":-300,"width":400,"height":400,"color":"1","file":"Pasta all'Amatriciana.md","subpath":"#Pasta all'Amatriciana"},
+		{"id":"carbonara","type":"file","x":1760,"y":240,"width":400,"height":400,"color":"5","file":"Pasta alla Carbonara.md","subpath":"#Pasta alla Carbonara"},
+		{"id":"history","type":"text","x":1100,"y":500,"width":400,"height":200,"text":"### By history, not by ingredient\nGialloZafferano says that gricia is the older dish. Amatriciana and carbonara grew from it."},
+		{"id":"source","type":"file","x":460,"y":500,"width":400,"height":200,"file":"Sources/Basta avec la Carbonara.md","subpath":"#Basta avec la Carbonara"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"base","fromSide":"right","toNode":"cacio","toSide":"left","label":"nothing else"},
+		{"id":"e2","fromNode":"cacio","fromSide":"right","toNode":"gricia","toSide":"left","label":"+ guanciale"},
+		{"id":"e3","fromNode":"gricia","fromSide":"right","toNode":"amatriciana","toSide":"left","label":"+ tomato sauce"},
+		{"id":"e4","fromNode":"gricia","fromSide":"right","toNode":"carbonara","toSide":"left","label":"+ eggs"},
+		{"id":"e5","fromNode":"amatriciana","fromSide":"bottom","toNode":"carbonara","toSide":"top","label":"eggs in place of tomato"}
+	]
+}

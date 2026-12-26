@@ -34,6 +34,7 @@ Start here when you have an ingredient and no plan.
 - [A Glut of Zucchini](A%20Glut%20of%20Zucchini.md): one vegetable, and the water in it.
 - [Beans and Chickpeas](Beans%20and%20Chickpeas.md): dried, canned, and the liquid that you usually pour away.
 - [Noodles by Method](Noodles%20by%20Method.md): tossed, fried, in broth, or baked.
+- [Roman Pastas](Roman%20Pastas.canvas), a canvas: four pastas that differ by one ingredient.
 - [Coffee in the Kitchen](Coffee%20in%20the%20Kitchen.md): from the dripper to the dessert.
 
 ## Where to go next

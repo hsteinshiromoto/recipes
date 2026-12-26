@@ -2,6 +2,14 @@
 
 This file records each change that a reader of the vault sees. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The vault has no version number, so each entry carries its date. `journal/` holds the long record of how each change was made.
 
+## 2026-12-26
+
+### Added
+
+- Recipes for the four Roman pastas: [Cacio e Pepe](Cacio%20e%20Pepe.md), [Pasta alla Gricia](Pasta%20alla%20Gricia.md), [Pasta all'Amatriciana](Pasta%20all'Amatriciana.md) and [Pasta alla Carbonara](Pasta%20alla%20Carbonara.md). Each one is a draft: the method is from a video, and the quantities are from GialloZafferano.
+- [Roman Pastas](Maps/Roman%20Pastas.canvas), the first canvas of the vault. It shows which ingredient turns one pasta into the next. A [draw.io drawing](_attachments_/Roman%20Pastas.drawio.svg) shows the same picture, and draw.io can edit it.
+- A source note for the video, [Basta avec la Carbonara](Sources/Basta%20avec%20la%20Carbonara.md).
+
 ## 2026-12-25
 
 ### Added

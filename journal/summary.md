@@ -6,6 +6,11 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-26: The four Roman pastas and the first canvas
+- `Cacio e Pepe.md`, `Pasta alla Gricia.md`, `Pasta all'Amatriciana.md` and `Pasta alla Carbonara.md` are new, with `Sources/Basta avec la Carbonara.md` for the video. All four are `draft`, because the video gives no quantities and GialloZafferano supplies them.
+- `Maps/Roman Pastas.canvas` is the first canvas in the vault, and `_attachments_/Roman Pastas.drawio.svg` is the same drawing for draw.io. A change to one does not change the other.
+- The video was read from still frames and captions only. The sound was not transcribed.
+
 ### 2026-12-25: Salt and pepper tofu
 - `Salt and Pepper Tofu.md` is new, from the Made With Lau web page, and it cites the video too. `Recipes.md` lists it under Vegetables and Vegetarian, and two maps link it.
 - The source gives no quantity for the dried chilli. The note says so. The video itself was not watched.

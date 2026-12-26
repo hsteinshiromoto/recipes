@@ -51,12 +51,16 @@ Add a new recipe to the section that matches it best.
 
 ## Noodles, Pasta and Rice
 
+- [Cacio e Pepe](Cacio%20e%20Pepe.md)
 - [Cantonese Chow Mein](Cantonese%20Chow%20Mein.md)
 - [Chicken Rice](Chicken%20Rice.md)
 - [Chilli Garlic Noodles](Chilli%20Garlic%20Noodles.md)
 - [Chinese Bolognese](Chinese%20Bolognese.md)
 - [Macaroni and Cheese Bake](Macaroni%20and%20Cheese%20Bake.md)
 - [Pad Thai](Pad%20Thai.md)
+- [Pasta all'Amatriciana](Pasta%20all'Amatriciana.md)
+- [Pasta alla Carbonara](Pasta%20alla%20Carbonara.md)
+- [Pasta alla Gricia](Pasta%20alla%20Gricia.md)
 - [Rice Cooker Bibimbap](Rice%20Cooker%20Bibimbap.md)
 - [Salmon Dashi Rice](Salmon%20Dashi%20Rice.md)
 - [Salmon, Fetta, and Spinach Pasta](Salmon,%20Fetta,%20and%20Spinach%20Pasta.md)
