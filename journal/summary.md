@@ -6,6 +6,10 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-30: Gorgonzola toast with buttery dates
+- `Gorgonzola Toast with Salted Buttery Dates.md` is new, from a 10-second reel by @foodstories. `Recipes.md` lists it under Snacks and Starters. No map links it.
+- The status is `draft`. The author's full recipe is behind a paywall, so the quantities and the frying time come from a similar toast by @matthewlud.
+
 ### 2026-12-30: The citrus matrix canvas
 - `Maps/Citrus Matrix.canvas` is new, from a chart image by @thewarkitchen. It holds 44 fruit cards on two axes, and `Maps/Maps.md` lists it.
 - The chart image is not in the repository, because this site is public and the drawings belong to their author.

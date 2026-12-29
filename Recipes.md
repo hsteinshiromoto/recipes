@@ -132,6 +132,7 @@ Add a new recipe to the section that matches it best.
 
 - [Dates with Gorgonzola and Anchovies](Dates%20with%20Gorgonzola%20and%20Anchovies.md)
 - [Fuet Tartare](Fuet%20Tartare.md)
+- [Gorgonzola Toast with Salted Buttery Dates](Gorgonzola%20Toast%20with%20Salted%20Buttery%20Dates.md)
 - [Mediterranean Chicken Poppers](Mediterranean%20Chicken%20Poppers.md)
 - [Pao de Queijo Yoki](Pao%20de%20Queijo%20Yoki.md)
 

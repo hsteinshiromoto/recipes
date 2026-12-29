@@ -6,6 +6,7 @@ This file records each change that a reader of the vault sees. The format follow
 
 ### Added
 
+- A recipe for [Gorgonzola Toast with Salted Buttery Dates](Gorgonzola%20Toast%20with%20Salted%20Buttery%20Dates.md), from a video by @foodstories. It is a draft: the full recipe is for paid subscribers, so the quantities are from a similar recipe.
 - [Citrus Matrix](Maps/Citrus%20Matrix.canvas), a canvas of 44 citrus fruits. It shows each fruit from sweet to sour and from supermarket staple to rare find, after a chart by @thewarkitchen. The fruits that have a note link to it.
 
 ## 2026-12-26
