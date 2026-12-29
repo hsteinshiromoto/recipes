@@ -23,6 +23,7 @@ Start here when a dish goes wrong, or when you want to change a recipe.
 Start here when a dish tastes flat.
 
 - [Aromatic Bases](Aromatic%20Bases.md): the three or four vegetables that a dish starts with.
+- [Citrus Matrix](Citrus%20Matrix.canvas), a canvas: 44 citrus fruits, from sweet to sour and from common to rare.
 - [Umami Pantry](Umami%20Pantry.md): the fermented and dried ingredients that add depth.
 - [Sauces and Dressings](Sauces%20and%20Dressings.md): what holds a sauce together, and which dish it belongs to.
 

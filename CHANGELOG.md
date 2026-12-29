@@ -2,6 +2,12 @@
 
 This file records each change that a reader of the vault sees. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The vault has no version number, so each entry carries its date. `journal/` holds the long record of how each change was made.
 
+## 2026-12-30
+
+### Added
+
+- [Citrus Matrix](Maps/Citrus%20Matrix.canvas), a canvas of 44 citrus fruits. It shows each fruit from sweet to sour and from supermarket staple to rare find, after a chart by @thewarkitchen. The fruits that have a note link to it.
+
 ## 2026-12-26
 
 ### Added

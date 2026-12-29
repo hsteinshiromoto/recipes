@@ -6,6 +6,10 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-30: The citrus matrix canvas
+- `Maps/Citrus Matrix.canvas` is new, from a chart image by @thewarkitchen. It holds 44 fruit cards on two axes, and `Maps/Maps.md` lists it.
+- The chart image is not in the repository, because this site is public and the drawings belong to their author.
+
 ### 2026-12-26: Mapo tofu with pork
 - `Mapo Tofu with Pork.md` is new, from the Made With Lau web page, and it cites the video too. `Recipes.md` lists it under Beef, Lamb and Pork, and two maps link it.
 - The source has no doubanjiang and no Sichuan peppercorn. The note says so. The video itself was not watched.
