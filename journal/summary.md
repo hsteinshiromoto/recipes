@@ -6,6 +6,10 @@ An Obsidian-based recipe collection with various international cuisines includin
 
 ## Changes Log
 
+### 2026-12-31: Three egg muffin recipes
+- `Ham and Vegetable Egg Muffins.md`, `Ham and Cheddar Egg Muffins.md` and `Cottage Cheese and Spinach Egg Muffins.md` are new. `Recipes.md` lists them under Breakfast. No map links them.
+- No source gives a temperature for the centre, so each note adds the 71°C limit from FoodSafety.gov.
+
 ### 2026-12-30: Gorgonzola toast with buttery dates
 - `Gorgonzola Toast with Salted Buttery Dates.md` is new, from a 10-second reel by @foodstories. `Recipes.md` lists it under Snacks and Starters. No map links it.
 - The status is `draft`. The author's full recipe is behind a paywall, so the quantities and the frying time come from a similar toast by @matthewlud.

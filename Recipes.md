@@ -16,8 +16,11 @@ Add a new recipe to the section that matches it best.
 
 ## Breakfast
 
+- [Cottage Cheese and Spinach Egg Muffins](Cottage%20Cheese%20and%20Spinach%20Egg%20Muffins.md)
 - [Cottage Cheese Pancakes](Cottage%20Cheese%20Pancakes.md)
 - [Egg White Omelette with Vegetables](Egg%20White%20Omelette%20with%20Vegetables.md)
+- [Ham and Cheddar Egg Muffins](Ham%20and%20Cheddar%20Egg%20Muffins.md)
+- [Ham and Vegetable Egg Muffins](Ham%20and%20Vegetable%20Egg%20Muffins.md)
 - [High Protein Scrambled Eggs with Spinach](High%20Protein%20Scrambled%20Eggs%20with%20Spinach.md)
 - [Mushroom and Leek Frittata](Mushroom%20and%20Leek%20Frittata.md)
 - [Overnight Oats with Protein](Overnight%20Oats%20with%20Protein.md)

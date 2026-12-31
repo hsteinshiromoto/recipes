@@ -2,6 +2,12 @@
 
 This file records each change that a reader of the vault sees. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The vault has no version number, so each entry carries its date. `journal/` holds the long record of how each change was made.
 
+## 2026-12-31
+
+### Added
+
+- Three recipes for egg muffins: [Ham and Vegetable Egg Muffins](Ham%20and%20Vegetable%20Egg%20Muffins.md), [Ham and Cheddar Egg Muffins](Ham%20and%20Cheddar%20Egg%20Muffins.md) and [Cottage Cheese and Spinach Egg Muffins](Cottage%20Cheese%20and%20Spinach%20Egg%20Muffins.md). Each one suits a lunchbox.
+
 ## 2026-12-30
 
 ### Added
